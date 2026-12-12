@@ -31,7 +31,7 @@ As of 2026-12-12 (first recorded from 2026-11-12 to 2026-12-12, severity startin
 | CVE-2026-139934 | azure | 9.8 | KEV / exploited | [ZH](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
 | CVE-2026-135352 | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
 | CVE-2026-131914 | dotnet | 9.3 | KEV / exploited | [ZH](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
-| CVE-2026-140097 | frontend-vue | 9.1 | — / exploited | [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
+| CVE-2026-140097 | frontend-vue | 9.1 | KEV / exploited | [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / not confirmed exploited | [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
 | CVE-2026-132092 | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
 | CVE-2026-111182 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
