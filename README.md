@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-11 (first recorded from 2026-11-11 to 2026-12-11, severity starting with P0; 13 items).
+As of 2026-12-12 (first recorded from 2026-11-12 to 2026-12-12, severity starting with P0; 13 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
