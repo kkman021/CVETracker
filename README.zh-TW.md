@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-12（涵蓋 2026-11-12 至 2026-12-12 首次記錄、severity 以 P0 開頭者，共 13 項）。
+基準日：2026-12-13（涵蓋 2026-11-13 至 2026-12-13 首次記錄、severity 以 P0 開頭者，共 14 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -40,8 +40,9 @@
 | CVE-2026-120505 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
 | CVE-2026-120506 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
 | CVE-2026-105519 | windows-iis | 8.1 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
+| CVE-2026-150443 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
 
-## 全部索引（共 20 項）
+## 全部索引（共 21 項）
 
 ### dotnet
 
@@ -62,6 +63,7 @@
 
 - CVE-2026-140097（P0-if-network-exposed-vite-dev-server，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [繁中](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
+- CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 
 ### python
 
