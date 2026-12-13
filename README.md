@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-13 (first recorded from 2026-11-13 to 2026-12-13, severity starting with P0; 14 items).
+As of 2026-12-13 (first recorded from 2026-11-13 to 2026-12-13, severity starting with P0; 15 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -41,8 +41,9 @@ As of 2026-12-13 (first recorded from 2026-11-13 to 2026-12-13, severity startin
 | CVE-2026-120506 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
 | CVE-2026-105519 | windows-iis | 8.1 | KEV / exploited | [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
 | CVE-2026-150443 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
+| CVE-2026-150674 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 
-## Full index (21 items)
+## Full index (22 items)
 
 ### dotnet
 
@@ -64,6 +65,7 @@ As of 2026-12-13 (first recorded from 2026-11-13 to 2026-12-13, severity startin
 - CVE-2026-140097（P0-if-network-exposed-vite-dev-server，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [ZH](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
+- CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 
 ### python
 
