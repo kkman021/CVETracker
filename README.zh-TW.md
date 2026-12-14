@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-13（涵蓋 2026-11-13 至 2026-12-13 首次記錄、severity 以 P0 開頭者，共 16 項）。
+基準日：2026-12-14（涵蓋 2026-11-14 至 2026-12-14 首次記錄、severity 以 P0 開頭者，共 16 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@
 | CVE-2026-150674 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 
-## 全部索引（共 23 項）
+## 全部索引（共 29 項）
 
 ### dotnet
 
@@ -52,6 +52,7 @@
 - CVE-2026-133290（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-133290.zh-TW.md) / [EN](dotnet/CVE-2026-133290.en.md)
 - CVE-2026-133293（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-133293.zh-TW.md) / [EN](dotnet/CVE-2026-133293.en.md)
 - CVE-2026-135352（P0-if-windows-quic-used，CVSS 9.8）— [繁中](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md)
+- CVE-2026-136567（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-136567.zh-TW.md) / [EN](dotnet/CVE-2026-136567.en.md)
 - CVE-2026-139922（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-139922.zh-TW.md) / [EN](dotnet/CVE-2026-139922.en.md)
 - CVE-2026-142748（P0，CVSS 9.8）— [繁中](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md)
 
@@ -64,6 +65,10 @@
 ### frontend-vue
 
 - CVE-2026-140097（P0-if-network-exposed-vite-dev-server，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md)
+- CVE-2026-143941（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143941.zh-TW.md) / [EN](frontend-vue/CVE-2026-143941.en.md)
+- CVE-2026-143942（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143942.zh-TW.md) / [EN](frontend-vue/CVE-2026-143942.en.md)
+- CVE-2026-143943（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-143943.zh-TW.md) / [EN](frontend-vue/CVE-2026-143943.en.md)
+- CVE-2026-143948（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143948.zh-TW.md) / [EN](frontend-vue/CVE-2026-143948.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [繁中](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
@@ -78,6 +83,7 @@
 - CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS 尚未公布）— [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)
 - CVE-2026-124827（high，CVSS 8.7）— [繁中](python/CVE-2026-124827.zh-TW.md) / [EN](python/CVE-2026-124827.en.md)
 - CVE-2026-132092（P0-if-django-used，CVSS 9.8）— [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md)
+- CVE-2026-133949（high，CVSS 9.3）— [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
 
 ### cloudflare
 
