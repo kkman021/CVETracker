@@ -76,11 +76,11 @@
 
 ### python
 
-- CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 尚未公布）— [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
-- CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS 尚未公布）— [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
-- CVE-2026-111189（P0-if-orjson-used-with-untrusted-data，CVSS 尚未公布）— [繁中](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md)
-- CVE-2026-120505（P0-if-orjson-used-with-untrusted-data，CVSS 尚未公布）— [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md)
-- CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS 尚未公布）— [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)
+- CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
+- CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
+- CVE-2026-111189（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md)
+- CVE-2026-120505（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md)
+- CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)
 - CVE-2026-124827（high，CVSS 8.7）— [繁中](python/CVE-2026-124827.zh-TW.md) / [EN](python/CVE-2026-124827.en.md)
 - CVE-2026-132092（P0-if-django-used，CVSS 9.8）— [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md)
 - CVE-2026-133949（high，CVSS 9.3）— [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
