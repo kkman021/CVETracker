@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-17（涵蓋 2026-11-17 至 2026-12-17 首次記錄、severity 以 P0 開頭者，共 16 項）。
+基準日：2026-12-17（涵蓋 2026-11-17 至 2026-12-17 首次記錄、severity 以 P0 開頭者，共 17 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@
 | CVE-2026-120505 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
 | CVE-2026-120506 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
 | CVE-2026-105519 | windows-iis | 8.1 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
+| CVE-2026-145705 | windows-iis | 7.5 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md) |
 | CVE-2026-150443 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
 | CVE-2026-150674 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
@@ -92,4 +93,4 @@
 ### windows-iis
 
 - CVE-2026-105519（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
-- CVE-2026-145705（high，CVSS 7.5）— [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
+- CVE-2026-145705（P0，CVSS 7.5）— [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)

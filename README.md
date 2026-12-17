@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity starting with P0; 16 items).
+As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity starting with P0; 17 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity startin
 | CVE-2026-120505 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
 | CVE-2026-120506 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
 | CVE-2026-105519 | windows-iis | 8.1 | KEV / exploited | [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
+| CVE-2026-145705 | windows-iis | 7.5 | KEV / exploited | [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md) |
 | CVE-2026-150443 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
 | CVE-2026-150674 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
@@ -92,4 +93,4 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 ### windows-iis
 
 - CVE-2026-105519（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
-- CVE-2026-145705（high，CVSS 7.5）— [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
+- CVE-2026-145705（P0，CVSS 7.5）— [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
