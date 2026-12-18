@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-17（涵蓋 2026-11-17 至 2026-12-17 首次記錄、severity 以 P0 開頭者，共 17 項）。
+基準日：2026-12-18（涵蓋 2026-11-18 至 2026-12-18 首次記錄、severity 以 P0 開頭者，共 18 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@
 | CVE-2026-135352 | dotnet | 9.8 | — / 未證實利用 | [繁中](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
 | CVE-2026-131914 | dotnet | 9.3 | KEV / 已利用 | [繁中](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
 | CVE-2026-140097 | frontend-vue | 9.1 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
+| CVE-2026-143945 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / 未證實利用 | [繁中](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
 | CVE-2026-132092 | python | 9.8 | — / 未證實利用 | [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
 | CVE-2026-111182 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
@@ -45,7 +46,7 @@
 | CVE-2026-150674 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 
-## 全部索引（共 29 項）
+## 全部索引（共 30 項）
 
 ### dotnet
 
@@ -69,6 +70,7 @@
 - CVE-2026-143941（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143941.zh-TW.md) / [EN](frontend-vue/CVE-2026-143941.en.md)
 - CVE-2026-143942（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143942.zh-TW.md) / [EN](frontend-vue/CVE-2026-143942.en.md)
 - CVE-2026-143943（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-143943.zh-TW.md) / [EN](frontend-vue/CVE-2026-143943.en.md)
+- CVE-2026-143945（P0，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md)
 - CVE-2026-143948（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143948.zh-TW.md) / [EN](frontend-vue/CVE-2026-143948.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [繁中](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)

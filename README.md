@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity starting with P0; 17 items).
+As of 2026-12-18 (first recorded from 2026-11-18 to 2026-12-18, severity starting with P0; 18 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity startin
 | CVE-2026-135352 | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
 | CVE-2026-131914 | dotnet | 9.3 | KEV / exploited | [ZH](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
 | CVE-2026-140097 | frontend-vue | 9.1 | KEV / exploited | [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
+| CVE-2026-143945 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / not confirmed exploited | [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
 | CVE-2026-132092 | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
 | CVE-2026-111182 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
@@ -45,7 +46,7 @@ As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity startin
 | CVE-2026-150674 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 
-## Full index (29 items)
+## Full index (30 items)
 
 ### dotnet
 
@@ -69,6 +70,7 @@ As of 2026-12-17 (first recorded from 2026-11-17 to 2026-12-17, severity startin
 - CVE-2026-143941（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-143941.zh-TW.md) / [EN](frontend-vue/CVE-2026-143941.en.md)
 - CVE-2026-143942（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-143942.zh-TW.md) / [EN](frontend-vue/CVE-2026-143942.en.md)
 - CVE-2026-143943（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-143943.zh-TW.md) / [EN](frontend-vue/CVE-2026-143943.en.md)
+- CVE-2026-143945（P0，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md)
 - CVE-2026-143948（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-143948.zh-TW.md) / [EN](frontend-vue/CVE-2026-143948.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [ZH](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
