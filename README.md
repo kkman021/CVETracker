@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity starting with P0; 21 items).
+As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity starting with P0; 22 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 | CVE-2026-139934 | azure | 9.8 | KEV / exploited | [ZH](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
 | CVE-2026-135352 | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
 | CVE-2026-131914 | dotnet | 9.3 | KEV / exploited | [ZH](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
+| CVE-2026-111497 (Node2Shell, Brotli) | frontend-vue | 9.2 | KEV / exploited | [ZH](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md) |
 | CVE-2026-140097 | frontend-vue | 9.1 | KEV / exploited | [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
 | CVE-2026-143945 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / not confirmed exploited | [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
@@ -49,7 +50,7 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 | GHSA-6g5v-v6mm-qqfv (LiteLLM Proxy, 5 advisories, no CVE yet) | python | 9.9 | — / not confirmed exploited | [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
 | pymilvus 3.0.6 (PyPI supply chain compromise, no CVE yet) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
 
-## Full index (36 items)
+## Full index (37 items)
 
 ### dotnet
 
@@ -69,6 +70,7 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 
 ### frontend-vue
 
+- CVE-2026-111497（P0，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md)
 - CVE-2026-140097（P0-if-network-exposed-vite-dev-server，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md)
 - CVE-2026-143941（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-143941.zh-TW.md) / [EN](frontend-vue/CVE-2026-143941.en.md)
 - CVE-2026-143942（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-143942.zh-TW.md) / [EN](frontend-vue/CVE-2026-143942.en.md)

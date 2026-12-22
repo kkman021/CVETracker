@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-22（涵蓋 2026-11-22 至 2026-12-22 首次記錄、severity 以 P0 開頭者，共 21 項）。
+基準日：2026-12-22（涵蓋 2026-11-22 至 2026-12-22 首次記錄、severity 以 P0 開頭者，共 22 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@
 | CVE-2026-139934 | azure | 9.8 | KEV / 已利用 | [繁中](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
 | CVE-2026-135352 | dotnet | 9.8 | — / 未證實利用 | [繁中](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
 | CVE-2026-131914 | dotnet | 9.3 | KEV / 已利用 | [繁中](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
+| CVE-2026-111497（Node2Shell，Brotli） | frontend-vue | 9.2 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md) |
 | CVE-2026-140097 | frontend-vue | 9.1 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
 | CVE-2026-143945 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / 未證實利用 | [繁中](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
@@ -49,7 +50,7 @@
 | GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE） | python | 9.9 | — / 未證實利用 | [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
 | pymilvus 3.0.6（PyPI 供應鏈攻擊，尚無 CVE） | python | — | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
 
-## 全部索引（共 36 項）
+## 全部索引（共 37 項）
 
 ### dotnet
 
@@ -69,6 +70,7 @@
 
 ### frontend-vue
 
+- CVE-2026-111497（P0，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md)
 - CVE-2026-140097（P0-if-network-exposed-vite-dev-server，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md)
 - CVE-2026-143941（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143941.zh-TW.md) / [EN](frontend-vue/CVE-2026-143941.en.md)
 - CVE-2026-143942（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143942.zh-TW.md) / [EN](frontend-vue/CVE-2026-143942.en.md)

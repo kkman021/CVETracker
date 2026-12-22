@@ -12,19 +12,21 @@
 
 ## Summary
 
-On 2026-12-22 an attacker used the Milvus automation account `sre-ci-robot` to push an unsigned commit (89eb3cd, no pull request) straight to `master` and create release v3.0.6. The project's own release workflow then published it to PyPI through trusted publishing, so no PyPI token was stolen (StepSecurity). The package runs a credential stealer at import time. It targets environment variables and `/proc/1/environ`, shell startup files and history, `~/.aws`, `~/.azure`, `~/.kube`, `~/.vault-token`, Git and GitLab credentials, and AI tool credentials such as `~/.claude` and `~/.codex`. As shipped it has bugs that stop it before the network call, so it should not have sent anything; StepSecurity and SafeDep warn the bugs are small to fix. pymilvus has about 3.3 million monthly downloads (JFrog, SafeDep). The GitHub issue reporting it is milvus-io/pymilvus #4037 (SafeDep). Whether the `sre-ci-robot` account has been taken back from the attacker is not confirmed.
+On 2026-12-22 an attacker used the Milvus automation account `sre-ci-robot` to push an unsigned commit (89eb3cd, no pull request) straight to `master` and create release v3.0.6. The project's own release workflow then published it to PyPI through trusted publishing, so no PyPI token was stolen (StepSecurity). The package runs a credential stealer at import time. It targets environment variables and `/proc/1/environ`, shell startup files and history, `~/.aws`, `~/.azure`, `~/.kube`, `~/.vault-token`, Git and GitLab credentials, and AI tool credentials such as `~/.claude` and `~/.codex`. As shipped it has bugs that stop it before the network call, so it should not have sent anything; StepSecurity and SafeDep warn the bugs are small to fix. pymilvus has about 3.3 million monthly downloads (JFrog, SafeDep). The GitHub issue reporting it is milvus-io/pymilvus #4037 (SafeDep). As of 08:26 UTC, revocation of the `sre-ci-robot` account's tokens, SSH keys and sessions was still an open item (thecybersecguru). A later secondary report (Machine Herald; link to be added) says the maintainers replaced the account's credentials and now require a person to approve releases; the maintainers' own comment has not been read here. Still no evidence of data leaving any host.
 
 ## Affected conditions
 
 - pymilvus 3.0.6 on PyPI (wheel and sdist), listed for about 32 minutes on 2026-12-22, roughly 07:24 to 07:56 UTC (SafeDep; StepSecurity says it was removed between 07:50 and 07:59 UTC). A plain `pip install pymilvus` in that window installed it.
 - pymilvus 3.1.0rc122 on TestPyPI.
 - 3.0.5 is the last known clean release.
+- Removal from PyPI did not remove every copy (thecybersecguru): the TUNA (Tsinghua) and Tencent Cloud PyPI mirrors already listed 3.0.6 by 07:46 UTC, and both 3.0.6 files could still be downloaded from their direct `files.pythonhosted.org` URLs at 08:36 UTC, so lockfiles that pin full URLs could keep installing it.
+- It can also arrive indirectly: langchain-milvus and milvus-haystack allow 3.0.6 in their version ranges (thecybersecguru).
 
 ## Recommended remediation
 
 - Check the installed version without importing the package: `pip show pymilvus`.
 - If 3.0.6 or 3.1.0rc122 is present, uninstall it and pin `pymilvus==3.0.5` (or exclude it with `pymilvus!=3.0.6`).
-- Remove the bad versions from lockfiles, container images, CI caches and internal mirrors, then rebuild those environments.
+- Remove the bad versions from lockfiles (including any that pin a direct download URL), container images, CI caches and internal or third-party mirrors you install from, then rebuild those environments. If you use langchain-milvus or milvus-haystack, check which pymilvus version was resolved.
 - Block 131[.]162[.]125[.]176 and search egress logs from 2026-12-22 07:00 UTC for connections to it on port 8080. Any match means the host should be treated as compromised and every credential reachable from it rotated from a clean machine.
 - Even without a match, rotating cloud, Git, Vault, Kubernetes and AI tool credentials on hosts and CI jobs that imported 3.0.6 is the precaution all three sources recommend.
 - Pin dependencies with hashes, and consider waiting a minimum age before installing new releases.
@@ -43,4 +45,5 @@ Yes: rebuild and redeploy affected environments and container images after remov
 - https://research.jfrog.com/post/pymilvus-pypi-compromise/
 - https://safedep.io/blog/pymilvus-pypi-compromise
 - GitHub issue milvus-io/pymilvus #4037 (link to be added)
-- Socket and OX Security reports (links to be added)
+- https://thecybersecguru.com/news/pymilvus-3-0-6-supply-chain-attack/
+- Socket and OX Security reports, Machine Herald report, Mend MSC-2026-14722 (links to be added)
