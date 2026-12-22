@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-22（涵蓋 2026-11-22 至 2026-12-22 首次記錄、severity 以 P0 開頭者，共 20 項）。
+基準日：2026-12-22（涵蓋 2026-11-22 至 2026-12-22 首次記錄、severity 以 P0 開頭者，共 21 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -47,8 +47,9 @@
 | CVE-2026-150675 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 | CVE-2026-65320 | python | 9.2 | — / 未證實利用（有公開 PoC） | [繁中](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
 | GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE） | python | 9.9 | — / 未證實利用 | [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
+| pymilvus 3.0.6（PyPI 供應鏈攻擊，尚無 CVE） | python | — | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
 
-## 全部索引（共 35 項）
+## 全部索引（共 36 項）
 
 ### dotnet
 
@@ -84,6 +85,7 @@
 
 ### python
 
+- pymilvus 3.0.6（PyPI 供應鏈攻擊，尚無 CVE；P0-if-pymilvus-3.0.6-installed，無 CVSS）— [繁中](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md)
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE；P0-if-litellm-proxy-used，CVSS 9.9）— [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [繁中](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)
 - CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 8.2）— [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)

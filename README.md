@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity starting with P0; 20 items).
+As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity starting with P0; 21 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -47,8 +47,9 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 | CVE-2026-150675 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 | CVE-2026-65320 | python | 9.2 | — / not confirmed exploited (public PoC) | [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
 | GHSA-6g5v-v6mm-qqfv (LiteLLM Proxy, 5 advisories, no CVE yet) | python | 9.9 | — / not confirmed exploited | [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
+| pymilvus 3.0.6 (PyPI supply chain compromise, no CVE yet) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
 
-## Full index (35 items)
+## Full index (36 items)
 
 ### dotnet
 
@@ -84,6 +85,7 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 
 ### python
 
+- pymilvus 3.0.6 (PyPI supply chain compromise, no CVE yet; P0-if-pymilvus-3.0.6-installed, no CVSS) — [ZH](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md)
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy, 5 advisories, no CVE yet; P0-if-litellm-proxy-used，CVSS 9.9）— [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)
 - CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 8.2）— [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
