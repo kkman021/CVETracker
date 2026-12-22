@@ -46,7 +46,7 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 | CVE-2026-150674 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 
-## Full index (30 items)
+## Full index (33 items)
 
 ### dotnet
 
@@ -72,6 +72,9 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 - CVE-2026-143943（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-143943.zh-TW.md) / [EN](frontend-vue/CVE-2026-143943.en.md)
 - CVE-2026-143945（P0，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md)
 - CVE-2026-143948（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-143948.zh-TW.md) / [EN](frontend-vue/CVE-2026-143948.en.md)
+- CVE-2026-144406（medium，CVSS 5.4）— [ZH](frontend-vue/CVE-2026-144406.zh-TW.md) / [EN](frontend-vue/CVE-2026-144406.en.md)
+- CVE-2026-144408（high，CVSS 7.2）— [ZH](frontend-vue/CVE-2026-144408.zh-TW.md) / [EN](frontend-vue/CVE-2026-144408.en.md)
+- CVE-2026-144409（high，CVSS 7.3）— [ZH](frontend-vue/CVE-2026-144409.zh-TW.md) / [EN](frontend-vue/CVE-2026-144409.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [ZH](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)

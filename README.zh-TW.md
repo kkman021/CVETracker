@@ -46,7 +46,7 @@
 | CVE-2026-150674 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
 
-## 全部索引（共 30 項）
+## 全部索引（共 33 項）
 
 ### dotnet
 
@@ -72,6 +72,9 @@
 - CVE-2026-143943（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-143943.zh-TW.md) / [EN](frontend-vue/CVE-2026-143943.en.md)
 - CVE-2026-143945（P0，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md)
 - CVE-2026-143948（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-143948.zh-TW.md) / [EN](frontend-vue/CVE-2026-143948.en.md)
+- CVE-2026-144406（medium，CVSS 5.4）— [繁中](frontend-vue/CVE-2026-144406.zh-TW.md) / [EN](frontend-vue/CVE-2026-144406.en.md)
+- CVE-2026-144408（high，CVSS 7.2）— [繁中](frontend-vue/CVE-2026-144408.zh-TW.md) / [EN](frontend-vue/CVE-2026-144408.en.md)
+- CVE-2026-144409（high，CVSS 7.3）— [繁中](frontend-vue/CVE-2026-144409.zh-TW.md) / [EN](frontend-vue/CVE-2026-144409.en.md)
 - CVE-2026-147610（medium-auth-bypass-risk，CVSS 6.5）— [繁中](frontend-vue/CVE-2026-147610.zh-TW.md) / [EN](frontend-vue/CVE-2026-147610.en.md)
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
