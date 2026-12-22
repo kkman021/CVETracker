@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity starting with P0; 18 items).
+As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity starting with P0; 19 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -45,8 +45,9 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 | CVE-2026-150443 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
 | CVE-2026-150674 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
 | CVE-2026-150675 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
+| CVE-2026-65320 | python | 9.2 | — / not confirmed exploited (public PoC) | [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
 
-## Full index (33 items)
+## Full index (34 items)
 
 ### dotnet
 
@@ -82,6 +83,7 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 
 ### python
 
+- CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)
 - CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
 - CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
 - CVE-2026-111189（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md)
