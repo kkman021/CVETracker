@@ -35,8 +35,8 @@
 | CVE-2026-143945 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / 未證實利用 | [繁中](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
 | CVE-2026-132092 | python | 9.8 | — / 未證實利用 | [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
-| CVE-2026-111182 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
-| CVE-2026-111186 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
+| CVE-2026-111182 | python | 8.2 | — / 未證實利用 | [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
+| CVE-2026-111186 | python | 8.4 | — / 未證實利用 | [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
 | CVE-2026-111189 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md) |
 | CVE-2026-120505 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
 | CVE-2026-120506 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
@@ -86,8 +86,8 @@
 
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE；P0-if-litellm-proxy-used，CVSS 9.9）— [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [繁中](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)
-- CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
-- CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
+- CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 8.2）— [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
+- CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS 8.4）— [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
 - CVE-2026-111189（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md)
 - CVE-2026-120505（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md)
 - CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)

@@ -35,8 +35,8 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 | CVE-2026-143945 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
 | CVE-2026-136558 | azure | 9.9 | — / not confirmed exploited | [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
 | CVE-2026-132092 | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
-| CVE-2026-111182 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
-| CVE-2026-111186 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
+| CVE-2026-111182 | python | 8.2 | — / not confirmed exploited | [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
+| CVE-2026-111186 | python | 8.4 | — / not confirmed exploited | [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
 | CVE-2026-111189 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md) |
 | CVE-2026-120505 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
 | CVE-2026-120506 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
@@ -86,8 +86,8 @@ As of 2026-12-22 (first recorded from 2026-11-22 to 2026-12-22, severity startin
 
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy, 5 advisories, no CVE yet; P0-if-litellm-proxy-used，CVSS 9.9）— [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)
-- CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
-- CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
+- CVE-2026-111182（P0-if-orjson-used-with-untrusted-data，CVSS 8.2）— [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md)
+- CVE-2026-111186（P0-if-orjson-used-with-untrusted-data，CVSS 8.4）— [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md)
 - CVE-2026-111189（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md)
 - CVE-2026-120505（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md)
 - CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)
