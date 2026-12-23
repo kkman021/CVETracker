@@ -51,7 +51,7 @@
 | CVE-2026-40217（LiteLLM Proxy guardrail 沙箱逃逸） | python | 8.8 | KEV / 已利用 | [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | pymilvus 3.0.6（PyPI 供應鏈攻擊，尚無 CVE） | python | — | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
 
-## 全部索引（共 38 項）
+## 全部索引（共 42 項）
 
 ### dotnet
 
@@ -67,6 +67,7 @@
 
 - CVE-2026-136558（P0-if-aks-azure-policy-hostpath-used，CVSS 9.9）— [繁中](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md)
 - CVE-2026-139934（P0-if-apim-classic-used，CVSS 9.8）— [繁中](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md)
+- CVE-2026-145930（high，CVSS 7.8）— [繁中](azure/CVE-2026-145930.zh-TW.md) / [EN](azure/CVE-2026-145930.en.md)
 - CVE-2026-20961（high，CVSS 7.2）— [繁中](azure/CVE-2026-20961.zh-TW.md) / [EN](azure/CVE-2026-20961.en.md)
 
 ### frontend-vue
@@ -100,6 +101,9 @@
 - CVE-2026-124827（high，CVSS 8.7）— [繁中](python/CVE-2026-124827.zh-TW.md) / [EN](python/CVE-2026-124827.en.md)
 - CVE-2026-132092（P0-if-django-used，CVSS 9.8）— [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md)
 - CVE-2026-133949（high，CVSS 9.3）— [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
+- CVE-2026-155725（high，CVSS 7.5）— [繁中](python/CVE-2026-155725.zh-TW.md) / [EN](python/CVE-2026-155725.en.md)
+- CVE-2026-155940（medium-auth-bypass-risk，CVSS 4.8）— [繁中](python/CVE-2026-155940.zh-TW.md) / [EN](python/CVE-2026-155940.en.md)
+- CVE-2026-156183（high，CVSS 7.5）— [繁中](python/CVE-2026-156183.zh-TW.md) / [EN](python/CVE-2026-156183.en.md)
 
 ### cloudflare
 

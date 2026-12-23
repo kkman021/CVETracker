@@ -51,7 +51,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 | CVE-2026-40217 (LiteLLM Proxy guardrail sandbox escape) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | pymilvus 3.0.6 (PyPI supply chain compromise, no CVE yet) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
 
-## Full index (38 items)
+## Full index (42 items)
 
 ### dotnet
 
@@ -67,6 +67,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 
 - CVE-2026-136558（P0-if-aks-azure-policy-hostpath-used，CVSS 9.9）— [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md)
 - CVE-2026-139934（P0-if-apim-classic-used，CVSS 9.8）— [ZH](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md)
+- CVE-2026-145930（high，CVSS 7.8）— [ZH](azure/CVE-2026-145930.zh-TW.md) / [EN](azure/CVE-2026-145930.en.md)
 - CVE-2026-20961（high，CVSS 7.2）— [ZH](azure/CVE-2026-20961.zh-TW.md) / [EN](azure/CVE-2026-20961.en.md)
 
 ### frontend-vue
@@ -100,6 +101,9 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-124827（high，CVSS 8.7）— [ZH](python/CVE-2026-124827.zh-TW.md) / [EN](python/CVE-2026-124827.en.md)
 - CVE-2026-132092（P0-if-django-used，CVSS 9.8）— [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md)
 - CVE-2026-133949（high，CVSS 9.3）— [ZH](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
+- CVE-2026-155725（high，CVSS 7.5）— [ZH](python/CVE-2026-155725.zh-TW.md) / [EN](python/CVE-2026-155725.en.md)
+- CVE-2026-155940（medium-auth-bypass-risk，CVSS 4.8）— [ZH](python/CVE-2026-155940.zh-TW.md) / [EN](python/CVE-2026-155940.en.md)
+- CVE-2026-156183（high，CVSS 7.5）— [ZH](python/CVE-2026-156183.zh-TW.md) / [EN](python/CVE-2026-156183.en.md)
 
 ### cloudflare
 
