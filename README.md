@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 25 items).
+As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 41 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -52,8 +52,24 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 | GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
 | GHSA-764m-3ppc-5m73 (Microsoft agent-framework 1.26.1/1.26.2 PyPI supply chain compromise, no CVE) | python | — | — / malicious releases published; credential theft reported second-hand | [ZH](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
 | GHSA-h42g-x9f9-rgvr (Nu Html Checker / vnu-jar RCE, no CVE) | frontend-vue | 9.8 | — / exploited (W3C breach) | [ZH](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md) |
+| CVE-2026-149818 (grpcio AsyncIO server) | python | 9.2 | — / not confirmed exploited (unverified public PoC reported) | [ZH](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md) |
+| CVE-2026-112900 (Pillow EPS/Ghostscript) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md) |
+| CVE-2026-112398 (Pillow FlashPix) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md) |
+| CVE-2026-112403 (Pillow JPEG thumbnail) | python | 9.2 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-112403.zh-TW.md) / [EN](python/CVE-2026-112403.en.md) |
+| CVE-2026-112393 (Pillow TIFF to BytesIO) | python | 9.2 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-112393.zh-TW.md) / [EN](python/CVE-2026-112393.en.md) |
+| CVE-2026-96639 (Pillow multi-frame) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md) |
+| CVE-2026-106102 (Quasar SSR XSS) | frontend-vue | 10.0 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md) |
+| CVE-2026-106446 (Handlebars AST) | frontend-vue | 9.8 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md) |
+| CVE-2026-106445 (Handlebars templates) | frontend-vue | 9.2 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md) |
+| CVE-2026-125120 (Mongoose countDocuments) | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-125120.zh-TW.md) / [EN](frontend-vue/CVE-2026-125120.en.md) |
+| CVE-2026-107722 (fast-jwt) | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-107722.zh-TW.md) / [EN](frontend-vue/CVE-2026-107722.en.md) |
+| CVE-2026-104846 (seroval) | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md) |
+| CVE-2026-104848 (tinypool) | frontend-vue | 9.5 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md) |
+| CVE-2026-104849 (tinypool) | frontend-vue | 9.5 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
+| CVE-2026-116692 (MLflow) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
+| CVE-2026-114612 (LiteLLM Proxy) | python | 9.9 | — / not confirmed exploited | [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
 
-## Full index (46 items)
+## Full index (66 items)
 
 ### dotnet
 
@@ -73,6 +89,10 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-139934（P0-if-apim-classic-used，CVSS 9.8）— [ZH](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md)
 - CVE-2026-145930（high，CVSS 7.8）— [ZH](azure/CVE-2026-145930.zh-TW.md) / [EN](azure/CVE-2026-145930.en.md)
 - CVE-2026-20961（high，CVSS 7.2）— [ZH](azure/CVE-2026-20961.zh-TW.md) / [EN](azure/CVE-2026-20961.en.md)
+- CVE-2026-150035（high，CVSS 9.9）— [ZH](azure/CVE-2026-150035.zh-TW.md) / [EN](azure/CVE-2026-150035.en.md)
+- CVE-2026-153060（high，CVSS 9.9）— [ZH](azure/CVE-2026-153060.zh-TW.md) / [EN](azure/CVE-2026-153060.en.md)
+- CVE-2026-153059（high，CVSS 9.6）— [ZH](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
+- CVE-2026-153061（high，CVSS 8.5）— [ZH](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
 
 ### frontend-vue
 
@@ -91,6 +111,14 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 - CVE-2026-150675（P0-if-better-auth-electron-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md)
 - GHSA-h42g-x9f9-rgvr (Nu Html Checker / vnu-jar RCE, no CVE; P0-if-nu-html-checker-run-as-service, CVSS 9.8) — [ZH](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md)
+- CVE-2026-106102（P0-if-quasar-ssr-usemeta-with-user-content，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md)
+- CVE-2026-106446（P0-if-handlebars-compiles-untrusted-ast，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md)
+- CVE-2026-106445（P0-if-handlebars-renders-untrusted-templates，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md)
+- CVE-2026-125120（P0-if-mongoose-sanitizefilter-used，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-125120.zh-TW.md) / [EN](frontend-vue/CVE-2026-125120.en.md)
+- CVE-2026-107722（P0-if-fast-jwt-allows-hs256，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-107722.zh-TW.md) / [EN](frontend-vue/CVE-2026-107722.en.md)
+- CVE-2026-104846（P0-if-seroval-fromjson-on-untrusted-input，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md)
+- CVE-2026-104848（P0-if-tinypool-used-with-prototype-pollution，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md)
+- CVE-2026-104849（P0-if-tinypool-used-with-prototype-pollution，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md)
 
 ### python
 
@@ -110,6 +138,14 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-155725（high，CVSS 7.5）— [ZH](python/CVE-2026-155725.zh-TW.md) / [EN](python/CVE-2026-155725.en.md)
 - CVE-2026-155940（medium-auth-bypass-risk，CVSS 4.8）— [ZH](python/CVE-2026-155940.zh-TW.md) / [EN](python/CVE-2026-155940.en.md)
 - CVE-2026-156183（high，CVSS 7.5）— [ZH](python/CVE-2026-156183.zh-TW.md) / [EN](python/CVE-2026-156183.en.md)
+- CVE-2026-149818（P0-if-grpc-aio-server-used，CVSS 9.2）— [ZH](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md)
+- CVE-2026-112900（P0-if-pillow-opens-eps-with-ghostscript，CVSS 9.2）— [ZH](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md)
+- CVE-2026-112398（P0-if-pillow-opens-untrusted-fpx-with-olefile，CVSS 9.2）— [ZH](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md)
+- CVE-2026-112403（P0-if-pillow-thumbnails-untrusted-jpeg，CVSS 9.2）— [ZH](python/CVE-2026-112403.zh-TW.md) / [EN](python/CVE-2026-112403.en.md)
+- CVE-2026-112393（P0-if-pillow-saves-compressed-tiff-to-bytesio，CVSS 9.2）— [ZH](python/CVE-2026-112393.zh-TW.md) / [EN](python/CVE-2026-112393.en.md)
+- CVE-2026-96639（P0-if-pillow-opens-untrusted-images，CVSS 9.8）— [ZH](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md)
+- CVE-2026-116692（P0-if-mlflow-server-exposed，CVSS 9.8）— [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md)
+- CVE-2026-114612（P0-if-litellm-proxy-used，CVSS 9.9）— [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md)
 
 ### cloudflare
 
