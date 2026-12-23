@@ -49,7 +49,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 | CVE-2026-65320 | python | 9.2 | — / not confirmed exploited (public PoC) | [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
 | GHSA-6g5v-v6mm-qqfv (LiteLLM Proxy, 5 advisories, no CVE yet) | python | 9.9 | — / not confirmed exploited | [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
 | CVE-2026-40217 (LiteLLM Proxy guardrail sandbox escape) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
-| pymilvus 3.0.6 (PyPI supply chain compromise, no CVE yet) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md) |
+| GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
 
 ## Full index (42 items)
 
@@ -89,7 +89,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 
 ### python
 
-- pymilvus 3.0.6 (PyPI supply chain compromise, no CVE yet; P0-if-pymilvus-3.0.6-installed, no CVSS) — [ZH](python/pymilvus-3.0.6-supply-chain.zh-TW.md) / [EN](python/pymilvus-3.0.6-supply-chain.en.md)
+- GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE; P0-if-pymilvus-3.0.6-installed, no CVSS) — [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md)
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy, 5 advisories, no CVE yet; P0-if-litellm-proxy-used，CVSS 9.9）— [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-40217（P0-if-litellm-proxy-used，CVSS 8.8）— [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)

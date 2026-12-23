@@ -1,9 +1,9 @@
-# pymilvus 3.0.6 — PyPI supply chain compromise (credential stealer; no CVE or GHSA yet)
+# GHSA-3qrm-jmpj-x547 — pymilvus 3.0.6 PyPI supply chain compromise (credential stealer; no CVE)
 
 | Field | Value |
 |---|---|
 | Severity | P0-if-pymilvus-3.0.6-installed |
-| CVSS | None (supply chain incident; JFrog Xray ID XRAY-1214168) |
+| CVSS | None (supply chain incident; GitHub advisory GHSA-3qrm-jmpj-x547 "Malicious code in pymilvus", OSV MAL-2026-22228, JFrog Xray XRAY-1214168) |
 | Confirmed exploited | The malicious release was really published to PyPI. StepSecurity, JFrog and SafeDep all found that the stealer, as shipped, crashes before sending anything; no confirmed credential theft |
 | CISA KEV | No |
 | Category | python |
@@ -33,7 +33,7 @@ On 2026-12-22 an attacker used the Milvus automation account `sre-ci-robot` to p
 
 Indicators of compromise: `hxxp://131[.]162[.]125[.]176:8080/collect`; marker string "Supply chain injection: pymilvus package"; commit `89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be`; branch `sre-ci-robot/pymilvus:probe-inject` (closed PR #4035); `pymilvus/__init__.py` SHA-256 `4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef`; 3.0.6 wheel SHA-256 `cb09b05151f251c0daa552122b8e9a61922ff305102dc9ffdd46d9973daaed8d`; 3.0.6 sdist SHA-256 `c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab`.
 
-This entry will be re-filed under a CVE or GHSA ID if one is assigned.
+Re-filed on 2026-12-23 under GHSA-3qrm-jmpj-x547 (published 2026-12-22; affects 3.0.6 only, no patched version listed; use 3.0.5). OSV lists it as MAL-2026-22228 (published 2026-12-22 12:13 UTC). No CVE as of 2026-12-23.
 
 ## Restart / redeploy required
 
@@ -41,6 +41,8 @@ Yes: rebuild and redeploy affected environments and container images after remov
 
 ## References
 
+- https://github.com/advisories/GHSA-3qrm-jmpj-x547
+- https://osv.dev/vulnerability/MAL-2026-22228
 - https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer
 - https://research.jfrog.com/post/pymilvus-pypi-compromise/
 - https://safedep.io/blog/pymilvus-pypi-compromise

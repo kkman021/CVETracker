@@ -1,9 +1,9 @@
-# pymilvus 3.0.6 — PyPI 供應鏈攻擊（植入竊取憑證程式；尚無 CVE 或 GHSA）
+# GHSA-3qrm-jmpj-x547 — pymilvus 3.0.6 PyPI 供應鏈攻擊（植入竊取憑證程式；尚無 CVE）
 
 | 項目 | 內容 |
 |---|---|
 | 等級 / Severity | P0-if-pymilvus-3.0.6-installed |
-| CVSS | 無（供應鏈事件；JFrog Xray 編號 XRAY-1214168） |
+| CVSS | 無（供應鏈事件；GitHub 公告 GHSA-3qrm-jmpj-x547「Malicious code in pymilvus」、OSV MAL-2026-22228、JFrog Xray XRAY-1214168） |
 | 已證實遭利用 | 惡意版本確實上架 PyPI。StepSecurity、JFrog、SafeDep 皆分析出竊取程式因程式錯誤在送出前就中斷，未確認有憑證外洩 |
 | CISA KEV | 否 |
 | 面向 | python |
@@ -33,7 +33,7 @@
 
 入侵跡象：`hxxp://131[.]162[.]125[.]176:8080/collect`；字串「Supply chain injection: pymilvus package」；commit `89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be`；分支 `sre-ci-robot/pymilvus:probe-inject`（已關閉的 PR #4035）；`pymilvus/__init__.py` SHA-256 `4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef`；3.0.6 wheel SHA-256 `cb09b05151f251c0daa552122b8e9a61922ff305102dc9ffdd46d9973daaed8d`；3.0.6 sdist SHA-256 `c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab`。
 
-若之後分配 CVE 或 GHSA 編號，會改以該編號重建本檔。
+2026-12-23 改以 GHSA-3qrm-jmpj-x547 重建（2026-12-22 發布；僅影響 3.0.6，未列修補版本，請用 3.0.5）。OSV 編號 MAL-2026-22228（2026-12-22 12:13 UTC 發布）。截至 2026-12-23 尚無 CVE。
 
 ## 是否需重啟／重新部署
 
@@ -41,6 +41,8 @@
 
 ## 參考來源
 
+- https://github.com/advisories/GHSA-3qrm-jmpj-x547
+- https://osv.dev/vulnerability/MAL-2026-22228
 - https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer
 - https://research.jfrog.com/post/pymilvus-pypi-compromise/
 - https://safedep.io/blog/pymilvus-pypi-compromise
