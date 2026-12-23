@@ -23,6 +23,8 @@ BerriAI published five LiteLLM Proxy security advisories on 2026-12-18; three we
 
 Related older flaws (CVE records): CVE-2026-42208 (CVSS 4.0 9.3, KEV 2026-05-08, affects 1.81.16–<1.83.7) and CVE-2026-42271 (8.7, KEV 2026-06-08, affects 1.74.2–<1.83.7), both fixed in 1.83.7. Lupovis (12-21, evidence level 2): one group used 42208 against internet-facing unpatched gateways to steal credentials; another entered a cluster via React2Shell (CVE-2025-55182) and used the master key from environment variables to obtain provider keys (9 still valid); 42271 attempts were still seen on 12-21. Lupovis does not claim the five new flaws were exploited.
 
+The custom_code guardrail sandbox that w3rf escapes is also the subject of an older flaw, CVE-2026-40217 (KEV 2026-11-18, affects 1.81.8–<1.83.10); see [CVE-2026-40217](CVE-2026-40217.en.md).
+
 Also per StepSecurity: litellm 1.107.0 was backdoored on PyPI/Docker on 2026-10-21 around 11:39–14:20 UTC; anyone who installed it should treat credentials as exposed.
 
 ## Affected conditions
