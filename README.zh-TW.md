@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-23（涵蓋 2026-11-23 至 2026-12-23 首次記錄、severity 以 P0 開頭者，共 23 項）。
+基準日：2026-12-23（涵蓋 2026-11-23 至 2026-12-23 首次記錄、severity 以 P0 開頭者，共 24 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -50,11 +50,14 @@
 | GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE） | python | 9.9 | — / 未證實利用 | [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
 | CVE-2026-40217（LiteLLM Proxy guardrail 沙箱逃逸） | python | 8.8 | KEV / 已利用 | [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | GHSA-3qrm-jmpj-x547（pymilvus 3.0.6 PyPI 供應鏈攻擊，尚無 CVE） | python | — | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
+| GHSA-764m-3ppc-5m73（Microsoft agent-framework 1.26.1／1.26.2 PyPI 供應鏈攻擊，無 CVE） | python | — | — / 惡意版本確實上架；憑證外洩僅二手報導 | [繁中](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
 
-## 全部索引（共 42 項）
+## 全部索引（共 45 項）
 
 ### dotnet
 
+- CVE-2026-70197（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-70197.zh-TW.md) / [EN](dotnet/CVE-2026-70197.en.md)
+- CVE-2026-102870（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-102870.zh-TW.md) / [EN](dotnet/CVE-2026-102870.en.md)
 - CVE-2026-131914（P0-if-idunno-anticsrf-used，CVSS 9.3）— [繁中](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md)
 - CVE-2026-133290（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-133290.zh-TW.md) / [EN](dotnet/CVE-2026-133290.en.md)
 - CVE-2026-133293（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-133293.zh-TW.md) / [EN](dotnet/CVE-2026-133293.en.md)
@@ -90,6 +93,7 @@
 ### python
 
 - GHSA-3qrm-jmpj-x547（pymilvus 3.0.6 PyPI 供應鏈攻擊，尚無 CVE；P0-if-pymilvus-3.0.6-installed，無 CVSS）— [繁中](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md)
+- GHSA-764m-3ppc-5m73（Microsoft agent-framework 1.26.1／1.26.2 PyPI 供應鏈攻擊，無 CVE；P0-if-agent-framework-1.26.1-or-1.26.2-installed，無 CVSS） — [繁中](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md)
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE；P0-if-litellm-proxy-used，CVSS 9.9）— [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-40217（P0-if-litellm-proxy-used，CVSS 8.8）— [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [繁中](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)

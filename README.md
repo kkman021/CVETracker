@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 23 items).
+As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 24 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -50,11 +50,14 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 | GHSA-6g5v-v6mm-qqfv (LiteLLM Proxy, 5 advisories, no CVE yet) | python | 9.9 | — / not confirmed exploited | [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
 | CVE-2026-40217 (LiteLLM Proxy guardrail sandbox escape) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
+| GHSA-764m-3ppc-5m73 (Microsoft agent-framework 1.26.1/1.26.2 PyPI supply chain compromise, no CVE) | python | — | — / malicious releases published; credential theft reported second-hand | [ZH](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
 
-## Full index (42 items)
+## Full index (45 items)
 
 ### dotnet
 
+- CVE-2026-70197（high，CVSS 8.1）— [ZH](dotnet/CVE-2026-70197.zh-TW.md) / [EN](dotnet/CVE-2026-70197.en.md)
+- CVE-2026-102870（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-102870.zh-TW.md) / [EN](dotnet/CVE-2026-102870.en.md)
 - CVE-2026-131914（P0-if-idunno-anticsrf-used，CVSS 9.3）— [ZH](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md)
 - CVE-2026-133290（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-133290.zh-TW.md) / [EN](dotnet/CVE-2026-133290.en.md)
 - CVE-2026-133293（high，CVSS 8.1）— [ZH](dotnet/CVE-2026-133293.zh-TW.md) / [EN](dotnet/CVE-2026-133293.en.md)
@@ -90,6 +93,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 ### python
 
 - GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE; P0-if-pymilvus-3.0.6-installed, no CVSS) — [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md)
+- GHSA-764m-3ppc-5m73 (Microsoft agent-framework 1.26.1/1.26.2 PyPI supply chain compromise, no CVE; P0-if-agent-framework-1.26.1-or-1.26.2-installed, no CVSS) — [ZH](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md)
 - GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy, 5 advisories, no CVE yet; P0-if-litellm-proxy-used，CVSS 9.9）— [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md)
 - CVE-2026-40217（P0-if-litellm-proxy-used，CVSS 8.8）— [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md)
 - CVE-2026-65320（P0-if-fastcore-used-to-extract-untrusted-tar，CVSS 9.2）— [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md)
