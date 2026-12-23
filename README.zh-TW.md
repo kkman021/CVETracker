@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-23（涵蓋 2026-11-23 至 2026-12-23 首次記錄、severity 以 P0 開頭者，共 24 項）。
+基準日：2026-12-23（涵蓋 2026-11-23 至 2026-12-23 首次記錄、severity 以 P0 開頭者，共 25 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -51,8 +51,9 @@
 | CVE-2026-40217（LiteLLM Proxy guardrail 沙箱逃逸） | python | 8.8 | KEV / 已利用 | [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | GHSA-3qrm-jmpj-x547（pymilvus 3.0.6 PyPI 供應鏈攻擊，尚無 CVE） | python | — | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
 | GHSA-764m-3ppc-5m73（Microsoft agent-framework 1.26.1／1.26.2 PyPI 供應鏈攻擊，無 CVE） | python | — | — / 惡意版本確實上架；憑證外洩僅二手報導 | [繁中](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
+| GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE） | frontend-vue | 9.8 | — / 已利用（W3C 遭入侵） | [繁中](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md) |
 
-## 全部索引（共 45 項）
+## 全部索引（共 46 項）
 
 ### dotnet
 
@@ -89,6 +90,7 @@
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 - CVE-2026-150675（P0-if-better-auth-electron-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md)
+- GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE；P0-if-nu-html-checker-run-as-service，CVSS 9.8） — [繁中](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md)
 
 ### python
 

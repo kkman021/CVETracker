@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 24 items).
+As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 25 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -51,8 +51,9 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 | CVE-2026-40217 (LiteLLM Proxy guardrail sandbox escape) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
 | GHSA-764m-3ppc-5m73 (Microsoft agent-framework 1.26.1/1.26.2 PyPI supply chain compromise, no CVE) | python | — | — / malicious releases published; credential theft reported second-hand | [ZH](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
+| GHSA-h42g-x9f9-rgvr (Nu Html Checker / vnu-jar RCE, no CVE) | frontend-vue | 9.8 | — / exploited (W3C breach) | [ZH](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md) |
 
-## Full index (45 items)
+## Full index (46 items)
 
 ### dotnet
 
@@ -89,6 +90,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 - CVE-2026-150675（P0-if-better-auth-electron-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md)
+- GHSA-h42g-x9f9-rgvr (Nu Html Checker / vnu-jar RCE, no CVE; P0-if-nu-html-checker-run-as-service, CVSS 9.8) — [ZH](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md)
 
 ### python
 
