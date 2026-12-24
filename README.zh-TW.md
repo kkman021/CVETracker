@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 65 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 66 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -92,8 +92,9 @@
 | CVE-2026-102829（simple-git VISUAL 編輯器） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
 | CVE-2026-102992（piscina 原型污染利用點） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
 | CVE-2026-62815（Microsoft QUIC 遠端執行（8 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
+| GHSA-jhmh-wq24-gp3p（Vercel eve 遠端執行，尚無 CVE） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
 
-## 全部索引（共 119 項）
+## 全部索引（共 120 項）
 
 ### dotnet
 
@@ -187,6 +188,7 @@
 - CVE-2026-102828（P0-if-simple-git-takes-untrusted-config，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md)
 - CVE-2026-102829（P0-if-simple-git-forwards-untrusted-env，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md)
 - CVE-2026-102992（P0-if-piscina-with-prototype-pollution，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md)
+- GHSA-jhmh-wq24-gp3p（Vercel eve 遠端執行，尚無 CVE；P0-if-eve-self-hosted，CVSS 9.3）— [繁中](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md)
 
 ### python
 

@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 65 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 66 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -92,8 +92,9 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-102829 (simple-git VISUAL editor) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
 | CVE-2026-102992 (piscina prototype-pollution gadget) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
 | CVE-2026-62815 (Microsoft QUIC RCE, August) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
+| GHSA-jhmh-wq24-gp3p (Vercel eve RCE, no CVE) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
 
-## Full index (119 items)
+## Full index (120 items)
 
 ### dotnet
 
@@ -187,6 +188,7 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-102828（P0-if-simple-git-takes-untrusted-config，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md)
 - CVE-2026-102829（P0-if-simple-git-forwards-untrusted-env，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md)
 - CVE-2026-102992（P0-if-piscina-with-prototype-pollution，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md)
+- GHSA-jhmh-wq24-gp3p (Vercel eve RCE, no CVE; P0-if-eve-self-hosted, CVSS 9.3) — [ZH](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md)
 
 ### python
 
