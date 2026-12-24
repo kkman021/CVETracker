@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 54 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 65 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -81,8 +81,19 @@
 | CVE-2026-118740（Aspire Dashboard 缺授權） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
 | CVE-2026-40372（ASP.NET Core DataProtection 簽章） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
 | CVE-2026-70175（ASP.NET Core Identity 重設密碼） | dotnet | 8.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
+| CVE-2026-96760（Authlib JWS 簽章繞過） | python | 9.8 | —／未確認遭利用 | [繁中](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md) |
+| CVE-2026-110862（better-auth Magic Link 繞過） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md) |
+| CVE-2026-110864（better-auth OAuth Proxy 繞過） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md) |
+| CVE-2026-121802（@better-auth/expo 帳號接管） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md) |
+| CVE-2026-54782（CoreWCF SAML 繞過） | dotnet | 10.0 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md) |
+| CVE-2026-63374（AnyIO TLS 主機名稱驗證） | python | 9.3 | —／未確認遭利用 | [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md) |
+| CVE-2026-102422（shell-quote 命令注入） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md) |
+| CVE-2026-102828（simple-git trailer 命令） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md) |
+| CVE-2026-102829（simple-git VISUAL 編輯器） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
+| CVE-2026-102992（piscina 原型污染利用點） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
+| CVE-2026-62815（Microsoft QUIC 遠端執行（8 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
 
-## 全部索引（共 107 項）
+## 全部索引（共 118 項）
 
 ### dotnet
 
@@ -123,6 +134,7 @@
 - CVE-2026-114158（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-114158.zh-TW.md) / [EN](dotnet/CVE-2026-114158.en.md)
 - CVE-2026-114159（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-114159.zh-TW.md) / [EN](dotnet/CVE-2026-114159.en.md)
 - CVE-2026-118745（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
+- CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
 
 ### azure
 
@@ -168,6 +180,13 @@
 - CVE-2026-93606（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md)
 - CVE-2026-93603（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md)
 - CVE-2026-150239（high，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-150239.zh-TW.md) / [EN](frontend-vue/CVE-2026-150239.en.md)
+- CVE-2026-110862（P0-if-better-auth-magic-link-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md)
+- CVE-2026-110864（P0-if-better-auth-oauth-proxy-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md)
+- CVE-2026-121802（P0-if-better-auth-expo-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md)
+- CVE-2026-102422（P0-if-shell-quote-quotes-parsed-untrusted-input，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md)
+- CVE-2026-102828（P0-if-simple-git-takes-untrusted-config，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md)
+- CVE-2026-102829（P0-if-simple-git-forwards-untrusted-env，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md)
+- CVE-2026-102992（P0-if-piscina-with-prototype-pollution，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md)
 
 ### python
 
@@ -199,6 +218,8 @@
 - CVE-2026-150361（high，CVSS 8.2）— [繁中](python/CVE-2026-150361.zh-TW.md) / [EN](python/CVE-2026-150361.en.md)
 - CVE-2026-141598（high，CVSS 8.2）— [繁中](python/CVE-2026-141598.zh-TW.md) / [EN](python/CVE-2026-141598.en.md)
 - CVE-2026-14284（P0-if-keras-loads-untrusted-model-configs，CVSS 9.8）— [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md)
+- CVE-2026-96760（P0-if-authlib-jws-json-used，CVSS 9.8）— [繁中](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md)
+- CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
 
 ### cloudflare
 
@@ -209,3 +230,4 @@
 - CVE-2026-105519（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
 - CVE-2026-145705（P0，CVSS 7.5）— [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
 - CVE-2026-126983（high，CVSS 7.4）— [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
+- CVE-2026-62815（P0-if-windows-quic-used，CVSS 9.8）— [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md)

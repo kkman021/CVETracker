@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 54 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 65 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -81,8 +81,19 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-118740 (Aspire Dashboard missing authorization) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
 | CVE-2026-40372 (ASP.NET Core DataProtection signature) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
 | CVE-2026-70175 (ASP.NET Core Identity password reset) | dotnet | 8.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
+| CVE-2026-96760 (Authlib JWS signature bypass) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md) |
+| CVE-2026-110862 (better-auth Magic Link bypass) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md) |
+| CVE-2026-110864 (better-auth OAuth Proxy bypass) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md) |
+| CVE-2026-121802 (@better-auth/expo account takeover) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md) |
+| CVE-2026-54782 (CoreWCF SAML bypass) | dotnet | 10.0 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md) |
+| CVE-2026-63374 (AnyIO TLS host name check) | python | 9.3 | — / not confirmed exploited | [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md) |
+| CVE-2026-102422 (shell-quote command injection) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md) |
+| CVE-2026-102828 (simple-git trailer command) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md) |
+| CVE-2026-102829 (simple-git VISUAL editor) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
+| CVE-2026-102992 (piscina prototype-pollution gadget) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
+| CVE-2026-62815 (Microsoft QUIC RCE, August) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
 
-## Full index (107 items)
+## Full index (118 items)
 
 ### dotnet
 
@@ -123,6 +134,7 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-114158（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114158.zh-TW.md) / [EN](dotnet/CVE-2026-114158.en.md)
 - CVE-2026-114159（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114159.zh-TW.md) / [EN](dotnet/CVE-2026-114159.en.md)
 - CVE-2026-118745（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
+- CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [ZH](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
 
 ### azure
 
@@ -168,6 +180,13 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-93606（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md)
 - CVE-2026-93603（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md)
 - CVE-2026-150239（high，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-150239.zh-TW.md) / [EN](frontend-vue/CVE-2026-150239.en.md)
+- CVE-2026-110862（P0-if-better-auth-magic-link-used，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md)
+- CVE-2026-110864（P0-if-better-auth-oauth-proxy-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md)
+- CVE-2026-121802（P0-if-better-auth-expo-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md)
+- CVE-2026-102422（P0-if-shell-quote-quotes-parsed-untrusted-input，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md)
+- CVE-2026-102828（P0-if-simple-git-takes-untrusted-config，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md)
+- CVE-2026-102829（P0-if-simple-git-forwards-untrusted-env，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md)
+- CVE-2026-102992（P0-if-piscina-with-prototype-pollution，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md)
 
 ### python
 
@@ -199,6 +218,8 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-150361（high，CVSS 8.2）— [ZH](python/CVE-2026-150361.zh-TW.md) / [EN](python/CVE-2026-150361.en.md)
 - CVE-2026-141598（high，CVSS 8.2）— [ZH](python/CVE-2026-141598.zh-TW.md) / [EN](python/CVE-2026-141598.en.md)
 - CVE-2026-14284（P0-if-keras-loads-untrusted-model-configs，CVSS 9.8）— [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md)
+- CVE-2026-96760（P0-if-authlib-jws-json-used，CVSS 9.8）— [ZH](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md)
+- CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
 
 ### cloudflare
 
@@ -209,3 +230,4 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-105519（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
 - CVE-2026-145705（P0，CVSS 7.5）— [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
 - CVE-2026-126983（high，CVSS 7.4）— [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
+- CVE-2026-62815（P0-if-windows-quic-used，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md)
