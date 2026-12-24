@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-23（涵蓋 2026-11-23 至 2026-12-23 首次記錄、severity 以 P0 開頭者，共 41 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 41 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@
 | CVE-2026-116692（MLflow） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
 | CVE-2026-114612（LiteLLM Proxy） | python | 9.9 | —／未確認遭利用 | [繁中](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
 
-## 全部索引（共 66 項）
+## 全部索引（共 72 項）
 
 ### dotnet
 
@@ -119,6 +119,9 @@
 - CVE-2026-104846（P0-if-seroval-fromjson-on-untrusted-input，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md)
 - CVE-2026-104848（P0-if-tinypool-used-with-prototype-pollution，CVSS 9.5）— [繁中](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md)
 - CVE-2026-104849（P0-if-tinypool-used-with-prototype-pollution，CVSS 9.5）— [繁中](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md)
+- CVE-2026-154347（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-154347.zh-TW.md) / [EN](frontend-vue/CVE-2026-154347.en.md)
+- CVE-2026-155438（high，CVSS 7.6）— [繁中](frontend-vue/CVE-2026-155438.zh-TW.md) / [EN](frontend-vue/CVE-2026-155438.en.md)
+- CVE-2026-155673（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-155673.zh-TW.md) / [EN](frontend-vue/CVE-2026-155673.en.md)
 
 ### python
 
@@ -146,6 +149,9 @@
 - CVE-2026-96639（P0-if-pillow-opens-untrusted-images，CVSS 9.8）— [繁中](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md)
 - CVE-2026-116692（P0-if-mlflow-server-exposed，CVSS 9.8）— [繁中](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md)
 - CVE-2026-114612（P0-if-litellm-proxy-used，CVSS 9.9）— [繁中](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md)
+- CVE-2026-86600（high，CVSS 8.2）— [繁中](python/CVE-2026-86600.zh-TW.md) / [EN](python/CVE-2026-86600.en.md)
+- CVE-2026-150361（high，CVSS 8.2）— [繁中](python/CVE-2026-150361.zh-TW.md) / [EN](python/CVE-2026-150361.en.md)
+- CVE-2026-141598（high，CVSS 8.2）— [繁中](python/CVE-2026-141598.zh-TW.md) / [EN](python/CVE-2026-141598.en.md)
 
 ### cloudflare
 

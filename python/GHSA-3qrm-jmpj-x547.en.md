@@ -18,14 +18,14 @@ On 2026-12-22 an attacker used the Milvus automation account `sre-ci-robot` to p
 
 - pymilvus 3.0.6 on PyPI (wheel and sdist), listed for about 32 minutes on 2026-12-22, roughly 07:24 to 07:56 UTC (SafeDep; StepSecurity says it was removed between 07:50 and 07:59 UTC). A plain `pip install pymilvus` in that window installed it.
 - pymilvus 3.1.0rc122 on TestPyPI.
-- 3.0.5 is the last known clean release.
+- 3.0.5 is the last known clean release before the incident. A new release, 3.0.7, was published on PyPI on 2026-12-23 04:18 UTC (PyPI metadata checked 2026-12-24); per the Cloud Security Alliance it was built from the unaffected 3.0 branch (second-hand). In Upwind's sandbox 3.0.6 sent no data in 120 runs (also via CSA).
 - Removal from PyPI did not remove every copy (thecybersecguru): the TUNA (Tsinghua) and Tencent Cloud PyPI mirrors already listed 3.0.6 by 07:46 UTC, and both 3.0.6 files could still be downloaded from their direct `files.pythonhosted.org` URLs at 08:36 UTC, so lockfiles that pin full URLs could keep installing it.
 - It can also arrive indirectly: langchain-milvus and milvus-haystack allow 3.0.6 in their version ranges (thecybersecguru).
 
 ## Recommended remediation
 
 - Check the installed version without importing the package: `pip show pymilvus`.
-- If 3.0.6 or 3.1.0rc122 is present, uninstall it and pin `pymilvus==3.0.5` (or exclude it with `pymilvus!=3.0.6`).
+- If 3.0.6 or 3.1.0rc122 is present, uninstall it and either upgrade to 3.0.7 or pin `pymilvus==3.0.5` (or exclude it with `pymilvus!=3.0.6`).
 - Remove the bad versions from lockfiles (including any that pin a direct download URL), container images, CI caches and internal or third-party mirrors you install from, then rebuild those environments. If you use langchain-milvus or milvus-haystack, check which pymilvus version was resolved.
 - Block 131[.]162[.]125[.]176 and search egress logs from 2026-12-22 07:00 UTC for connections to it on port 8080. Any match means the host should be treated as compromised and every credential reachable from it rotated from a clean machine.
 - Even without a match, rotating cloud, Git, Vault, Kubernetes and AI tool credentials on hosts and CI jobs that imported 3.0.6 is the precaution all three sources recommend.
@@ -48,4 +48,5 @@ Yes: rebuild and redeploy affected environments and container images after remov
 - https://safedep.io/blog/pymilvus-pypi-compromise
 - GitHub issue milvus-io/pymilvus #4037 (link to be added)
 - https://thecybersecguru.com/news/pymilvus-3-0-6-supply-chain-attack/
-- Socket and OX Security reports, Machine Herald report, Mend MSC-2026-14722 (links to be added)
+- Socket and OX Security reports, Machine Herald report, Mend MSC-2026-14722, Cloud Security Alliance note on 3.0.7 (links to be added)
+- https://pypi.org/project/pymilvus/3.0.7/

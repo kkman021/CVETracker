@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity starting with P0; 41 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 41 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 | CVE-2026-116692 (MLflow) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
 | CVE-2026-114612 (LiteLLM Proxy) | python | 9.9 | — / not confirmed exploited | [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
 
-## Full index (66 items)
+## Full index (72 items)
 
 ### dotnet
 
@@ -119,6 +119,9 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-104846（P0-if-seroval-fromjson-on-untrusted-input，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md)
 - CVE-2026-104848（P0-if-tinypool-used-with-prototype-pollution，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md)
 - CVE-2026-104849（P0-if-tinypool-used-with-prototype-pollution，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md)
+- CVE-2026-154347（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-154347.zh-TW.md) / [EN](frontend-vue/CVE-2026-154347.en.md)
+- CVE-2026-155438（high，CVSS 7.6）— [ZH](frontend-vue/CVE-2026-155438.zh-TW.md) / [EN](frontend-vue/CVE-2026-155438.en.md)
+- CVE-2026-155673（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-155673.zh-TW.md) / [EN](frontend-vue/CVE-2026-155673.en.md)
 
 ### python
 
@@ -146,6 +149,9 @@ As of 2026-12-23 (first recorded from 2026-11-23 to 2026-12-23, severity startin
 - CVE-2026-96639（P0-if-pillow-opens-untrusted-images，CVSS 9.8）— [ZH](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md)
 - CVE-2026-116692（P0-if-mlflow-server-exposed，CVSS 9.8）— [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md)
 - CVE-2026-114612（P0-if-litellm-proxy-used，CVSS 9.9）— [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md)
+- CVE-2026-86600（high，CVSS 8.2）— [ZH](python/CVE-2026-86600.zh-TW.md) / [EN](python/CVE-2026-86600.en.md)
+- CVE-2026-150361（high，CVSS 8.2）— [ZH](python/CVE-2026-150361.zh-TW.md) / [EN](python/CVE-2026-150361.en.md)
+- CVE-2026-141598（high，CVSS 8.2）— [ZH](python/CVE-2026-141598.zh-TW.md) / [EN](python/CVE-2026-141598.en.md)
 
 ### cloudflare
 

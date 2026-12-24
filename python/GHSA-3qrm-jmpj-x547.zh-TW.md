@@ -18,14 +18,14 @@
 
 - PyPI 上的 pymilvus 3.0.6（wheel 與 sdist），2026-12-22 約 07:24 至 07:56 UTC 上架約 32 分鐘（SafeDep；StepSecurity 稱在 07:50 至 07:59 UTC 之間移除）。這段時間內直接 `pip install pymilvus` 就會裝到。
 - TestPyPI 上的 pymilvus 3.1.0rc122。
-- 3.0.5 為最後一個已知乾淨的版本。
+- 3.0.5 為事件前最後一個已知乾淨的版本。新版 3.0.7 於 2026-12-23 04:18 UTC 上架 PyPI（2026-12-24 查 PyPI 資料確認）；Cloud Security Alliance 稱它是從未受影響的 3.0 分支建置（二手）。Upwind 沙箱執行 3.0.6 共 120 次皆未送出資料（同樣經 CSA 轉述）。
 - PyPI 下架不代表所有副本都消失（thecybersecguru）：清華 TUNA 與騰訊雲的 PyPI 鏡像在 07:46 UTC 已列出 3.0.6；08:36 UTC 時兩個 3.0.6 檔案仍可從 `files.pythonhosted.org` 直接連結下載，lockfile 若鎖完整網址仍會繼續裝到。
 - 也可能被間接帶入：langchain-milvus 與 milvus-haystack 的版本範圍允許 3.0.6（thecybersecguru）。
 
 ## 建議處置
 
 - 不要 import，先用 `pip show pymilvus` 查版本。
-- 若裝的是 3.0.6 或 3.1.0rc122，移除並固定 `pymilvus==3.0.5`（或以 `pymilvus!=3.0.6` 排除）。
+- 若裝的是 3.0.6 或 3.1.0rc122，移除後升級到 3.0.7，或固定 `pymilvus==3.0.5`（或以 `pymilvus!=3.0.6` 排除）。
 - 從 lockfile（包括鎖直接下載網址的）、容器映像、CI 快取，以及安裝時使用的內部或第三方鏡像中清除問題版本，再重建這些環境。有用 langchain-milvus 或 milvus-haystack 的，確認實際解析到的 pymilvus 版本。
 - 封鎖 131[.]162[.]125[.]176，並查 2026-12-22 07:00 UTC 起對它 8080 埠的對外連線。有連線就把主機視為已遭入侵，從乾淨機器輪替它能存取的所有憑證。
 - 即使沒有連線，三個來源都建議預防性輪替曾 import 3.0.6 的主機與 CI 工作上的雲端、Git、Vault、Kubernetes 與 AI 工具憑證。
@@ -48,4 +48,5 @@
 - https://safedep.io/blog/pymilvus-pypi-compromise
 - GitHub issue milvus-io/pymilvus #4037（連結待補）
 - https://thecybersecguru.com/news/pymilvus-3-0-6-supply-chain-attack/
-- Socket、OX Security、Machine Herald 報導，Mend MSC-2026-14722（連結待補）
+- Socket、OX Security、Machine Herald 報導，Mend MSC-2026-14722、Cloud Security Alliance 關於 3.0.7 的說明（連結待補）
+- https://pypi.org/project/pymilvus/3.0.7/

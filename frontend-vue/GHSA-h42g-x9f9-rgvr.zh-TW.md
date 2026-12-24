@@ -26,6 +26,8 @@ npm `vnu-jar` 與 Maven `nu.validator:validator` 26.12.22 之前，以及 `vnu.j
 
 升級到 26.12.22，並重啟服務或重建映像。修補版只使用啟動時預載的 schema、移除 Schematron 支援（CLI 的 `--schema` 不再接受 Schematron）、不再內附 Saxon。升級前：不要對不受信任的使用者開放服務，或由反向代理拒絕 `schema`／`preset` 不是 presets 檔內原值的請求（POST 本文與網址參數都要擋）。曾對外開放者，視為可能已遭入侵：檢查存取記錄中異常的 `schema`／`preset` 值（POST 本文常不會記錄），並輪替服務帳號讀得到的所有憑證。有 W3C 帳號的人，請把在其他地方重複使用的密碼改掉。
 
+2026-12-24 補充（Phoenix Security 2026-12-23，二手，連結待補）：PyPI 套件 html5validator 0.4.2 內含舊版 vnu.jar（20.6.30），不會有修補（PyPI 最新仍是 2022-05 的 0.4.2）；套件掃描工具看不到內含的 jar。只用來檢查自家 HTML 的風險低。目前仍無 CVE、公開 PoC 或其他受害者的回報。
+
 ## 是否需重啟／重新部署
 
 需要：升級後重啟服務，或重建並重新部署映像。

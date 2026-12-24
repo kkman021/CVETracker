@@ -26,6 +26,8 @@ npm `vnu-jar` and Maven `nu.validator:validator` before 26.12.22, plus `vnu.jar`
 
 Upgrade to 26.12.22 and restart the service or rebuild the image. The fix only uses schemas preloaded at startup, removes Schematron support (the CLI `--schema` option no longer accepts Schematron) and no longer bundles Saxon. Until then, do not expose the service to untrusted clients, or have a reverse proxy reject any request whose `schema` or `preset` is non-empty and not exactly a value from the presets file, in POST bodies as well as query strings. If an instance was reachable, treat it as possibly compromised: check access logs for unexpected `schema` or `preset` values (POST bodies are often not logged) and rotate any credentials the service user could read. Anyone with a W3C account should change passwords they reused elsewhere.
 
+Added 2026-12-24 (Phoenix Security, 2026-12-23, second-hand; link to be added): the PyPI package html5validator 0.4.2 bundles an old vnu.jar (20.6.30) and will not get the fix (PyPI shows 0.4.2, from 2022-05, as the latest release); package scanners do not see the bundled jar. Using it only to check your own HTML is low risk. Still no CVE, public PoC or other victims reported.
+
 ## Restart / redeploy required
 
 Yes: restart the service or rebuild and redeploy the image after upgrading.
