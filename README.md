@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 53 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 54 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -80,8 +80,9 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-114146 (ASP.NET Core SignalR authorization) | dotnet | 9.0 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md) |
 | CVE-2026-118740 (Aspire Dashboard missing authorization) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
 | CVE-2026-40372 (ASP.NET Core DataProtection signature) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
+| CVE-2026-70175 (ASP.NET Core Identity password reset) | dotnet | 8.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
 
-## Full index (94 items)
+## Full index (107 items)
 
 ### dotnet
 
@@ -107,9 +108,21 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-114146（P0-if-aspnetcore-signalr-used，CVSS 9.0）— [ZH](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md)
 - CVE-2026-118740（P0-if-aspire-dashboard-deployed，CVSS 9.1）— [ZH](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md)
 - CVE-2026-40372（P0-if-dataprotection-10.0.0-10.0.6-package-used，CVSS 9.1）— [ZH](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md)
-- CVE-2026-70175（high，CVSS 8.1）— [ZH](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md)
+- CVE-2026-70175（P0-if-aspnetcore-identity-used，CVSS 8.1）— [ZH](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md)
 - CVE-2026-114151（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114151.zh-TW.md) / [EN](dotnet/CVE-2026-114151.en.md)
 - CVE-2026-142212（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-142212.zh-TW.md) / [EN](dotnet/CVE-2026-142212.en.md)
+- CVE-2026-114147（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-114147.zh-TW.md) / [EN](dotnet/CVE-2026-114147.en.md)
+- CVE-2026-114149（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-114149.zh-TW.md) / [EN](dotnet/CVE-2026-114149.en.md)
+- CVE-2026-114154（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-114154.zh-TW.md) / [EN](dotnet/CVE-2026-114154.en.md)
+- CVE-2026-109475（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-109475.zh-TW.md) / [EN](dotnet/CVE-2026-109475.en.md)
+- CVE-2026-118747（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-118747.zh-TW.md) / [EN](dotnet/CVE-2026-118747.en.md)
+- CVE-2026-114157（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-114157.zh-TW.md) / [EN](dotnet/CVE-2026-114157.en.md)
+- CVE-2026-114155（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-114155.zh-TW.md) / [EN](dotnet/CVE-2026-114155.en.md)
+- CVE-2026-105544（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-105544.zh-TW.md) / [EN](dotnet/CVE-2026-105544.en.md)
+- CVE-2026-114152（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114152.zh-TW.md) / [EN](dotnet/CVE-2026-114152.en.md)
+- CVE-2026-114158（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114158.zh-TW.md) / [EN](dotnet/CVE-2026-114158.en.md)
+- CVE-2026-114159（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114159.zh-TW.md) / [EN](dotnet/CVE-2026-114159.en.md)
+- CVE-2026-118745（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
 
 ### azure
 
@@ -195,3 +208,4 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 
 - CVE-2026-105519（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
 - CVE-2026-145705（P0，CVSS 7.5）— [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
+- CVE-2026-126983（high，CVSS 7.4）— [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
