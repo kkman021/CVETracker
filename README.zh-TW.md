@@ -93,7 +93,7 @@
 | CVE-2026-102992（piscina 原型污染利用點） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
 | CVE-2026-62815（Microsoft QUIC 遠端執行（8 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
 
-## 全部索引（共 118 項）
+## 全部索引（共 119 項）
 
 ### dotnet
 
@@ -220,6 +220,7 @@
 - CVE-2026-14284（P0-if-keras-loads-untrusted-model-configs，CVSS 9.8）— [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md)
 - CVE-2026-96760（P0-if-authlib-jws-json-used，CVSS 9.8）— [繁中](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md)
 - CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
+- CVE-2026-155328（high，CVSS 7.5）— [繁中](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
 
 ### cloudflare
 

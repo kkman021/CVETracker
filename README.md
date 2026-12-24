@@ -93,7 +93,7 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-102992 (piscina prototype-pollution gadget) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
 | CVE-2026-62815 (Microsoft QUIC RCE, August) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
 
-## Full index (118 items)
+## Full index (119 items)
 
 ### dotnet
 
@@ -220,6 +220,7 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-14284（P0-if-keras-loads-untrusted-model-configs，CVSS 9.8）— [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md)
 - CVE-2026-96760（P0-if-authlib-jws-json-used，CVSS 9.8）— [ZH](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md)
 - CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
+- CVE-2026-155328（high，CVSS 7.5）— [ZH](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
 
 ### cloudflare
 
