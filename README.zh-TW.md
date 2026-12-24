@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 49 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 53 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -76,8 +76,12 @@
 | CVE-2026-70188（ASP.NET Core 請求走私） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
 | CVE-2026-105016（Microsoft QUIC 遠端執行） | dotnet | 9.8 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
 | CVE-2026-149991（Ocelot IP 封鎖清單繞過） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
+| CVE-2026-118741（ASP.NET Core Identity 重設密碼） | dotnet | 8.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118741.zh-TW.md) / [EN](dotnet/CVE-2026-118741.en.md) |
+| CVE-2026-114146（ASP.NET Core SignalR 授權） | dotnet | 9.0 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md) |
+| CVE-2026-118740（Aspire Dashboard 缺授權） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
+| CVE-2026-40372（ASP.NET Core DataProtection 簽章） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
 
-## 全部索引（共 86 項）
+## 全部索引（共 94 項）
 
 ### dotnet
 
@@ -99,6 +103,13 @@
 - CVE-2026-128081（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-128081.zh-TW.md) / [EN](dotnet/CVE-2026-128081.en.md)
 - CVE-2026-109478（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-109478.zh-TW.md) / [EN](dotnet/CVE-2026-109478.en.md)
 - CVE-2026-63344（high，CVSS 8.6）— [繁中](dotnet/CVE-2026-63344.zh-TW.md) / [EN](dotnet/CVE-2026-63344.en.md)
+- CVE-2026-118741（P0-if-aspnetcore-identity-scaffold-used，CVSS 8.1）— [繁中](dotnet/CVE-2026-118741.zh-TW.md) / [EN](dotnet/CVE-2026-118741.en.md)
+- CVE-2026-114146（P0-if-aspnetcore-signalr-used，CVSS 9.0）— [繁中](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md)
+- CVE-2026-118740（P0-if-aspire-dashboard-deployed，CVSS 9.1）— [繁中](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md)
+- CVE-2026-40372（P0-if-dataprotection-10.0.0-10.0.6-package-used，CVSS 9.1）— [繁中](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md)
+- CVE-2026-70175（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md)
+- CVE-2026-114151（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-114151.zh-TW.md) / [EN](dotnet/CVE-2026-114151.en.md)
+- CVE-2026-142212（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-142212.zh-TW.md) / [EN](dotnet/CVE-2026-142212.en.md)
 
 ### azure
 
@@ -143,6 +154,7 @@
 - CVE-2026-145650（P0-if-pnpm-12-global-virtual-store-enabled，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md)
 - CVE-2026-93606（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md)
 - CVE-2026-93603（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md)
+- CVE-2026-150239（high，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-150239.zh-TW.md) / [EN](frontend-vue/CVE-2026-150239.en.md)
 
 ### python
 
