@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 41 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 42 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -68,8 +68,9 @@
 | CVE-2026-104849（tinypool） | frontend-vue | 9.5 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
 | CVE-2026-116692（MLflow） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
 | CVE-2026-114612（LiteLLM Proxy） | python | 9.9 | —／未確認遭利用 | [繁中](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
+| CVE-2026-14284（Keras from_config） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
 
-## 全部索引（共 72 項）
+## 全部索引（共 74 項）
 
 ### dotnet
 
@@ -122,6 +123,7 @@
 - CVE-2026-154347（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-154347.zh-TW.md) / [EN](frontend-vue/CVE-2026-154347.en.md)
 - CVE-2026-155438（high，CVSS 7.6）— [繁中](frontend-vue/CVE-2026-155438.zh-TW.md) / [EN](frontend-vue/CVE-2026-155438.en.md)
 - CVE-2026-155673（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-155673.zh-TW.md) / [EN](frontend-vue/CVE-2026-155673.en.md)
+- CVE-2026-154395（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-154395.zh-TW.md) / [EN](frontend-vue/CVE-2026-154395.en.md)
 
 ### python
 
@@ -152,6 +154,7 @@
 - CVE-2026-86600（high，CVSS 8.2）— [繁中](python/CVE-2026-86600.zh-TW.md) / [EN](python/CVE-2026-86600.en.md)
 - CVE-2026-150361（high，CVSS 8.2）— [繁中](python/CVE-2026-150361.zh-TW.md) / [EN](python/CVE-2026-150361.en.md)
 - CVE-2026-141598（high，CVSS 8.2）— [繁中](python/CVE-2026-141598.zh-TW.md) / [EN](python/CVE-2026-141598.en.md)
+- CVE-2026-14284（P0-if-keras-loads-untrusted-model-configs，CVSS 9.8）— [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md)
 
 ### cloudflare
 

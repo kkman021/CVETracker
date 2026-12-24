@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 41 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 42 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -68,8 +68,9 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-104849 (tinypool) | frontend-vue | 9.5 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
 | CVE-2026-116692 (MLflow) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
 | CVE-2026-114612 (LiteLLM Proxy) | python | 9.9 | — / not confirmed exploited | [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
+| CVE-2026-14284 (Keras from_config) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
 
-## Full index (72 items)
+## Full index (74 items)
 
 ### dotnet
 
@@ -122,6 +123,7 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-154347（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-154347.zh-TW.md) / [EN](frontend-vue/CVE-2026-154347.en.md)
 - CVE-2026-155438（high，CVSS 7.6）— [ZH](frontend-vue/CVE-2026-155438.zh-TW.md) / [EN](frontend-vue/CVE-2026-155438.en.md)
 - CVE-2026-155673（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-155673.zh-TW.md) / [EN](frontend-vue/CVE-2026-155673.en.md)
+- CVE-2026-154395（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-154395.zh-TW.md) / [EN](frontend-vue/CVE-2026-154395.en.md)
 
 ### python
 
@@ -152,6 +154,7 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-86600（high，CVSS 8.2）— [ZH](python/CVE-2026-86600.zh-TW.md) / [EN](python/CVE-2026-86600.en.md)
 - CVE-2026-150361（high，CVSS 8.2）— [ZH](python/CVE-2026-150361.zh-TW.md) / [EN](python/CVE-2026-150361.en.md)
 - CVE-2026-141598（high，CVSS 8.2）— [ZH](python/CVE-2026-141598.zh-TW.md) / [EN](python/CVE-2026-141598.en.md)
+- CVE-2026-14284（P0-if-keras-loads-untrusted-model-configs，CVSS 9.8）— [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md)
 
 ### cloudflare
 
