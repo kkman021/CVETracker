@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 45 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 49 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -72,8 +72,12 @@
 | CVE-2026-145650（pnpm 全域虛擬儲存區） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
 | CVE-2026-93606（vm2 沙箱逃逸） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
 | CVE-2026-93603（vm2 沙箱逃逸） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
+| CVE-2026-88092（ASP.NET Core 請求走私） | dotnet | 9.4 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md) |
+| CVE-2026-70188（ASP.NET Core 請求走私） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
+| CVE-2026-105016（Microsoft QUIC 遠端執行） | dotnet | 9.8 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
+| CVE-2026-149991（Ocelot IP 封鎖清單繞過） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
 
-## 全部索引（共 77 項）
+## 全部索引（共 86 項）
 
 ### dotnet
 
@@ -86,6 +90,15 @@
 - CVE-2026-136567（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-136567.zh-TW.md) / [EN](dotnet/CVE-2026-136567.en.md)
 - CVE-2026-139922（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-139922.zh-TW.md) / [EN](dotnet/CVE-2026-139922.en.md)
 - CVE-2026-142748（P0，CVSS 9.8）— [繁中](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md)
+- CVE-2026-88092（P0-if-aspnetcore-kestrel-exposed，CVSS 9.4）— [繁中](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md)
+- CVE-2026-70188（P0-if-aspnetcore-kestrel-exposed，CVSS 9.1）— [繁中](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md)
+- CVE-2026-105016（P0-if-windows-quic-used，CVSS 9.8）— [繁中](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md)
+- CVE-2026-149991（P0-if-ocelot-ip-block-list-used，CVSS 9.3）— [繁中](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md)
+- CVE-2026-70035（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-70035.zh-TW.md) / [EN](dotnet/CVE-2026-70035.en.md)
+- CVE-2026-70007（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-70007.zh-TW.md) / [EN](dotnet/CVE-2026-70007.en.md)
+- CVE-2026-128081（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-128081.zh-TW.md) / [EN](dotnet/CVE-2026-128081.en.md)
+- CVE-2026-109478（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-109478.zh-TW.md) / [EN](dotnet/CVE-2026-109478.en.md)
+- CVE-2026-63344（high，CVSS 8.6）— [繁中](dotnet/CVE-2026-63344.zh-TW.md) / [EN](dotnet/CVE-2026-63344.en.md)
 
 ### azure
 

@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 45 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 49 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -72,8 +72,12 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-145650 (pnpm global virtual store) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
 | CVE-2026-93606 (vm2 sandbox escape) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
 | CVE-2026-93603 (vm2 sandbox escape) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
+| CVE-2026-88092 (ASP.NET Core request smuggling) | dotnet | 9.4 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md) |
+| CVE-2026-70188 (ASP.NET Core request smuggling) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
+| CVE-2026-105016 (Microsoft QUIC RCE) | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
+| CVE-2026-149991 (Ocelot IP block list bypass) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
 
-## Full index (77 items)
+## Full index (86 items)
 
 ### dotnet
 
@@ -86,6 +90,15 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-136567（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-136567.zh-TW.md) / [EN](dotnet/CVE-2026-136567.en.md)
 - CVE-2026-139922（high，CVSS 8.1）— [ZH](dotnet/CVE-2026-139922.zh-TW.md) / [EN](dotnet/CVE-2026-139922.en.md)
 - CVE-2026-142748（P0，CVSS 9.8）— [ZH](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md)
+- CVE-2026-88092（P0-if-aspnetcore-kestrel-exposed，CVSS 9.4）— [ZH](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md)
+- CVE-2026-70188（P0-if-aspnetcore-kestrel-exposed，CVSS 9.1）— [ZH](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md)
+- CVE-2026-105016（P0-if-windows-quic-used，CVSS 9.8）— [ZH](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md)
+- CVE-2026-149991（P0-if-ocelot-ip-block-list-used，CVSS 9.3）— [ZH](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md)
+- CVE-2026-70035（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-70035.zh-TW.md) / [EN](dotnet/CVE-2026-70035.en.md)
+- CVE-2026-70007（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-70007.zh-TW.md) / [EN](dotnet/CVE-2026-70007.en.md)
+- CVE-2026-128081（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-128081.zh-TW.md) / [EN](dotnet/CVE-2026-128081.en.md)
+- CVE-2026-109478（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-109478.zh-TW.md) / [EN](dotnet/CVE-2026-109478.en.md)
+- CVE-2026-63344（high，CVSS 8.6）— [ZH](dotnet/CVE-2026-63344.zh-TW.md) / [EN](dotnet/CVE-2026-63344.en.md)
 
 ### azure
 
