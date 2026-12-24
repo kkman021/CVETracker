@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 42 項）。
+基準日：2026-12-24（涵蓋 2026-11-24 至 2026-12-24 首次記錄、severity 以 P0 開頭者，共 45 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -69,8 +69,11 @@
 | CVE-2026-116692（MLflow） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
 | CVE-2026-114612（LiteLLM Proxy） | python | 9.9 | —／未確認遭利用 | [繁中](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
 | CVE-2026-14284（Keras from_config） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
+| CVE-2026-145650（pnpm 全域虛擬儲存區） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
+| CVE-2026-93606（vm2 沙箱逃逸） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
+| CVE-2026-93603（vm2 沙箱逃逸） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
 
-## 全部索引（共 74 項）
+## 全部索引（共 77 項）
 
 ### dotnet
 
@@ -124,6 +127,9 @@
 - CVE-2026-155438（high，CVSS 7.6）— [繁中](frontend-vue/CVE-2026-155438.zh-TW.md) / [EN](frontend-vue/CVE-2026-155438.en.md)
 - CVE-2026-155673（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-155673.zh-TW.md) / [EN](frontend-vue/CVE-2026-155673.en.md)
 - CVE-2026-154395（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-154395.zh-TW.md) / [EN](frontend-vue/CVE-2026-154395.en.md)
+- CVE-2026-145650（P0-if-pnpm-12-global-virtual-store-enabled，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md)
+- CVE-2026-93606（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md)
+- CVE-2026-93603（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md)
 
 ### python
 

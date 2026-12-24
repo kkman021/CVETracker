@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 42 items).
+As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 45 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -69,8 +69,11 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-116692 (MLflow) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
 | CVE-2026-114612 (LiteLLM Proxy) | python | 9.9 | — / not confirmed exploited | [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
 | CVE-2026-14284 (Keras from_config) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
+| CVE-2026-145650 (pnpm global virtual store) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
+| CVE-2026-93606 (vm2 sandbox escape) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
+| CVE-2026-93603 (vm2 sandbox escape) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
 
-## Full index (74 items)
+## Full index (77 items)
 
 ### dotnet
 
@@ -124,6 +127,9 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-155438（high，CVSS 7.6）— [ZH](frontend-vue/CVE-2026-155438.zh-TW.md) / [EN](frontend-vue/CVE-2026-155438.en.md)
 - CVE-2026-155673（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-155673.zh-TW.md) / [EN](frontend-vue/CVE-2026-155673.en.md)
 - CVE-2026-154395（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-154395.zh-TW.md) / [EN](frontend-vue/CVE-2026-154395.en.md)
+- CVE-2026-145650（P0-if-pnpm-12-global-virtual-store-enabled，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md)
+- CVE-2026-93606（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md)
+- CVE-2026-93603（P0-if-vm2-runs-untrusted-code，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md)
 
 ### python
 
