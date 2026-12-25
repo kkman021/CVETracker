@@ -97,7 +97,7 @@
 | CVE-2026-159420（Convex Auth 登入次數限制繞過） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
 | CVE-2026-159421（Convex Auth 驗證碼暴力猜測） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
 
-## 全部索引（共 123 項）
+## 全部索引（共 127 項）
 
 ### dotnet
 
@@ -195,6 +195,9 @@
 - CVE-2026-159417（Convex Auth 簡訊登入帳號接管；P0-if-convex-auth-v1-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md)
 - CVE-2026-159420（Convex Auth 登入次數限制繞過；P0-if-convex-auth-v1-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md)
 - CVE-2026-159421（Convex Auth 驗證碼暴力猜測；P0-if-convex-auth-v1-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md)
+- CVE-2026-144776（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-144776.zh-TW.md) / [EN](frontend-vue/CVE-2026-144776.en.md)
+- CVE-2026-137058（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-137058.zh-TW.md) / [EN](frontend-vue/CVE-2026-137058.en.md)
+- CVE-2026-134322（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-134322.zh-TW.md) / [EN](frontend-vue/CVE-2026-134322.en.md)
 
 ### python
 
@@ -229,6 +232,7 @@
 - CVE-2026-96760（P0-if-authlib-jws-json-used，CVSS 9.8）— [繁中](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md)
 - CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
 - CVE-2026-155328（high，CVSS 7.5）— [繁中](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
+- GHSA-6vh8-p8w5-5x5q（high，惡意套件，尚無 CVE）— [繁中](python/GHSA-6vh8-p8w5-5x5q.zh-TW.md) / [EN](python/GHSA-6vh8-p8w5-5x5q.en.md)
 
 ### cloudflare
 

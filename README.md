@@ -97,7 +97,7 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | CVE-2026-159420 (Convex Auth sign-in rate-limit bypass) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
 | CVE-2026-159421 (Convex Auth verification-code brute force) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
 
-## Full index (123 items)
+## Full index (127 items)
 
 ### dotnet
 
@@ -195,6 +195,9 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-159417 (Convex Auth phone sign-in account takeover; P0-if-convex-auth-v1-used, CVSS 9.3) — [ZH](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md)
 - CVE-2026-159420 (Convex Auth sign-in rate-limit bypass; P0-if-convex-auth-v1-used, CVSS 9.1) — [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md)
 - CVE-2026-159421 (Convex Auth verification-code brute force; P0-if-convex-auth-v1-used, CVSS 9.1) — [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md)
+- CVE-2026-144776（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-144776.zh-TW.md) / [EN](frontend-vue/CVE-2026-144776.en.md)
+- CVE-2026-137058（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-137058.zh-TW.md) / [EN](frontend-vue/CVE-2026-137058.en.md)
+- CVE-2026-134322（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-134322.zh-TW.md) / [EN](frontend-vue/CVE-2026-134322.en.md)
 
 ### python
 
@@ -229,6 +232,7 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-96760（P0-if-authlib-jws-json-used，CVSS 9.8）— [ZH](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md)
 - CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
 - CVE-2026-155328（high，CVSS 7.5）— [ZH](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
+- GHSA-6vh8-p8w5-5x5q（high，malicious package，no CVE）— [ZH](python/GHSA-6vh8-p8w5-5x5q.zh-TW.md) / [EN](python/GHSA-6vh8-p8w5-5x5q.en.md)
 
 ### cloudflare
 
