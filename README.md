@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity starting with P0; 66 items).
+As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 69 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -93,8 +93,11 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 | CVE-2026-102992 (piscina prototype-pollution gadget) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
 | CVE-2026-62815 (Microsoft QUIC RCE, August) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
 | GHSA-jhmh-wq24-gp3p (Vercel eve RCE, no CVE) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
+| CVE-2026-159417 (Convex Auth phone sign-in account takeover) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
+| CVE-2026-159420 (Convex Auth sign-in rate-limit bypass) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
+| CVE-2026-159421 (Convex Auth verification-code brute force) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
 
-## Full index (120 items)
+## Full index (123 items)
 
 ### dotnet
 
@@ -189,6 +192,9 @@ As of 2026-12-24 (first recorded from 2026-11-24 to 2026-12-24, severity startin
 - CVE-2026-102829（P0-if-simple-git-forwards-untrusted-env，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md)
 - CVE-2026-102992（P0-if-piscina-with-prototype-pollution，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md)
 - GHSA-jhmh-wq24-gp3p (Vercel eve RCE, no CVE; P0-if-eve-self-hosted, CVSS 9.3) — [ZH](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md)
+- CVE-2026-159417 (Convex Auth phone sign-in account takeover; P0-if-convex-auth-v1-used, CVSS 9.3) — [ZH](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md)
+- CVE-2026-159420 (Convex Auth sign-in rate-limit bypass; P0-if-convex-auth-v1-used, CVSS 9.1) — [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md)
+- CVE-2026-159421 (Convex Auth verification-code brute force; P0-if-convex-auth-v1-used, CVSS 9.1) — [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md)
 
 ### python
 
