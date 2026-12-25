@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 76 items).
+As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 81 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -103,8 +103,13 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | CVE-2026-128008 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
 | CVE-2026-128142 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
 | CVE-2026-128170 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
+| CVE-2026-70024 (Windows IIS remote code execution (October)) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md) |
+| CVE-2026-83910 (RPC Runtime Library remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md) |
+| CVE-2026-97816 (Microsoft OpenSSH for Windows remote code execution (October)) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
+| CVE-2026-85844 (Windows Kerberos elevation of privilege) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
+| CVE-2026-119961 (Windows IIS remote code execution (November)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
 
-## Full index (134 items)
+## Full index (141 items)
 
 ### dotnet
 
@@ -146,6 +151,7 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-114159（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-114159.zh-TW.md) / [EN](dotnet/CVE-2026-114159.en.md)
 - CVE-2026-118745（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
 - CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [ZH](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
+- CVE-2026-108398（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-108398.zh-TW.md) / [EN](dotnet/CVE-2026-108398.en.md)
 
 ### azure
 
@@ -240,6 +246,7 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
 - CVE-2026-155328（high，CVSS 7.5）— [ZH](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
 - GHSA-6vh8-p8w5-5x5q（high，malicious package，no CVE）— [ZH](python/GHSA-6vh8-p8w5-5x5q.zh-TW.md) / [EN](python/GHSA-6vh8-p8w5-5x5q.en.md)
+- CVE-2026-85925（high，CVSS 8.2）— [ZH](python/CVE-2026-85925.zh-TW.md) / [EN](python/CVE-2026-85925.en.md)
 
 ### cloudflare
 
@@ -258,3 +265,8 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-128008（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md)
 - CVE-2026-128142（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md)
 - CVE-2026-128170（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md)
+- CVE-2026-70024（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md)
+- CVE-2026-83910（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md)
+- CVE-2026-97816（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md)
+- CVE-2026-85844（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md)
+- CVE-2026-119961（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md)

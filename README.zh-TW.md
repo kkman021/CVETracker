@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 76 項）。
+基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 81 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -103,8 +103,13 @@
 | CVE-2026-128008（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
 | CVE-2026-128142（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
 | CVE-2026-128170（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
+| CVE-2026-70024（Windows IIS 遠端執行程式碼（10 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md) |
+| CVE-2026-83910（RPC Runtime Library 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md) |
+| CVE-2026-97816（Microsoft OpenSSH for Windows 遠端執行程式碼（10 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
+| CVE-2026-85844（Windows Kerberos 權限提升） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
+| CVE-2026-119961（Windows IIS 遠端執行程式碼（11 月）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
 
-## 全部索引（共 134 項）
+## 全部索引（共 141 項）
 
 ### dotnet
 
@@ -146,6 +151,7 @@
 - CVE-2026-114159（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-114159.zh-TW.md) / [EN](dotnet/CVE-2026-114159.en.md)
 - CVE-2026-118745（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
 - CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
+- CVE-2026-108398（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-108398.zh-TW.md) / [EN](dotnet/CVE-2026-108398.en.md)
 
 ### azure
 
@@ -240,6 +246,7 @@
 - CVE-2026-63374（P0-if-anyio-tls-to-idn-hosts，CVSS 9.3）— [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md)
 - CVE-2026-155328（high，CVSS 7.5）— [繁中](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
 - GHSA-6vh8-p8w5-5x5q（high，惡意套件，尚無 CVE）— [繁中](python/GHSA-6vh8-p8w5-5x5q.zh-TW.md) / [EN](python/GHSA-6vh8-p8w5-5x5q.en.md)
+- CVE-2026-85925（high，CVSS 8.2）— [繁中](python/CVE-2026-85925.zh-TW.md) / [EN](python/CVE-2026-85925.en.md)
 
 ### cloudflare
 
@@ -258,3 +265,8 @@
 - CVE-2026-128008（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md)
 - CVE-2026-128142（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md)
 - CVE-2026-128170（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md)
+- CVE-2026-70024（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md)
+- CVE-2026-83910（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md)
+- CVE-2026-97816（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md)
+- CVE-2026-85844（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md)
+- CVE-2026-119961（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md)
