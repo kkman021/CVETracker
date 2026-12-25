@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 92 items).
+As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 111 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -119,8 +119,27 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | GHSA-955r-262c-33jc (telnyx PyPI compromise, 4.87.1 and 4.87.2, TeamPCP, no CVE) | python | — | — / malicious releases published | [ZH](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
 | CVE-2026-102268 (PyJWT signature check bypass with reformatted public-key PEM) | python | 9.1 | — / not confirmed exploited | [ZH](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
 | CVE-2026-110858 (GitPython command injection via Remote.pull() refspec) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
+| CVE-2021-23758 (AjaxPro / Ajax.NET Professional deserialization RCE) | dotnet | 8.1 | KEV / exploited | [ZH](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md) |
+| CVE-2026-48710 (Starlette BadHost: malformed Host header bypasses path-based checks) | python | 6.5 | KEV / exploited | [ZH](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md) |
+| CVE-2026-59822 (LiteLLM MCP authentication bypass) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md) |
+| CVE-2026-33824 (Windows IKE Service Extensions remote code execution) | windows-iis | 9.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md) |
+| CVE-2026-96951 (Windows Shell security feature bypass) | windows-iis | 8.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md) |
+| CVE-2026-81963 (Windows Update Stack elevation of privilege) | windows-iis | 7.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md) |
+| CVE-2026-85880 (Windows ALPC elevation of privilege) | windows-iis | 7.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md) |
+| CVE-2026-68820 (Windows Ancillary Function Driver for WinSock elevation of privilege) | windows-iis | 7.0 | KEV / exploited | [ZH](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md) |
+| CVE-2026-32202 (Windows Shell spoofing) | windows-iis | 4.3 | KEV / exploited | [ZH](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md) |
+| GHSA-5jj9-3vg7-7785 (AsyncAPI npm compromise, Miasma RAT, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md) |
+| CVE-2025-54313 (eslint-config-prettier npm compromise (Windows malware)) | frontend-vue | 7.5 | KEV / exploited | [ZH](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md) |
+| CVE-2026-101894 (decompress path traversal via symlink chain) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md) |
+| CVE-2026-100721 (vm2 NodeVM custom resolver sandbox escape) | frontend-vue | 9.5 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md) |
+| CVE-2026-103922 (Capacitor remote content loaded at the app origin) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md) |
+| CVE-2026-114139 (@sentry/nextjs middleware bypass with tunnelRoute) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md) |
+| CVE-2026-96620 (Claude Agent SDK for Python argument injection via resume) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md) |
+| CVE-2026-114053 (vLLM RCE via client-chosen code_revision) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
+| CVE-2026-77244 (mcp-atlassian HTTP transport authentication bypass) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
+| CVE-2025-62593 (Ray RCE via DNS rebinding from Firefox or Safari) | python | 9.4 | KEV / exploited | [ZH](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
 
-## Full index (153 items)
+## Full index (173 items)
 
 ### dotnet
 
@@ -163,6 +182,7 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-118745（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
 - CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [ZH](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
 - CVE-2026-108398（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-108398.zh-TW.md) / [EN](dotnet/CVE-2026-108398.en.md)
+- CVE-2021-23758（P0-if-ajaxpro-used，CVSS 8.1）— [ZH](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md)
 
 ### azure
 
@@ -225,6 +245,13 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - GHSA-3p9h-f68w-m6fx（keyv / cacheable npm worm, no CVE; P0-if-malicious-versions-installed）— [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md)
 - CVE-2026-45321（P0-if-malicious-versions-installed，CVSS 9.6）— [ZH](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md)
 - GHSA-fw8c-xr5c-95f9（axios npm compromise (1.14.1 and 0.30.4), no CVE; P0-if-malicious-versions-installed）— [ZH](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md)
+- GHSA-5jj9-3vg7-7785（AsyncAPI npm compromise (Miasma RAT), no CVE; P0-if-malicious-versions-installed）— [ZH](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md)
+- CVE-2025-54313（P0-if-malicious-versions-installed-on-windows，CVSS 7.5）— [ZH](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md)
+- CVE-2026-101894（P0-if-untrusted-archives-extracted，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md)
+- CVE-2026-100721（P0-if-vm2-nodevm-custom-resolver-used，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md)
+- CVE-2025-31125（high，CVSS 5.3）— [ZH](frontend-vue/CVE-2025-31125.zh-TW.md) / [EN](frontend-vue/CVE-2025-31125.en.md)
+- CVE-2026-103922（P0-if-capacitor-app-used，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md)
+- CVE-2026-114139（P0-if-sentry-nextjs-tunnelroute-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md)
 
 ### python
 
@@ -265,6 +292,12 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - GHSA-955r-262c-33jc（telnyx PyPI compromise (4.87.1 and 4.87.2, TeamPCP), no CVE; P0-if-malicious-versions-installed）— [ZH](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md)
 - CVE-2026-102268（P0-if-pyjwt-mixes-hmac-and-asymmetric-algorithms，CVSS 9.1）— [ZH](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md)
 - CVE-2026-110858（P0-if-gitpython-pull-refspec-is-externally-controlled，CVSS 9.2）— [ZH](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md)
+- CVE-2026-48710（P0-if-starlette-path-based-auth-used，CVSS 6.5）— [ZH](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md)
+- CVE-2026-59822（P0-if-litellm-proxy-used，CVSS 8.8）— [ZH](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md)
+- CVE-2026-96620（P0-if-agent-sdk-resume-takes-untrusted-input，CVSS 9.2）— [ZH](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md)
+- CVE-2026-114053（P0-if-vllm-trust-remote-code-used，CVSS 9.2）— [ZH](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md)
+- CVE-2026-77244（P0-if-mcp-atlassian-http-transport-used，CVSS 10.0）— [ZH](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md)
+- CVE-2025-62593（P0-if-ray-used-on-developer-machines，CVSS 9.4）— [ZH](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md)
 
 ### cloudflare
 
@@ -293,3 +326,9 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-129192（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md)
 - CVE-2026-119958（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md)
 - CVE-2026-125604（high，CVSS 7.5）— [ZH](windows-iis/CVE-2026-125604.zh-TW.md) / [EN](windows-iis/CVE-2026-125604.en.md)
+- CVE-2026-33824（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md)
+- CVE-2026-96951（P0，CVSS 8.8）— [ZH](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md)
+- CVE-2026-81963（P0，CVSS 7.8）— [ZH](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md)
+- CVE-2026-85880（P0，CVSS 7.8）— [ZH](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md)
+- CVE-2026-68820（P0，CVSS 7.0）— [ZH](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md)
+- CVE-2026-32202（P0，CVSS 4.3）— [ZH](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md)

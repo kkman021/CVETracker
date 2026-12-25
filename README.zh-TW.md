@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 92 項）。
+基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 111 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -119,8 +119,27 @@
 | GHSA-955r-262c-33jc（telnyx PyPI 遭植入 4.87.1、4.87.2（TeamPCP），尚無 CVE） | python | — | — / 惡意版本已上架 | [繁中](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
 | CVE-2026-102268（PyJWT 公鑰 PEM 格式變形繞過簽章檢查） | python | 9.1 | —／未確認遭利用 | [繁中](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
 | CVE-2026-110858（GitPython Remote.pull() refspec 命令注入） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
+| CVE-2021-23758（AjaxPro／Ajax.NET Professional 反序列化 RCE） | dotnet | 8.1 | KEV / 已利用 | [繁中](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md) |
+| CVE-2026-48710（Starlette BadHost：異常 Host 標頭繞過以路徑判斷的檢查） | python | 6.5 | KEV / 已利用 | [繁中](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md) |
+| CVE-2026-59822（LiteLLM MCP 驗證繞過） | python | 8.8 | KEV / 已利用 | [繁中](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md) |
+| CVE-2026-33824（Windows IKE 服務擴充遠端執行程式碼） | windows-iis | 9.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md) |
+| CVE-2026-96951（Windows Shell 安全功能繞過） | windows-iis | 8.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md) |
+| CVE-2026-81963（Windows Update Stack 權限提升） | windows-iis | 7.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md) |
+| CVE-2026-85880（Windows ALPC 權限提升） | windows-iis | 7.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md) |
+| CVE-2026-68820（Windows WinSock 輔助函式驅動程式權限提升） | windows-iis | 7.0 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md) |
+| CVE-2026-32202（Windows Shell 欺騙） | windows-iis | 4.3 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md) |
+| GHSA-5jj9-3vg7-7785（AsyncAPI npm 遭植入 Miasma RAT，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md) |
+| CVE-2025-54313（eslint-config-prettier npm 遭植入（Windows 惡意程式）） | frontend-vue | 7.5 | KEV / 已利用 | [繁中](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md) |
+| CVE-2026-101894（decompress 經符號連結鏈的路徑穿越） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md) |
+| CVE-2026-100721（vm2 NodeVM 自訂 resolver 沙箱逃逸） | frontend-vue | 9.5 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md) |
+| CVE-2026-103922（Capacitor 遠端內容以 App 來源載入） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md) |
+| CVE-2026-114139（@sentry/nextjs tunnelRoute 繞過 middleware） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md) |
+| CVE-2026-96620（Claude Agent SDK（Python）resume 參數注入） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md) |
+| CVE-2026-114053（vLLM 由用戶端指定 code_revision 執行程式碼） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
+| CVE-2026-77244（mcp-atlassian HTTP 傳輸驗證繞過） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
+| CVE-2025-62593（Ray 經 Firefox／Safari DNS rebinding 遠端執行程式碼） | python | 9.4 | KEV / 已利用 | [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
 
-## 全部索引（共 153 項）
+## 全部索引（共 173 項）
 
 ### dotnet
 
@@ -163,6 +182,7 @@
 - CVE-2026-118745（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-118745.zh-TW.md) / [EN](dotnet/CVE-2026-118745.en.md)
 - CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
 - CVE-2026-108398（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-108398.zh-TW.md) / [EN](dotnet/CVE-2026-108398.en.md)
+- CVE-2021-23758（P0-if-ajaxpro-used，CVSS 8.1）— [繁中](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md)
 
 ### azure
 
@@ -225,6 +245,13 @@
 - GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE；P0-if-malicious-versions-installed）— [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md)
 - CVE-2026-45321（P0-if-malicious-versions-installed，CVSS 9.6）— [繁中](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md)
 - GHSA-fw8c-xr5c-95f9（axios npm 遭植入 1.14.1、0.30.4，尚無 CVE；P0-if-malicious-versions-installed）— [繁中](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md)
+- GHSA-5jj9-3vg7-7785（AsyncAPI npm 遭植入 Miasma RAT，尚無 CVE；P0-if-malicious-versions-installed）— [繁中](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md)
+- CVE-2025-54313（P0-if-malicious-versions-installed-on-windows，CVSS 7.5）— [繁中](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md)
+- CVE-2026-101894（P0-if-untrusted-archives-extracted，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md)
+- CVE-2026-100721（P0-if-vm2-nodevm-custom-resolver-used，CVSS 9.5）— [繁中](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md)
+- CVE-2025-31125（high，CVSS 5.3）— [繁中](frontend-vue/CVE-2025-31125.zh-TW.md) / [EN](frontend-vue/CVE-2025-31125.en.md)
+- CVE-2026-103922（P0-if-capacitor-app-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md)
+- CVE-2026-114139（P0-if-sentry-nextjs-tunnelroute-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md)
 
 ### python
 
@@ -265,6 +292,12 @@
 - GHSA-955r-262c-33jc（telnyx PyPI 遭植入 4.87.1、4.87.2（TeamPCP），尚無 CVE；P0-if-malicious-versions-installed）— [繁中](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md)
 - CVE-2026-102268（P0-if-pyjwt-mixes-hmac-and-asymmetric-algorithms，CVSS 9.1）— [繁中](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md)
 - CVE-2026-110858（P0-if-gitpython-pull-refspec-is-externally-controlled，CVSS 9.2）— [繁中](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md)
+- CVE-2026-48710（P0-if-starlette-path-based-auth-used，CVSS 6.5）— [繁中](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md)
+- CVE-2026-59822（P0-if-litellm-proxy-used，CVSS 8.8）— [繁中](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md)
+- CVE-2026-96620（P0-if-agent-sdk-resume-takes-untrusted-input，CVSS 9.2）— [繁中](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md)
+- CVE-2026-114053（P0-if-vllm-trust-remote-code-used，CVSS 9.2）— [繁中](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md)
+- CVE-2026-77244（P0-if-mcp-atlassian-http-transport-used，CVSS 10.0）— [繁中](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md)
+- CVE-2025-62593（P0-if-ray-used-on-developer-machines，CVSS 9.4）— [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md)
 
 ### cloudflare
 
@@ -293,3 +326,9 @@
 - CVE-2026-129192（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md)
 - CVE-2026-119958（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md)
 - CVE-2026-125604（high，CVSS 7.5）— [繁中](windows-iis/CVE-2026-125604.zh-TW.md) / [EN](windows-iis/CVE-2026-125604.en.md)
+- CVE-2026-33824（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md)
+- CVE-2026-96951（P0，CVSS 8.8）— [繁中](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md)
+- CVE-2026-81963（P0，CVSS 7.8）— [繁中](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md)
+- CVE-2026-85880（P0，CVSS 7.8）— [繁中](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md)
+- CVE-2026-68820（P0，CVSS 7.0）— [繁中](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md)
+- CVE-2026-32202（P0，CVSS 4.3）— [繁中](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md)
