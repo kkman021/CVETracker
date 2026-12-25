@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 86 items).
+As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 92 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -113,8 +113,14 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | CVE-2026-129192 (Line Printer Daemon (LPD) service remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
 | CVE-2026-119958 (Windows LDAP remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
 | GHSA-3p9h-f68w-m6fx (keyv / cacheable npm worm, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
+| CVE-2026-45321 (TanStack npm worm, Mini Shai-Hulud, 84 malicious versions of 42 @tanstack/* packages) | frontend-vue | 9.6 | KEV / exploited | [ZH](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md) |
+| GHSA-fw8c-xr5c-95f9 (axios npm compromise, 1.14.1 and 0.30.4, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md) |
+| GHSA-5mg7-485q-xm76 (LiteLLM PyPI compromise, 1.82.7 and 1.82.8, TeamPCP, no CVE) | python | — | — / malicious releases published | [ZH](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md) |
+| GHSA-955r-262c-33jc (telnyx PyPI compromise, 4.87.1 and 4.87.2, TeamPCP, no CVE) | python | — | — / malicious releases published | [ZH](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
+| CVE-2026-102268 (PyJWT signature check bypass with reformatted public-key PEM) | python | 9.1 | — / not confirmed exploited | [ZH](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
+| CVE-2026-110858 (GitPython command injection via Remote.pull() refspec) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
 
-## Full index (147 items)
+## Full index (153 items)
 
 ### dotnet
 
@@ -217,6 +223,8 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-137058（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-137058.zh-TW.md) / [EN](frontend-vue/CVE-2026-137058.en.md)
 - CVE-2026-134322（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-134322.zh-TW.md) / [EN](frontend-vue/CVE-2026-134322.en.md)
 - GHSA-3p9h-f68w-m6fx（keyv / cacheable npm worm, no CVE; P0-if-malicious-versions-installed）— [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md)
+- CVE-2026-45321（P0-if-malicious-versions-installed，CVSS 9.6）— [ZH](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md)
+- GHSA-fw8c-xr5c-95f9（axios npm compromise (1.14.1 and 0.30.4), no CVE; P0-if-malicious-versions-installed）— [ZH](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md)
 
 ### python
 
@@ -253,6 +261,10 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-155328（high，CVSS 7.5）— [ZH](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
 - GHSA-6vh8-p8w5-5x5q（high，malicious package，no CVE）— [ZH](python/GHSA-6vh8-p8w5-5x5q.zh-TW.md) / [EN](python/GHSA-6vh8-p8w5-5x5q.en.md)
 - CVE-2026-85925（high，CVSS 8.2）— [ZH](python/CVE-2026-85925.zh-TW.md) / [EN](python/CVE-2026-85925.en.md)
+- GHSA-5mg7-485q-xm76（LiteLLM PyPI compromise (1.82.7 and 1.82.8, TeamPCP), no CVE; P0-if-malicious-versions-installed）— [ZH](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md)
+- GHSA-955r-262c-33jc（telnyx PyPI compromise (4.87.1 and 4.87.2, TeamPCP), no CVE; P0-if-malicious-versions-installed）— [ZH](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md)
+- CVE-2026-102268（P0-if-pyjwt-mixes-hmac-and-asymmetric-algorithms，CVSS 9.1）— [ZH](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md)
+- CVE-2026-110858（P0-if-gitpython-pull-refspec-is-externally-controlled，CVSS 9.2）— [ZH](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md)
 
 ### cloudflare
 

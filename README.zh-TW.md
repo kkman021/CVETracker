@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 86 項）。
+基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 92 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -113,8 +113,14 @@
 | CVE-2026-129192（Line Printer Daemon（LPD）服務遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
 | CVE-2026-119958（Windows LDAP 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
 | GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
+| CVE-2026-45321（TanStack npm 蠕蟲 Mini Shai-Hulud，42 個 @tanstack/* 套件共 84 個惡意版本） | frontend-vue | 9.6 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md) |
+| GHSA-fw8c-xr5c-95f9（axios npm 遭植入 1.14.1、0.30.4，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md) |
+| GHSA-5mg7-485q-xm76（LiteLLM PyPI 遭植入 1.82.7、1.82.8（TeamPCP），尚無 CVE） | python | — | — / 惡意版本已上架 | [繁中](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md) |
+| GHSA-955r-262c-33jc（telnyx PyPI 遭植入 4.87.1、4.87.2（TeamPCP），尚無 CVE） | python | — | — / 惡意版本已上架 | [繁中](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
+| CVE-2026-102268（PyJWT 公鑰 PEM 格式變形繞過簽章檢查） | python | 9.1 | —／未確認遭利用 | [繁中](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
+| CVE-2026-110858（GitPython Remote.pull() refspec 命令注入） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
 
-## 全部索引（共 147 項）
+## 全部索引（共 153 項）
 
 ### dotnet
 
@@ -217,6 +223,8 @@
 - CVE-2026-137058（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-137058.zh-TW.md) / [EN](frontend-vue/CVE-2026-137058.en.md)
 - CVE-2026-134322（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-134322.zh-TW.md) / [EN](frontend-vue/CVE-2026-134322.en.md)
 - GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE；P0-if-malicious-versions-installed）— [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md)
+- CVE-2026-45321（P0-if-malicious-versions-installed，CVSS 9.6）— [繁中](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md)
+- GHSA-fw8c-xr5c-95f9（axios npm 遭植入 1.14.1、0.30.4，尚無 CVE；P0-if-malicious-versions-installed）— [繁中](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md)
 
 ### python
 
@@ -253,6 +261,10 @@
 - CVE-2026-155328（high，CVSS 7.5）— [繁中](python/CVE-2026-155328.zh-TW.md) / [EN](python/CVE-2026-155328.en.md)
 - GHSA-6vh8-p8w5-5x5q（high，惡意套件，尚無 CVE）— [繁中](python/GHSA-6vh8-p8w5-5x5q.zh-TW.md) / [EN](python/GHSA-6vh8-p8w5-5x5q.en.md)
 - CVE-2026-85925（high，CVSS 8.2）— [繁中](python/CVE-2026-85925.zh-TW.md) / [EN](python/CVE-2026-85925.en.md)
+- GHSA-5mg7-485q-xm76（LiteLLM PyPI 遭植入 1.82.7、1.82.8（TeamPCP），尚無 CVE；P0-if-malicious-versions-installed）— [繁中](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md)
+- GHSA-955r-262c-33jc（telnyx PyPI 遭植入 4.87.1、4.87.2（TeamPCP），尚無 CVE；P0-if-malicious-versions-installed）— [繁中](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md)
+- CVE-2026-102268（P0-if-pyjwt-mixes-hmac-and-asymmetric-algorithms，CVSS 9.1）— [繁中](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md)
+- CVE-2026-110858（P0-if-gitpython-pull-refspec-is-externally-controlled，CVSS 9.2）— [繁中](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md)
 
 ### cloudflare
 
