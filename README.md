@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 81 items).
+As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 86 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -108,8 +108,13 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | CVE-2026-97816 (Microsoft OpenSSH for Windows remote code execution (October)) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
 | CVE-2026-85844 (Windows Kerberos elevation of privilege) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
 | CVE-2026-119961 (Windows IIS remote code execution (November)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
+| CVE-2026-122206 (Windows DNS remote code execution (use-after-free)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md) |
+| CVE-2026-142747 (Windows DNS remote code execution (use-after-free, second issue)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md) |
+| CVE-2026-129192 (Line Printer Daemon (LPD) service remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
+| CVE-2026-119958 (Windows LDAP remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
+| GHSA-3p9h-f68w-m6fx (keyv / cacheable npm worm, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
 
-## Full index (141 items)
+## Full index (147 items)
 
 ### dotnet
 
@@ -211,6 +216,7 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-144776（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-144776.zh-TW.md) / [EN](frontend-vue/CVE-2026-144776.en.md)
 - CVE-2026-137058（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-137058.zh-TW.md) / [EN](frontend-vue/CVE-2026-137058.en.md)
 - CVE-2026-134322（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-134322.zh-TW.md) / [EN](frontend-vue/CVE-2026-134322.en.md)
+- GHSA-3p9h-f68w-m6fx（keyv / cacheable npm worm, no CVE; P0-if-malicious-versions-installed）— [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md)
 
 ### python
 
@@ -270,3 +276,8 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-97816（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md)
 - CVE-2026-85844（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md)
 - CVE-2026-119961（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md)
+- CVE-2026-122206（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md)
+- CVE-2026-142747（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md)
+- CVE-2026-129192（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md)
+- CVE-2026-119958（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md)
+- CVE-2026-125604（high，CVSS 7.5）— [ZH](windows-iis/CVE-2026-125604.zh-TW.md) / [EN](windows-iis/CVE-2026-125604.en.md)

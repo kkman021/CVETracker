@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 81 項）。
+基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 86 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -108,8 +108,13 @@
 | CVE-2026-97816（Microsoft OpenSSH for Windows 遠端執行程式碼（10 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
 | CVE-2026-85844（Windows Kerberos 權限提升） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
 | CVE-2026-119961（Windows IIS 遠端執行程式碼（11 月）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
+| CVE-2026-122206（Windows DNS 遠端執行程式碼（釋放後使用）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md) |
+| CVE-2026-142747（Windows DNS 遠端執行程式碼（釋放後使用，另一筆）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md) |
+| CVE-2026-129192（Line Printer Daemon（LPD）服務遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
+| CVE-2026-119958（Windows LDAP 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
+| GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
 
-## 全部索引（共 141 項）
+## 全部索引（共 147 項）
 
 ### dotnet
 
@@ -211,6 +216,7 @@
 - CVE-2026-144776（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-144776.zh-TW.md) / [EN](frontend-vue/CVE-2026-144776.en.md)
 - CVE-2026-137058（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-137058.zh-TW.md) / [EN](frontend-vue/CVE-2026-137058.en.md)
 - CVE-2026-134322（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-134322.zh-TW.md) / [EN](frontend-vue/CVE-2026-134322.en.md)
+- GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE；P0-if-malicious-versions-installed）— [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md)
 
 ### python
 
@@ -270,3 +276,8 @@
 - CVE-2026-97816（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md)
 - CVE-2026-85844（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md)
 - CVE-2026-119961（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md)
+- CVE-2026-122206（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md)
+- CVE-2026-142747（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md)
+- CVE-2026-129192（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md)
+- CVE-2026-119958（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md)
+- CVE-2026-125604（high，CVSS 7.5）— [繁中](windows-iis/CVE-2026-125604.zh-TW.md) / [EN](windows-iis/CVE-2026-125604.en.md)
