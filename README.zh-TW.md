@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 69 項）。
+基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 76 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -96,8 +96,15 @@
 | CVE-2026-159417（Convex Auth 簡訊登入帳號接管） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
 | CVE-2026-159420（Convex Auth 登入次數限制繞過） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
 | CVE-2026-159421（Convex Auth 驗證碼暴力猜測） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
+| CVE-2026-132566（Windows Kerberos 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md) |
+| CVE-2026-135353（Windows OLE 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md) |
+| CVE-2026-125570（Microsoft OpenSSH for Windows 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md) |
+| CVE-2026-122851（Windows DNS 權限提升） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md) |
+| CVE-2026-128008（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
+| CVE-2026-128142（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
+| CVE-2026-128170（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
 
-## 全部索引（共 127 項）
+## 全部索引（共 134 項）
 
 ### dotnet
 
@@ -244,3 +251,10 @@
 - CVE-2026-145705（P0，CVSS 7.5）— [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
 - CVE-2026-126983（high，CVSS 7.4）— [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
 - CVE-2026-62815（P0-if-windows-quic-used，CVSS 9.8）— [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md)
+- CVE-2026-132566（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md)
+- CVE-2026-135353（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md)
+- CVE-2026-125570（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md)
+- CVE-2026-122851（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md)
+- CVE-2026-128008（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md)
+- CVE-2026-128142（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md)
+- CVE-2026-128170（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md)

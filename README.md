@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 69 items).
+As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 76 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -96,8 +96,15 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | CVE-2026-159417 (Convex Auth phone sign-in account takeover) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
 | CVE-2026-159420 (Convex Auth sign-in rate-limit bypass) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
 | CVE-2026-159421 (Convex Auth verification-code brute force) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
+| CVE-2026-132566 (Windows Kerberos remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md) |
+| CVE-2026-135353 (Windows OLE remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md) |
+| CVE-2026-125570 (Microsoft OpenSSH for Windows remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md) |
+| CVE-2026-122851 (Windows DNS elevation of privilege) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md) |
+| CVE-2026-128008 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
+| CVE-2026-128142 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
+| CVE-2026-128170 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
 
-## Full index (127 items)
+## Full index (134 items)
 
 ### dotnet
 
@@ -244,3 +251,10 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-145705（P0，CVSS 7.5）— [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
 - CVE-2026-126983（high，CVSS 7.4）— [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
 - CVE-2026-62815（P0-if-windows-quic-used，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md)
+- CVE-2026-132566（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md)
+- CVE-2026-135353（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md)
+- CVE-2026-125570（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md)
+- CVE-2026-122851（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md)
+- CVE-2026-128008（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md)
+- CVE-2026-128142（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md)
+- CVE-2026-128170（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md)
