@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 115 項）。
+基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 119 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -142,8 +142,12 @@
 | CVE-2026-102989（TanStack Start server function 回應的反射型 XSS） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
 | CVE-2026-42994（@bitwarden/cli npm 遭植入 2026.4.0） | frontend-vue | 8.8 | — / 惡意版本已上架 | [繁中](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
 | CVE-2026-39364（Vite 以 ?raw 查詢繞過 server.fs.deny，遭大規模掃描竊取雲端憑證） | frontend-vue | 8.2 | — / 大規模掃描、未確認成功 | [繁中](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
+| CVE-2026-71319（Nuxt DevTools 未驗證的 WebSocket RPC 可在開發機執行程式碼） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md) |
+| CVE-2026-71320（Nuxt server island props 樣板注入 RCE） | frontend-vue | 8.1 | — / VulnCheck 稱遭利用、CISA KEV 未列 | [繁中](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
+| CVE-2026-71315（Nuxt 混合大小寫路徑使 route rules 失效，繞過 appMiddleware 授權） | frontend-vue | 8.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
+| CVE-2026-108551（openapi-typescript-codegen 經 OpenAPI 文件注入程式碼） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
 
-## 全部索引（共 185 項）
+## 全部索引（共 191 項）
 
 ### dotnet
 
@@ -266,6 +270,12 @@
 - CVE-2026-39364（P0-if-vite-dev-server-exposed，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md)
 - CVE-2026-39363（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-39363.zh-TW.md) / [EN](frontend-vue/CVE-2026-39363.en.md)
 - CVE-2026-118662（medium，CVSS 6.9）— [繁中](frontend-vue/CVE-2026-118662.zh-TW.md) / [EN](frontend-vue/CVE-2026-118662.en.md)
+- CVE-2026-71319（P0-if-nuxt-devtools-used，CVSS 9.6）— [繁中](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md)
+- CVE-2026-71320（P0-if-nuxt-runtimecompiler-enabled，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md)
+- CVE-2026-71315（P0-if-nuxt-routerules-appmiddleware-auth，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md)
+- CVE-2026-53721（high，CVSS 8.8）— [繁中](frontend-vue/CVE-2026-53721.zh-TW.md) / [EN](frontend-vue/CVE-2026-53721.en.md)
+- CVE-2026-71314（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-71314.zh-TW.md) / [EN](frontend-vue/CVE-2026-71314.en.md)
+- CVE-2026-108551（P0-if-untrusted-openapi-docs-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md)
 
 ### python
 

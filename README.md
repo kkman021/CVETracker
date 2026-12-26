@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 115 items).
+As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 119 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -142,8 +142,12 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 | CVE-2026-102989 (TanStack Start reflected XSS in server-function responses) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
 | CVE-2026-42994 (@bitwarden/cli npm compromise, 2026.4.0) | frontend-vue | 8.8 | — / malicious release published | [ZH](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
 | CVE-2026-39364 (Vite server.fs.deny bypass with ?raw queries; mass scanning for cloud credentials) | frontend-vue | 8.2 | — / mass scanning, success not confirmed | [ZH](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
+| CVE-2026-71319 (Nuxt DevTools unauthenticated WebSocket RPC leads to code execution on the developer machine) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md) |
+| CVE-2026-71320 (Nuxt server island props template injection RCE) | frontend-vue | 8.1 | — / VulnCheck reports exploitation, CISA KEV no | [ZH](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
+| CVE-2026-71315 (Nuxt route rules dropped for mixed-case paths, bypassing appMiddleware auth) | frontend-vue | 8.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
+| CVE-2026-108551 (openapi-typescript-codegen code injection via OpenAPI documents) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
 
-## Full index (185 items)
+## Full index (191 items)
 
 ### dotnet
 
@@ -266,6 +270,12 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-39364（P0-if-vite-dev-server-exposed，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md)
 - CVE-2026-39363（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-39363.zh-TW.md) / [EN](frontend-vue/CVE-2026-39363.en.md)
 - CVE-2026-118662（medium，CVSS 6.9）— [ZH](frontend-vue/CVE-2026-118662.zh-TW.md) / [EN](frontend-vue/CVE-2026-118662.en.md)
+- CVE-2026-71319（P0-if-nuxt-devtools-used，CVSS 9.6）— [ZH](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md)
+- CVE-2026-71320（P0-if-nuxt-runtimecompiler-enabled，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md)
+- CVE-2026-71315（P0-if-nuxt-routerules-appmiddleware-auth，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md)
+- CVE-2026-53721（high，CVSS 8.8）— [ZH](frontend-vue/CVE-2026-53721.zh-TW.md) / [EN](frontend-vue/CVE-2026-53721.en.md)
+- CVE-2026-71314（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-71314.zh-TW.md) / [EN](frontend-vue/CVE-2026-71314.en.md)
+- CVE-2026-108551（P0-if-untrusted-openapi-docs-used，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md)
 
 ### python
 
