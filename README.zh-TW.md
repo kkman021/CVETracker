@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 130 項）。
+基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 133 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -157,8 +157,11 @@
 | CVE-2026-59866（Kiota 經 x-ms-kiota-info 的類別與命名空間名稱寫檔到輸出目錄外並注入程式） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
 | CVE-2026-59864（Kiota 經 x-ai-* 擴充注入 Copilot 外掛 manifest 路徑） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
 | CVE-2026-59865（Kiota 經 kiota info 顯示的 dependencyInstallCommand 命令注入） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
+| CVE-2026-40324（Hot Chocolate GraphQL 解析器堆疊溢位 DoS） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
+| CVE-2026-45288（Marten 全文搜尋 regConfig 參數 SQL 注入） | dotnet | 9.8 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
+| CVE-2026-75513（Marten LINQ 未跳脫字串 SQL 注入） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
 
-## 全部索引（共 215 項）
+## 全部索引（共 221 項）
 
 ### dotnet
 
@@ -213,6 +216,10 @@
 - CVE-2026-59865（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [繁中](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md)
 - CVE-2026-105794（high，CVSS 9.1）— [繁中](dotnet/CVE-2026-105794.zh-TW.md) / [EN](dotnet/CVE-2026-105794.en.md)
 - CVE-2026-102529（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-102529.zh-TW.md) / [EN](dotnet/CVE-2026-102529.en.md)
+- CVE-2026-40324（P0-if-hot-chocolate-graphql-used，CVSS 9.1）— [繁中](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md)
+- CVE-2026-45288（P0-if-marten-regconfig-takes-outside-input，CVSS 9.8）— [繁中](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md)
+- CVE-2026-75513（P0-if-marten-linq-keys-take-outside-input，CVSS 9.1）— [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md)
+- CVE-2026-24838（high，CVSS 9.1）— [繁中](dotnet/CVE-2026-24838.zh-TW.md) / [EN](dotnet/CVE-2026-24838.en.md)
 
 ### azure
 
@@ -363,6 +370,8 @@
 ### cloudflare
 
 目前無項目，見 [cloudflare/README.md](cloudflare/README.md)。
+- CVE-2026-0933（high，CVSS 7.7）— [繁中](cloudflare/CVE-2026-0933.zh-TW.md) / [EN](cloudflare/CVE-2026-0933.en.md)
+- CVE-2026-11325（high，CVSS 8.8）— [繁中](cloudflare/CVE-2026-11325.zh-TW.md) / [EN](cloudflare/CVE-2026-11325.en.md)
 
 ### windows-iis
 

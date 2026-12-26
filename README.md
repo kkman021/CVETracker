@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 130 items).
+As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 133 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -157,8 +157,11 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 | CVE-2026-59866 (Kiota file write outside the output folder and code injection via x-ms-kiota-info class and namespace names) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
 | CVE-2026-59864 (Kiota path injection into Copilot plugin manifests via x-ai-* extensions) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
 | CVE-2026-59865 (Kiota command injection via dependencyInstallCommand shown by kiota info) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
+| CVE-2026-40324 (Hot Chocolate GraphQL parser stack overflow DoS) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
+| CVE-2026-45288 (Marten SQL injection via full-text search regConfig) | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
+| CVE-2026-75513 (Marten SQL injection in LINQ provider via unescaped literals) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
 
-## Full index (215 items)
+## Full index (221 items)
 
 ### dotnet
 
@@ -213,6 +216,10 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-59865（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [ZH](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md)
 - CVE-2026-105794（high，CVSS 9.1）— [ZH](dotnet/CVE-2026-105794.zh-TW.md) / [EN](dotnet/CVE-2026-105794.en.md)
 - CVE-2026-102529（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-102529.zh-TW.md) / [EN](dotnet/CVE-2026-102529.en.md)
+- CVE-2026-40324（P0-if-hot-chocolate-graphql-used，CVSS 9.1）— [ZH](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md)
+- CVE-2026-45288（P0-if-marten-regconfig-takes-outside-input，CVSS 9.8）— [ZH](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md)
+- CVE-2026-75513（P0-if-marten-linq-keys-take-outside-input，CVSS 9.1）— [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md)
+- CVE-2026-24838（high，CVSS 9.1）— [ZH](dotnet/CVE-2026-24838.zh-TW.md) / [EN](dotnet/CVE-2026-24838.en.md)
 
 ### azure
 
@@ -363,6 +370,8 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 ### cloudflare
 
 No items yet; see [cloudflare/README.md](cloudflare/README.md).
+- CVE-2026-0933（high，CVSS 7.7）— [ZH](cloudflare/CVE-2026-0933.zh-TW.md) / [EN](cloudflare/CVE-2026-0933.en.md)
+- CVE-2026-11325（high，CVSS 8.8）— [ZH](cloudflare/CVE-2026-11325.zh-TW.md) / [EN](cloudflare/CVE-2026-11325.en.md)
 
 ### windows-iis
 
