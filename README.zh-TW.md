@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 122 項）。
+基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 130 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -149,8 +149,16 @@
 | CVE-2021-48010（find-process 經 pid 參數命令注入） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
 | CVE-2026-73061（Scriban 經 TypedObjectAccessor 任意寫入屬性） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
 | CVE-2026-74790（Scriban 經 TemplateContext 快取繞過 MemberFilter） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
+| CVE-2026-144304（certifi 仍信任私鑰外洩的 emSign 根憑證） | python | 9.1 | —／未確認遭利用 | [繁中](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md) |
+| CVE-2026-115557（CPython ssl 新增封鎖私鑰外洩的 emSign 中繼憑證） | python | 9.4 | —／未確認遭利用 | [繁中](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md) |
+| CVE-2026-133949（pip 內附 certifi 含私鑰外洩的 eMudhra 憑證） | python | 9.3 | —／未確認遭利用 | [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md) |
+| CVE-2026-25592（Semantic Kernel .NET 經 SessionsPythonPlugin 任意寫檔） | dotnet | 10.0 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md) |
+| CVE-2026-26030（Semantic Kernel Python 經 InMemoryVectorStore filter 執行程式碼） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md) |
+| CVE-2026-59866（Kiota 經 x-ms-kiota-info 的類別與命名空間名稱寫檔到輸出目錄外並注入程式） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
+| CVE-2026-59864（Kiota 經 x-ai-* 擴充注入 Copilot 外掛 manifest 路徑） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
+| CVE-2026-59865（Kiota 經 kiota info 顯示的 dependencyInstallCommand 命令注入） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
 
-## 全部索引（共 202 項）
+## 全部索引（共 215 項）
 
 ### dotnet
 
@@ -199,6 +207,12 @@
 - CVE-2026-124439（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-124439.zh-TW.md) / [EN](dotnet/CVE-2026-124439.en.md)
 - CVE-2026-63345（high，CVSS 8.6）— [繁中](dotnet/CVE-2026-63345.zh-TW.md) / [EN](dotnet/CVE-2026-63345.en.md)
 - CVE-2026-63346（high，CVSS 8.6）— [繁中](dotnet/CVE-2026-63346.zh-TW.md) / [EN](dotnet/CVE-2026-63346.en.md)
+- CVE-2026-25592（P0-if-sessionspythonplugin-used，CVSS 10.0）— [繁中](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md)
+- CVE-2026-59866（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [繁中](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md)
+- CVE-2026-59864（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [繁中](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md)
+- CVE-2026-59865（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [繁中](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md)
+- CVE-2026-105794（high，CVSS 9.1）— [繁中](dotnet/CVE-2026-105794.zh-TW.md) / [EN](dotnet/CVE-2026-105794.en.md)
+- CVE-2026-102529（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-102529.zh-TW.md) / [EN](dotnet/CVE-2026-102529.en.md)
 
 ### azure
 
@@ -301,7 +315,7 @@
 - CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS 未公布）— [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)
 - CVE-2026-124827（high，CVSS 8.7）— [繁中](python/CVE-2026-124827.zh-TW.md) / [EN](python/CVE-2026-124827.en.md)
 - CVE-2026-132092（P0-if-django-used，CVSS 9.8）— [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md)
-- CVE-2026-133949（high，CVSS 9.3）— [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
+- CVE-2026-133949（P0，CVSS 9.3）— [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
 - CVE-2026-155725（high，CVSS 7.5）— [繁中](python/CVE-2026-155725.zh-TW.md) / [EN](python/CVE-2026-155725.en.md)
 - CVE-2026-155940（medium-auth-bypass-risk，CVSS 4.8）— [繁中](python/CVE-2026-155940.zh-TW.md) / [EN](python/CVE-2026-155940.en.md)
 - CVE-2026-156183（high，CVSS 7.5）— [繁中](python/CVE-2026-156183.zh-TW.md) / [EN](python/CVE-2026-156183.en.md)
@@ -338,6 +352,13 @@
 - CVE-2026-12075（high，CVSS 8.6）— [繁中](python/CVE-2026-12075.zh-TW.md) / [EN](python/CVE-2026-12075.en.md)
 - CVE-2026-145673（high，CVSS 8.1）— [繁中](python/CVE-2026-145673.zh-TW.md) / [EN](python/CVE-2026-145673.en.md)
 - CVE-2026-149929（high，CVSS 8.9）— [繁中](python/CVE-2026-149929.zh-TW.md) / [EN](python/CVE-2026-149929.en.md)
+- CVE-2026-144304（P0-if-traffic-can-be-intercepted，CVSS 9.1）— [繁中](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md)
+- CVE-2026-115557（P0-if-traffic-can-be-intercepted，CVSS 9.4）— [繁中](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md)
+- GHSA-hq85-5cpj-mr62（uv 內建 CA 清單仍含 emSign ECC Root CA - G3; high）— [繁中](python/GHSA-hq85-5cpj-mr62.zh-TW.md) / [EN](python/GHSA-hq85-5cpj-mr62.en.md)
+- CVE-2026-26030（P0-if-inmemoryvectorstore-used，CVSS 10.0）— [繁中](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md)
+- CVE-2026-63471（high，CVSS 9.3）— [繁中](python/CVE-2026-63471.zh-TW.md) / [EN](python/CVE-2026-63471.en.md)
+- CVE-2026-63469（high，CVSS 9.3）— [繁中](python/CVE-2026-63469.zh-TW.md) / [EN](python/CVE-2026-63469.en.md)
+- CVE-2026-63470（high，CVSS 9.3）— [繁中](python/CVE-2026-63470.zh-TW.md) / [EN](python/CVE-2026-63470.en.md)
 
 ### cloudflare
 

@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 122 items).
+As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 130 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -149,8 +149,16 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 | CVE-2021-48010 (find-process command injection via the pid argument) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
 | CVE-2026-73061 (Scriban arbitrary property write via TypedObjectAccessor) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
 | CVE-2026-74790 (Scriban MemberFilter bypass via TemplateContext cache) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
+| CVE-2026-144304 (certifi still trusts compromised emSign roots) | python | 9.1 | — / not confirmed exploited | [ZH](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md) |
+| CVE-2026-115557 (CPython ssl adds a denylist for compromised emSign intermediates) | python | 9.4 | — / not confirmed exploited | [ZH](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md) |
+| CVE-2026-133949 (pip bundles compromised eMudhra certificates via certifi) | python | 9.3 | — / not confirmed exploited | [ZH](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md) |
+| CVE-2026-25592 (Semantic Kernel .NET arbitrary file write via SessionsPythonPlugin) | dotnet | 10.0 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md) |
+| CVE-2026-26030 (Semantic Kernel Python RCE via InMemoryVectorStore filter) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md) |
+| CVE-2026-59866 (Kiota file write outside the output folder and code injection via x-ms-kiota-info class and namespace names) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
+| CVE-2026-59864 (Kiota path injection into Copilot plugin manifests via x-ai-* extensions) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
+| CVE-2026-59865 (Kiota command injection via dependencyInstallCommand shown by kiota info) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
 
-## Full index (202 items)
+## Full index (215 items)
 
 ### dotnet
 
@@ -199,6 +207,12 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-124439（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-124439.zh-TW.md) / [EN](dotnet/CVE-2026-124439.en.md)
 - CVE-2026-63345（high，CVSS 8.6）— [ZH](dotnet/CVE-2026-63345.zh-TW.md) / [EN](dotnet/CVE-2026-63345.en.md)
 - CVE-2026-63346（high，CVSS 8.6）— [ZH](dotnet/CVE-2026-63346.zh-TW.md) / [EN](dotnet/CVE-2026-63346.en.md)
+- CVE-2026-25592（P0-if-sessionspythonplugin-used，CVSS 10.0）— [ZH](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md)
+- CVE-2026-59866（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [ZH](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md)
+- CVE-2026-59864（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [ZH](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md)
+- CVE-2026-59865（P0-if-kiota-uses-untrusted-openapi，CVSS 9.3）— [ZH](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md)
+- CVE-2026-105794（high，CVSS 9.1）— [ZH](dotnet/CVE-2026-105794.zh-TW.md) / [EN](dotnet/CVE-2026-105794.en.md)
+- CVE-2026-102529（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-102529.zh-TW.md) / [EN](dotnet/CVE-2026-102529.en.md)
 
 ### azure
 
@@ -301,7 +315,7 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-120506（P0-if-orjson-used-with-untrusted-data，CVSS not published）— [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md)
 - CVE-2026-124827（high，CVSS 8.7）— [ZH](python/CVE-2026-124827.zh-TW.md) / [EN](python/CVE-2026-124827.en.md)
 - CVE-2026-132092（P0-if-django-used，CVSS 9.8）— [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md)
-- CVE-2026-133949（high，CVSS 9.3）— [ZH](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
+- CVE-2026-133949（P0，CVSS 9.3）— [ZH](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md)
 - CVE-2026-155725（high，CVSS 7.5）— [ZH](python/CVE-2026-155725.zh-TW.md) / [EN](python/CVE-2026-155725.en.md)
 - CVE-2026-155940（medium-auth-bypass-risk，CVSS 4.8）— [ZH](python/CVE-2026-155940.zh-TW.md) / [EN](python/CVE-2026-155940.en.md)
 - CVE-2026-156183（high，CVSS 7.5）— [ZH](python/CVE-2026-156183.zh-TW.md) / [EN](python/CVE-2026-156183.en.md)
@@ -338,6 +352,13 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-12075（high，CVSS 8.6）— [ZH](python/CVE-2026-12075.zh-TW.md) / [EN](python/CVE-2026-12075.en.md)
 - CVE-2026-145673（high，CVSS 8.1）— [ZH](python/CVE-2026-145673.zh-TW.md) / [EN](python/CVE-2026-145673.en.md)
 - CVE-2026-149929（high，CVSS 8.9）— [ZH](python/CVE-2026-149929.zh-TW.md) / [EN](python/CVE-2026-149929.en.md)
+- CVE-2026-144304（P0-if-traffic-can-be-intercepted，CVSS 9.1）— [ZH](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md)
+- CVE-2026-115557（P0-if-traffic-can-be-intercepted，CVSS 9.4）— [ZH](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md)
+- GHSA-hq85-5cpj-mr62（uv bundled CA list still includes the emSign ECC Root CA - G3; high）— [ZH](python/GHSA-hq85-5cpj-mr62.zh-TW.md) / [EN](python/GHSA-hq85-5cpj-mr62.en.md)
+- CVE-2026-26030（P0-if-inmemoryvectorstore-used，CVSS 10.0）— [ZH](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md)
+- CVE-2026-63471（high，CVSS 9.3）— [ZH](python/CVE-2026-63471.zh-TW.md) / [EN](python/CVE-2026-63471.en.md)
+- CVE-2026-63469（high，CVSS 9.3）— [ZH](python/CVE-2026-63469.zh-TW.md) / [EN](python/CVE-2026-63469.en.md)
+- CVE-2026-63470（high，CVSS 9.3）— [ZH](python/CVE-2026-63470.zh-TW.md) / [EN](python/CVE-2026-63470.en.md)
 
 ### cloudflare
 
