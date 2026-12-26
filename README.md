@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity starting with P0; 111 items).
+As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 114 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -138,8 +138,11 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 | CVE-2026-114053 (vLLM RCE via client-chosen code_revision) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
 | CVE-2026-77244 (mcp-atlassian HTTP transport authentication bypass) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
 | CVE-2025-62593 (Ray RCE via DNS rebinding from Firefox or Safari) | python | 9.4 | KEV / exploited | [ZH](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
+| CVE-2026-134019 (PyTables / pandas.read_hdf RCE via auto-unpickled HDF5 attributes) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
+| CVE-2026-102989 (TanStack Start reflected XSS in server-function responses) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
+| CVE-2026-42994 (@bitwarden/cli npm compromise, 2026.4.0) | frontend-vue | 8.8 | — / malicious release published | [ZH](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
 
-## Full index (173 items)
+## Full index (182 items)
 
 ### dotnet
 
@@ -252,6 +255,13 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2025-31125（high，CVSS 5.3）— [ZH](frontend-vue/CVE-2025-31125.zh-TW.md) / [EN](frontend-vue/CVE-2025-31125.en.md)
 - CVE-2026-103922（P0-if-capacitor-app-used，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md)
 - CVE-2026-114139（P0-if-sentry-nextjs-tunnelroute-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md)
+- CVE-2026-102989（P0-if-tanstack-start-used，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md)
+- CVE-2026-42994（P0-if-malicious-version-installed，CVSS 8.8）— [ZH](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md)
+- GHSA-9ppg-jx86-fqw7（cline 2.3.0 unauthorized npm publish, installs openclaw, no CVE; high）— [ZH](frontend-vue/GHSA-9ppg-jx86-fqw7.zh-TW.md) / [EN](frontend-vue/GHSA-9ppg-jx86-fqw7.en.md)
+- CVE-2026-125119（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-125119.zh-TW.md) / [EN](frontend-vue/CVE-2026-125119.en.md)
+- CVE-2026-142597（medium，CVSS 6.5）— [ZH](frontend-vue/CVE-2026-142597.zh-TW.md) / [EN](frontend-vue/CVE-2026-142597.en.md)
+- CVE-2026-140003（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-140003.zh-TW.md) / [EN](frontend-vue/CVE-2026-140003.en.md)
+- CVE-2026-85393（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-85393.zh-TW.md) / [EN](frontend-vue/CVE-2026-85393.en.md)
 
 ### python
 
@@ -298,6 +308,8 @@ As of 2026-12-25 (first recorded from 2026-11-25 to 2026-12-25, severity startin
 - CVE-2026-114053（P0-if-vllm-trust-remote-code-used，CVSS 9.2）— [ZH](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md)
 - CVE-2026-77244（P0-if-mcp-atlassian-http-transport-used，CVSS 10.0）— [ZH](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md)
 - CVE-2025-62593（P0-if-ray-used-on-developer-machines，CVSS 9.4）— [ZH](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md)
+- CVE-2026-134019（P0-if-untrusted-hdf5-files-opened，CVSS 9.8）— [ZH](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md)
+- CVE-2026-123859（high，CVSS 8.1）— [ZH](python/CVE-2026-123859.zh-TW.md) / [EN](python/CVE-2026-123859.en.md)
 
 ### cloudflare
 

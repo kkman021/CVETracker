@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-25（涵蓋 2026-11-25 至 2026-12-25 首次記錄、severity 以 P0 開頭者，共 111 項）。
+基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 114 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -138,8 +138,11 @@
 | CVE-2026-114053（vLLM 由用戶端指定 code_revision 執行程式碼） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
 | CVE-2026-77244（mcp-atlassian HTTP 傳輸驗證繞過） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
 | CVE-2025-62593（Ray 經 Firefox／Safari DNS rebinding 遠端執行程式碼） | python | 9.4 | KEV / 已利用 | [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
+| CVE-2026-134019（PyTables／pandas.read_hdf 自動反序列化 HDF5 屬性 RCE） | python | 9.8 | —／未確認遭利用 | [繁中](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
+| CVE-2026-102989（TanStack Start server function 回應的反射型 XSS） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
+| CVE-2026-42994（@bitwarden/cli npm 遭植入 2026.4.0） | frontend-vue | 8.8 | — / 惡意版本已上架 | [繁中](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
 
-## 全部索引（共 173 項）
+## 全部索引（共 182 項）
 
 ### dotnet
 
@@ -252,6 +255,13 @@
 - CVE-2025-31125（high，CVSS 5.3）— [繁中](frontend-vue/CVE-2025-31125.zh-TW.md) / [EN](frontend-vue/CVE-2025-31125.en.md)
 - CVE-2026-103922（P0-if-capacitor-app-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md)
 - CVE-2026-114139（P0-if-sentry-nextjs-tunnelroute-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md)
+- CVE-2026-102989（P0-if-tanstack-start-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md)
+- CVE-2026-42994（P0-if-malicious-version-installed，CVSS 8.8）— [繁中](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md)
+- GHSA-9ppg-jx86-fqw7（cline 2.3.0 未授權發布、會安裝 openclaw，尚無 CVE；high）— [繁中](frontend-vue/GHSA-9ppg-jx86-fqw7.zh-TW.md) / [EN](frontend-vue/GHSA-9ppg-jx86-fqw7.en.md)
+- CVE-2026-125119（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-125119.zh-TW.md) / [EN](frontend-vue/CVE-2026-125119.en.md)
+- CVE-2026-142597（medium，CVSS 6.5）— [繁中](frontend-vue/CVE-2026-142597.zh-TW.md) / [EN](frontend-vue/CVE-2026-142597.en.md)
+- CVE-2026-140003（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-140003.zh-TW.md) / [EN](frontend-vue/CVE-2026-140003.en.md)
+- CVE-2026-85393（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-85393.zh-TW.md) / [EN](frontend-vue/CVE-2026-85393.en.md)
 
 ### python
 
@@ -298,6 +308,8 @@
 - CVE-2026-114053（P0-if-vllm-trust-remote-code-used，CVSS 9.2）— [繁中](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md)
 - CVE-2026-77244（P0-if-mcp-atlassian-http-transport-used，CVSS 10.0）— [繁中](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md)
 - CVE-2025-62593（P0-if-ray-used-on-developer-machines，CVSS 9.4）— [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md)
+- CVE-2026-134019（P0-if-untrusted-hdf5-files-opened，CVSS 9.8）— [繁中](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md)
+- CVE-2026-123859（high，CVSS 8.1）— [繁中](python/CVE-2026-123859.zh-TW.md) / [EN](python/CVE-2026-123859.en.md)
 
 ### cloudflare
 
