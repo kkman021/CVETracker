@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 114 items).
+As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 115 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -141,8 +141,9 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 | CVE-2026-134019 (PyTables / pandas.read_hdf RCE via auto-unpickled HDF5 attributes) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
 | CVE-2026-102989 (TanStack Start reflected XSS in server-function responses) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
 | CVE-2026-42994 (@bitwarden/cli npm compromise, 2026.4.0) | frontend-vue | 8.8 | — / malicious release published | [ZH](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
+| CVE-2026-39364 (Vite server.fs.deny bypass with ?raw queries; mass scanning for cloud credentials) | frontend-vue | 8.2 | — / mass scanning, success not confirmed | [ZH](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
 
-## Full index (182 items)
+## Full index (185 items)
 
 ### dotnet
 
@@ -262,6 +263,9 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-142597（medium，CVSS 6.5）— [ZH](frontend-vue/CVE-2026-142597.zh-TW.md) / [EN](frontend-vue/CVE-2026-142597.en.md)
 - CVE-2026-140003（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-140003.zh-TW.md) / [EN](frontend-vue/CVE-2026-140003.en.md)
 - CVE-2026-85393（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-85393.zh-TW.md) / [EN](frontend-vue/CVE-2026-85393.en.md)
+- CVE-2026-39364（P0-if-vite-dev-server-exposed，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md)
+- CVE-2026-39363（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-39363.zh-TW.md) / [EN](frontend-vue/CVE-2026-39363.en.md)
+- CVE-2026-118662（medium，CVSS 6.9）— [ZH](frontend-vue/CVE-2026-118662.zh-TW.md) / [EN](frontend-vue/CVE-2026-118662.en.md)
 
 ### python
 

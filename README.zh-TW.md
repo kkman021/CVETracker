@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 114 項）。
+基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 115 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -141,8 +141,9 @@
 | CVE-2026-134019（PyTables／pandas.read_hdf 自動反序列化 HDF5 屬性 RCE） | python | 9.8 | —／未確認遭利用 | [繁中](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
 | CVE-2026-102989（TanStack Start server function 回應的反射型 XSS） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
 | CVE-2026-42994（@bitwarden/cli npm 遭植入 2026.4.0） | frontend-vue | 8.8 | — / 惡意版本已上架 | [繁中](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
+| CVE-2026-39364（Vite 以 ?raw 查詢繞過 server.fs.deny，遭大規模掃描竊取雲端憑證） | frontend-vue | 8.2 | — / 大規模掃描、未確認成功 | [繁中](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
 
-## 全部索引（共 182 項）
+## 全部索引（共 185 項）
 
 ### dotnet
 
@@ -262,6 +263,9 @@
 - CVE-2026-142597（medium，CVSS 6.5）— [繁中](frontend-vue/CVE-2026-142597.zh-TW.md) / [EN](frontend-vue/CVE-2026-142597.en.md)
 - CVE-2026-140003（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-140003.zh-TW.md) / [EN](frontend-vue/CVE-2026-140003.en.md)
 - CVE-2026-85393（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-85393.zh-TW.md) / [EN](frontend-vue/CVE-2026-85393.en.md)
+- CVE-2026-39364（P0-if-vite-dev-server-exposed，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md)
+- CVE-2026-39363（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-39363.zh-TW.md) / [EN](frontend-vue/CVE-2026-39363.en.md)
+- CVE-2026-118662（medium，CVSS 6.9）— [繁中](frontend-vue/CVE-2026-118662.zh-TW.md) / [EN](frontend-vue/CVE-2026-118662.en.md)
 
 ### python
 
