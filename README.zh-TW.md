@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 119 項）。
+基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 122 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -146,8 +146,11 @@
 | CVE-2026-71320（Nuxt server island props 樣板注入 RCE） | frontend-vue | 8.1 | — / VulnCheck 稱遭利用、CISA KEV 未列 | [繁中](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
 | CVE-2026-71315（Nuxt 混合大小寫路徑使 route rules 失效，繞過 appMiddleware 授權） | frontend-vue | 8.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
 | CVE-2026-108551（openapi-typescript-codegen 經 OpenAPI 文件注入程式碼） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
+| CVE-2021-48010（find-process 經 pid 參數命令注入） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
+| CVE-2026-73061（Scriban 經 TypedObjectAccessor 任意寫入屬性） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
+| CVE-2026-74790（Scriban 經 TemplateContext 快取繞過 MemberFilter） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
 
-## 全部索引（共 191 項）
+## 全部索引（共 202 項）
 
 ### dotnet
 
@@ -191,6 +194,11 @@
 - CVE-2026-54782（P0-if-corewcf-saml-used，CVSS 10.0）— [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md)
 - CVE-2026-108398（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-108398.zh-TW.md) / [EN](dotnet/CVE-2026-108398.en.md)
 - CVE-2021-23758（P0-if-ajaxpro-used，CVSS 8.1）— [繁中](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md)
+- CVE-2026-73061（P0-if-scriban-templates-untrusted，CVSS 9.3）— [繁中](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md)
+- CVE-2026-74790（P0-if-scriban-templates-untrusted，CVSS 9.3）— [繁中](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md)
+- CVE-2026-124439（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-124439.zh-TW.md) / [EN](dotnet/CVE-2026-124439.en.md)
+- CVE-2026-63345（high，CVSS 8.6）— [繁中](dotnet/CVE-2026-63345.zh-TW.md) / [EN](dotnet/CVE-2026-63345.en.md)
+- CVE-2026-63346（high，CVSS 8.6）— [繁中](dotnet/CVE-2026-63346.zh-TW.md) / [EN](dotnet/CVE-2026-63346.en.md)
 
 ### azure
 
@@ -276,6 +284,8 @@
 - CVE-2026-53721（high，CVSS 8.8）— [繁中](frontend-vue/CVE-2026-53721.zh-TW.md) / [EN](frontend-vue/CVE-2026-53721.en.md)
 - CVE-2026-71314（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-71314.zh-TW.md) / [EN](frontend-vue/CVE-2026-71314.en.md)
 - CVE-2026-108551（P0-if-untrusted-openapi-docs-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md)
+- CVE-2021-48010（P0-if-find-process-pid-takes-outside-input，CVSS 9.3）— [繁中](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md)
+- CVE-2026-158338（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-158338.zh-TW.md) / [EN](frontend-vue/CVE-2026-158338.en.md)
 
 ### python
 
@@ -324,6 +334,10 @@
 - CVE-2025-62593（P0-if-ray-used-on-developer-machines，CVSS 9.4）— [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md)
 - CVE-2026-134019（P0-if-untrusted-hdf5-files-opened，CVSS 9.8）— [繁中](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md)
 - CVE-2026-123859（high，CVSS 8.1）— [繁中](python/CVE-2026-123859.zh-TW.md) / [EN](python/CVE-2026-123859.en.md)
+- CVE-2026-159622（high，CVSS 8.2）— [繁中](python/CVE-2026-159622.zh-TW.md) / [EN](python/CVE-2026-159622.en.md)
+- CVE-2026-12075（high，CVSS 8.6）— [繁中](python/CVE-2026-12075.zh-TW.md) / [EN](python/CVE-2026-12075.en.md)
+- CVE-2026-145673（high，CVSS 8.1）— [繁中](python/CVE-2026-145673.zh-TW.md) / [EN](python/CVE-2026-145673.en.md)
+- CVE-2026-149929（high，CVSS 8.9）— [繁中](python/CVE-2026-149929.zh-TW.md) / [EN](python/CVE-2026-149929.en.md)
 
 ### cloudflare
 
