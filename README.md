@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 145 items).
+As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 148 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -172,8 +172,11 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 | GHSA-p5vf-pjf5-ggj3 (@nuxt/image image route can crash or run code via crafted images) | frontend-vue | 8.1 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
 | GHSA-qf89-6xm4-66wm (ipx image route can crash or run code via crafted images) | frontend-vue | 8.1 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
 | CVE-2026-114111 (sharp bundled librsvg memory flaw may allow code execution) | frontend-vue | 8.9 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
+| CVE-2026-134316 (@better-auth/electron leaks server auth secret) | frontend-vue | 8.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
+| CVE-2026-53512 (better-auth refresh-token replay in oidcProvider and mcp plugins) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
+| CVE-2026-53513 (@better-auth/sso SSRF via unvalidated OIDC endpoints) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
 
-## Full index (269 items)
+## Full index (286 items)
 
 ### dotnet
 
@@ -256,6 +259,7 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-69806（high，CVSS 7.0）— [ZH](dotnet/CVE-2026-69806.zh-TW.md) / [EN](dotnet/CVE-2026-69806.en.md)
 - CVE-2026-48109（high，CVSS 8.2）— [ZH](dotnet/CVE-2026-48109.zh-TW.md) / [EN](dotnet/CVE-2026-48109.en.md)
 - CVE-2026-48506（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
+- CVE-2026-92707（medium，CVSS 5.3）— [ZH](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
 
 ### azure
 
@@ -360,6 +364,20 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-159427（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-159427.zh-TW.md) / [EN](frontend-vue/CVE-2026-159427.en.md)
 - CVE-2026-152866（high，CVSS 8.3）— [ZH](frontend-vue/CVE-2026-152866.zh-TW.md) / [EN](frontend-vue/CVE-2026-152866.en.md)
 - CVE-2026-159416（medium，CVSS 6.9）— [ZH](frontend-vue/CVE-2026-159416.zh-TW.md) / [EN](frontend-vue/CVE-2026-159416.en.md)
+- CVE-2026-102650（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-102650.zh-TW.md) / [EN](frontend-vue/CVE-2026-102650.en.md)
+- CVE-2026-86253（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-86253.zh-TW.md) / [EN](frontend-vue/CVE-2026-86253.en.md)
+- CVE-2026-63671（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-63671.zh-TW.md) / [EN](frontend-vue/CVE-2026-63671.en.md)
+- CVE-2026-116576（high，CVSS 7.8）— [ZH](frontend-vue/CVE-2026-116576.zh-TW.md) / [EN](frontend-vue/CVE-2026-116576.en.md)
+- CVE-2026-134316（P0-if-better-auth-electron-plugin-registered，CVSS 8.6）— [ZH](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md)
+- CVE-2026-53512（P0-if-legacy-oidc-or-mcp-plugin，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md)
+- CVE-2026-53513（P0-if-better-auth-sso-plugin，CVSS 9.6）— [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md)
+- CVE-2026-53516（high，CVSS 8.3）— [ZH](frontend-vue/CVE-2026-53516.zh-TW.md) / [EN](frontend-vue/CVE-2026-53516.en.md)
+- CVE-2026-67327（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-67327.zh-TW.md) / [EN](frontend-vue/CVE-2026-67327.en.md)
+- CVE-2026-67328（high，CVSS 8.6）— [ZH](frontend-vue/CVE-2026-67328.zh-TW.md) / [EN](frontend-vue/CVE-2026-67328.en.md)
+- CVE-2026-80192（high，CVSS 8.6）— [ZH](frontend-vue/CVE-2026-80192.zh-TW.md) / [EN](frontend-vue/CVE-2026-80192.en.md)
+- CVE-2026-134312（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-134312.zh-TW.md) / [EN](frontend-vue/CVE-2026-134312.en.md)
+- GHSA-cxc9-87g6-qrj9（@wppconnect-team/wppconnect npm malicious release; high）— [ZH](frontend-vue/GHSA-cxc9-87g6-qrj9.zh-TW.md) / [EN](frontend-vue/GHSA-cxc9-87g6-qrj9.en.md)
+- GHSA-h4r5-vmch-5qgh（@wppconnect/server npm malicious release; high）— [ZH](frontend-vue/GHSA-h4r5-vmch-5qgh.zh-TW.md) / [EN](frontend-vue/GHSA-h4r5-vmch-5qgh.en.md)
 
 ### python
 
@@ -425,6 +443,8 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-44484（P0-if-malicious-version-installed，CVSS 9.3）— [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md)
 - CVE-2026-45758（P0-if-malicious-version-installed，CVSS 9.6）— [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md)
 - CVE-2026-49468（high，CVSS 9.5）— [ZH](python/CVE-2026-49468.zh-TW.md) / [EN](python/CVE-2026-49468.en.md)
+- CVE-2026-115915（high，CVSS 8.1）— [ZH](python/CVE-2026-115915.zh-TW.md) / [EN](python/CVE-2026-115915.en.md)
+- CVE-2026-115912（high，CVSS 7.5）— [ZH](python/CVE-2026-115912.zh-TW.md) / [EN](python/CVE-2026-115912.en.md)
 
 ### cloudflare
 

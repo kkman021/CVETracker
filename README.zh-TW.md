@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 145 項）。
+基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 148 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -172,8 +172,11 @@
 | GHSA-p5vf-pjf5-ggj3（@nuxt/image 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
 | GHSA-qf89-6xm4-66wm（ipx 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
 | CVE-2026-114111（sharp 內附 librsvg 記憶體漏洞可能導致執行程式碼） | frontend-vue | 8.9 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
+| CVE-2026-134316（@better-auth/electron 外洩伺服器 auth secret） | frontend-vue | 8.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
+| CVE-2026-53512（better-auth oidcProvider 與 mcp 外掛可重放 refresh token） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
+| CVE-2026-53513（@better-auth/sso 未驗證 OIDC 端點造成 SSRF） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
 
-## 全部索引（共 269 項）
+## 全部索引（共 286 項）
 
 ### dotnet
 
@@ -256,6 +259,7 @@
 - CVE-2026-69806（high，CVSS 7.0）— [繁中](dotnet/CVE-2026-69806.zh-TW.md) / [EN](dotnet/CVE-2026-69806.en.md)
 - CVE-2026-48109（high，CVSS 8.2）— [繁中](dotnet/CVE-2026-48109.zh-TW.md) / [EN](dotnet/CVE-2026-48109.en.md)
 - CVE-2026-48506（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
+- CVE-2026-92707（medium，CVSS 5.3）— [繁中](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
 
 ### azure
 
@@ -360,6 +364,20 @@
 - CVE-2026-159427（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-159427.zh-TW.md) / [EN](frontend-vue/CVE-2026-159427.en.md)
 - CVE-2026-152866（high，CVSS 8.3）— [繁中](frontend-vue/CVE-2026-152866.zh-TW.md) / [EN](frontend-vue/CVE-2026-152866.en.md)
 - CVE-2026-159416（medium，CVSS 6.9）— [繁中](frontend-vue/CVE-2026-159416.zh-TW.md) / [EN](frontend-vue/CVE-2026-159416.en.md)
+- CVE-2026-102650（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-102650.zh-TW.md) / [EN](frontend-vue/CVE-2026-102650.en.md)
+- CVE-2026-86253（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-86253.zh-TW.md) / [EN](frontend-vue/CVE-2026-86253.en.md)
+- CVE-2026-63671（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-63671.zh-TW.md) / [EN](frontend-vue/CVE-2026-63671.en.md)
+- CVE-2026-116576（high，CVSS 7.8）— [繁中](frontend-vue/CVE-2026-116576.zh-TW.md) / [EN](frontend-vue/CVE-2026-116576.en.md)
+- CVE-2026-134316（P0-if-better-auth-electron-plugin-registered，CVSS 8.6）— [繁中](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md)
+- CVE-2026-53512（P0-if-legacy-oidc-or-mcp-plugin，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md)
+- CVE-2026-53513（P0-if-better-auth-sso-plugin，CVSS 9.6）— [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md)
+- CVE-2026-53516（high，CVSS 8.3）— [繁中](frontend-vue/CVE-2026-53516.zh-TW.md) / [EN](frontend-vue/CVE-2026-53516.en.md)
+- CVE-2026-67327（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-67327.zh-TW.md) / [EN](frontend-vue/CVE-2026-67327.en.md)
+- CVE-2026-67328（high，CVSS 8.6）— [繁中](frontend-vue/CVE-2026-67328.zh-TW.md) / [EN](frontend-vue/CVE-2026-67328.en.md)
+- CVE-2026-80192（high，CVSS 8.6）— [繁中](frontend-vue/CVE-2026-80192.zh-TW.md) / [EN](frontend-vue/CVE-2026-80192.en.md)
+- CVE-2026-134312（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-134312.zh-TW.md) / [EN](frontend-vue/CVE-2026-134312.en.md)
+- GHSA-cxc9-87g6-qrj9（@wppconnect-team/wppconnect npm 惡意版本; high）— [繁中](frontend-vue/GHSA-cxc9-87g6-qrj9.zh-TW.md) / [EN](frontend-vue/GHSA-cxc9-87g6-qrj9.en.md)
+- GHSA-h4r5-vmch-5qgh（@wppconnect/server npm 惡意版本; high）— [繁中](frontend-vue/GHSA-h4r5-vmch-5qgh.zh-TW.md) / [EN](frontend-vue/GHSA-h4r5-vmch-5qgh.en.md)
 
 ### python
 
@@ -425,6 +443,8 @@
 - CVE-2026-44484（P0-if-malicious-version-installed，CVSS 9.3）— [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md)
 - CVE-2026-45758（P0-if-malicious-version-installed，CVSS 9.6）— [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md)
 - CVE-2026-49468（high，CVSS 9.5）— [繁中](python/CVE-2026-49468.zh-TW.md) / [EN](python/CVE-2026-49468.en.md)
+- CVE-2026-115915（high，CVSS 8.1）— [繁中](python/CVE-2026-115915.zh-TW.md) / [EN](python/CVE-2026-115915.en.md)
+- CVE-2026-115912（high，CVSS 7.5）— [繁中](python/CVE-2026-115912.zh-TW.md) / [EN](python/CVE-2026-115912.en.md)
 
 ### cloudflare
 
