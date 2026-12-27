@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 135 items).
+As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 136 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -162,8 +162,9 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 | CVE-2026-75513 (Marten SQL injection in LINQ provider via unescaped literals) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
 | CVE-2026-160212 (MySqlConnector authentication relay via deferred TLS validation) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
 | CVE-2023-54430 (eventsource skips TLS certificate checks when rejectUnauthorized is omitted) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
+| CVE-2026-152979 (mcp-atlassian authentication bypass via SSE transport) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
 
-## Full index (223 items)
+## Full index (229 items)
 
 ### dotnet
 
@@ -311,6 +312,10 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2021-48010（P0-if-find-process-pid-takes-outside-input，CVSS 9.3）— [ZH](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md)
 - CVE-2026-158338（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-158338.zh-TW.md) / [EN](frontend-vue/CVE-2026-158338.en.md)
 - CVE-2023-54430（P0-if-node-eventsource-with-options，CVSS 9.1）— [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md)
+- CVE-2026-160211（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-160211.zh-TW.md) / [EN](frontend-vue/CVE-2026-160211.en.md)
+- CVE-2026-160132（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-160132.zh-TW.md) / [EN](frontend-vue/CVE-2026-160132.en.md)
+- CVE-2023-54429（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2023-54429.zh-TW.md) / [EN](frontend-vue/CVE-2023-54429.en.md)
+- CVE-2022-51037（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2022-51037.zh-TW.md) / [EN](frontend-vue/CVE-2022-51037.en.md)
 
 ### python
 
@@ -370,6 +375,8 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-63471（high，CVSS 9.3）— [ZH](python/CVE-2026-63471.zh-TW.md) / [EN](python/CVE-2026-63471.en.md)
 - CVE-2026-63469（high，CVSS 9.3）— [ZH](python/CVE-2026-63469.zh-TW.md) / [EN](python/CVE-2026-63469.en.md)
 - CVE-2026-63470（high，CVSS 9.3）— [ZH](python/CVE-2026-63470.zh-TW.md) / [EN](python/CVE-2026-63470.en.md)
+- CVE-2026-152979（P0-if-mcp-atlassian-sse-exposed，CVSS 10.0）— [ZH](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md)
+- CVE-2026-157026（high，CVSS 8.7）— [ZH](python/CVE-2026-157026.zh-TW.md) / [EN](python/CVE-2026-157026.en.md)
 
 ### cloudflare
 
