@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity starting with P0; 133 items).
+As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 135 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -160,8 +160,10 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 | CVE-2026-40324 (Hot Chocolate GraphQL parser stack overflow DoS) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
 | CVE-2026-45288 (Marten SQL injection via full-text search regConfig) | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
 | CVE-2026-75513 (Marten SQL injection in LINQ provider via unescaped literals) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
+| CVE-2026-160212 (MySqlConnector authentication relay via deferred TLS validation) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
+| CVE-2023-54430 (eventsource skips TLS certificate checks when rejectUnauthorized is omitted) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
 
-## Full index (221 items)
+## Full index (223 items)
 
 ### dotnet
 
@@ -220,6 +222,7 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-45288（P0-if-marten-regconfig-takes-outside-input，CVSS 9.8）— [ZH](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md)
 - CVE-2026-75513（P0-if-marten-linq-keys-take-outside-input，CVSS 9.1）— [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md)
 - CVE-2026-24838（high，CVSS 9.1）— [ZH](dotnet/CVE-2026-24838.zh-TW.md) / [EN](dotnet/CVE-2026-24838.en.md)
+- CVE-2026-160212（P0-if-mysqlconnector-verifyca-or-verifyfull，CVSS 9.1）— [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md)
 
 ### azure
 
@@ -307,6 +310,7 @@ As of 2026-12-26 (first recorded from 2026-11-26 to 2026-12-26, severity startin
 - CVE-2026-108551（P0-if-untrusted-openapi-docs-used，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md)
 - CVE-2021-48010（P0-if-find-process-pid-takes-outside-input，CVSS 9.3）— [ZH](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md)
 - CVE-2026-158338（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-158338.zh-TW.md) / [EN](frontend-vue/CVE-2026-158338.en.md)
+- CVE-2023-54430（P0-if-node-eventsource-with-options，CVSS 9.1）— [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md)
 
 ### python
 

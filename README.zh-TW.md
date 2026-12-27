@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-26（涵蓋 2026-11-26 至 2026-12-26 首次記錄、severity 以 P0 開頭者，共 133 項）。
+基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 135 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -160,8 +160,10 @@
 | CVE-2026-40324（Hot Chocolate GraphQL 解析器堆疊溢位 DoS） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
 | CVE-2026-45288（Marten 全文搜尋 regConfig 參數 SQL 注入） | dotnet | 9.8 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
 | CVE-2026-75513（Marten LINQ 未跳脫字串 SQL 注入） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
+| CVE-2026-160212（MySqlConnector 延後驗證 TLS 憑證可轉送登入） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
+| CVE-2023-54430（eventsource 未寫 rejectUnauthorized 時不驗證 TLS 憑證） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
 
-## 全部索引（共 221 項）
+## 全部索引（共 223 項）
 
 ### dotnet
 
@@ -220,6 +222,7 @@
 - CVE-2026-45288（P0-if-marten-regconfig-takes-outside-input，CVSS 9.8）— [繁中](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md)
 - CVE-2026-75513（P0-if-marten-linq-keys-take-outside-input，CVSS 9.1）— [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md)
 - CVE-2026-24838（high，CVSS 9.1）— [繁中](dotnet/CVE-2026-24838.zh-TW.md) / [EN](dotnet/CVE-2026-24838.en.md)
+- CVE-2026-160212（P0-if-mysqlconnector-verifyca-or-verifyfull，CVSS 9.1）— [繁中](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md)
 
 ### azure
 
@@ -307,6 +310,7 @@
 - CVE-2026-108551（P0-if-untrusted-openapi-docs-used，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md)
 - CVE-2021-48010（P0-if-find-process-pid-takes-outside-input，CVSS 9.3）— [繁中](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md)
 - CVE-2026-158338（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-158338.zh-TW.md) / [EN](frontend-vue/CVE-2026-158338.en.md)
+- CVE-2023-54430（P0-if-node-eventsource-with-options，CVSS 9.1）— [繁中](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md)
 
 ### python
 
