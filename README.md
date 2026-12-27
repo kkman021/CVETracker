@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 136 items).
+As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 142 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -163,8 +163,14 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 | CVE-2026-160212 (MySqlConnector authentication relay via deferred TLS validation) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
 | CVE-2023-54430 (eventsource skips TLS certificate checks when rejectUnauthorized is omitted) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
 | CVE-2026-152979 (mcp-atlassian authentication bypass via SSE transport) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
+| CVE-2026-1207 (Django GeoDjango SQL injection via RasterField band index) | python | — | — / attack attempts reported | [ZH](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md) |
+| GHSA-2w6w-qxwv-qv2q (AntV / echarts-for-react npm compromise, Mini Shai-Hulud) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md) |
+| GHSA-pvh2-rg5g-69v7 (node-ipc npm malicious releases) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md) |
+| GHSA-54pg-9963-v8vg (intercom-client npm 7.0.4 compromised) | frontend-vue | 9.3 | — / malicious releases published | [ZH](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
+| CVE-2026-44484 (PyTorch Lightning PyPI 2.6.2 and 2.6.3 compromised) | python | 9.3 | — / malicious releases published | [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
+| CVE-2026-45758 (guardrails-ai 0.10.1 malicious release on PyPI) | python | 9.6 | — / malicious releases published | [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
 
-## Full index (229 items)
+## Full index (241 items)
 
 ### dotnet
 
@@ -224,6 +230,10 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-75513（P0-if-marten-linq-keys-take-outside-input，CVSS 9.1）— [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md)
 - CVE-2026-24838（high，CVSS 9.1）— [ZH](dotnet/CVE-2026-24838.zh-TW.md) / [EN](dotnet/CVE-2026-24838.en.md)
 - CVE-2026-160212（P0-if-mysqlconnector-verifyca-or-verifyfull，CVSS 9.1）— [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md)
+- CVE-2026-149482（high，CVSS 7.1）— [ZH](dotnet/CVE-2026-149482.zh-TW.md) / [EN](dotnet/CVE-2026-149482.en.md)
+- CVE-2026-149481（medium，CVSS 5.4）— [ZH](dotnet/CVE-2026-149481.zh-TW.md) / [EN](dotnet/CVE-2026-149481.en.md)
+- CVE-2026-157030（high，CVSS 8.1）— [ZH](dotnet/CVE-2026-157030.zh-TW.md) / [EN](dotnet/CVE-2026-157030.en.md)
+- CVE-2026-158274（medium，CVSS 6.9）— [ZH](dotnet/CVE-2026-158274.zh-TW.md) / [EN](dotnet/CVE-2026-158274.en.md)
 
 ### azure
 
@@ -316,6 +326,10 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-160132（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-160132.zh-TW.md) / [EN](frontend-vue/CVE-2026-160132.en.md)
 - CVE-2023-54429（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2023-54429.zh-TW.md) / [EN](frontend-vue/CVE-2023-54429.en.md)
 - CVE-2022-51037（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2022-51037.zh-TW.md) / [EN](frontend-vue/CVE-2022-51037.en.md)
+- GHSA-2w6w-qxwv-qv2q（AntV / echarts-for-react npm compromise, Mini Shai-Hulud; P0-if-malicious-version-installed）— [ZH](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md)
+- GHSA-pvh2-rg5g-69v7（node-ipc npm malicious releases; P0-if-malicious-version-installed）— [ZH](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md)
+- GHSA-54pg-9963-v8vg（P0-if-malicious-version-installed，CVSS 9.3）— [ZH](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md)
+- CVE-2026-124078（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-124078.zh-TW.md) / [EN](frontend-vue/CVE-2026-124078.en.md)
 
 ### python
 
@@ -377,12 +391,16 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-63470（high，CVSS 9.3）— [ZH](python/CVE-2026-63470.zh-TW.md) / [EN](python/CVE-2026-63470.en.md)
 - CVE-2026-152979（P0-if-mcp-atlassian-sse-exposed，CVSS 10.0）— [ZH](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md)
 - CVE-2026-157026（high，CVSS 8.7）— [ZH](python/CVE-2026-157026.zh-TW.md) / [EN](python/CVE-2026-157026.en.md)
+- CVE-2026-1207（Django GeoDjango SQL injection via RasterField band index; P0-if-geodjango-rasterfield-band-from-input）— [ZH](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md)
+- CVE-2026-44484（P0-if-malicious-version-installed，CVSS 9.3）— [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md)
+- CVE-2026-45758（P0-if-malicious-version-installed，CVSS 9.6）— [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md)
 
 ### cloudflare
 
 No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-0933（high，CVSS 7.7）— [ZH](cloudflare/CVE-2026-0933.zh-TW.md) / [EN](cloudflare/CVE-2026-0933.en.md)
 - CVE-2026-11325（high，CVSS 8.8）— [ZH](cloudflare/CVE-2026-11325.zh-TW.md) / [EN](cloudflare/CVE-2026-11325.en.md)
+- CVE-2026-71499（high，CVSS 10.0）— [ZH](cloudflare/CVE-2026-71499.zh-TW.md) / [EN](cloudflare/CVE-2026-71499.en.md)
 
 ### windows-iis
 

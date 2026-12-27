@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 136 項）。
+基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 142 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -163,8 +163,14 @@
 | CVE-2026-160212（MySqlConnector 延後驗證 TLS 憑證可轉送登入） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
 | CVE-2023-54430（eventsource 未寫 rejectUnauthorized 時不驗證 TLS 憑證） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
 | CVE-2026-152979（mcp-atlassian 經 SSE 傳輸繞過驗證） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
+| CVE-2026-1207（Django GeoDjango RasterField band 參數 SQL 注入） | python | — | —／有攻擊嘗試、未確認成功 | [繁中](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md) |
+| GHSA-2w6w-qxwv-qv2q（AntV／echarts-for-react npm 遭植入 Mini Shai-Hulud） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md) |
+| GHSA-pvh2-rg5g-69v7（node-ipc npm 惡意版本） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md) |
+| GHSA-54pg-9963-v8vg（intercom-client npm 7.0.4 遭植入） | frontend-vue | 9.3 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
+| CVE-2026-44484（PyTorch Lightning PyPI 2.6.2 與 2.6.3 遭植入） | python | 9.3 | — / 惡意版本已上架 | [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
+| CVE-2026-45758（guardrails-ai 0.10.1 PyPI 惡意版本） | python | 9.6 | — / 惡意版本已上架 | [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
 
-## 全部索引（共 229 項）
+## 全部索引（共 241 項）
 
 ### dotnet
 
@@ -224,6 +230,10 @@
 - CVE-2026-75513（P0-if-marten-linq-keys-take-outside-input，CVSS 9.1）— [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md)
 - CVE-2026-24838（high，CVSS 9.1）— [繁中](dotnet/CVE-2026-24838.zh-TW.md) / [EN](dotnet/CVE-2026-24838.en.md)
 - CVE-2026-160212（P0-if-mysqlconnector-verifyca-or-verifyfull，CVSS 9.1）— [繁中](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md)
+- CVE-2026-149482（high，CVSS 7.1）— [繁中](dotnet/CVE-2026-149482.zh-TW.md) / [EN](dotnet/CVE-2026-149482.en.md)
+- CVE-2026-149481（medium，CVSS 5.4）— [繁中](dotnet/CVE-2026-149481.zh-TW.md) / [EN](dotnet/CVE-2026-149481.en.md)
+- CVE-2026-157030（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-157030.zh-TW.md) / [EN](dotnet/CVE-2026-157030.en.md)
+- CVE-2026-158274（medium，CVSS 6.9）— [繁中](dotnet/CVE-2026-158274.zh-TW.md) / [EN](dotnet/CVE-2026-158274.en.md)
 
 ### azure
 
@@ -316,6 +326,10 @@
 - CVE-2026-160132（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-160132.zh-TW.md) / [EN](frontend-vue/CVE-2026-160132.en.md)
 - CVE-2023-54429（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2023-54429.zh-TW.md) / [EN](frontend-vue/CVE-2023-54429.en.md)
 - CVE-2022-51037（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2022-51037.zh-TW.md) / [EN](frontend-vue/CVE-2022-51037.en.md)
+- GHSA-2w6w-qxwv-qv2q（AntV／echarts-for-react npm 遭植入 Mini Shai-Hulud; P0-if-malicious-version-installed）— [繁中](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md)
+- GHSA-pvh2-rg5g-69v7（node-ipc npm 惡意版本; P0-if-malicious-version-installed）— [繁中](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md)
+- GHSA-54pg-9963-v8vg（P0-if-malicious-version-installed，CVSS 9.3）— [繁中](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md)
+- CVE-2026-124078（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-124078.zh-TW.md) / [EN](frontend-vue/CVE-2026-124078.en.md)
 
 ### python
 
@@ -377,12 +391,16 @@
 - CVE-2026-63470（high，CVSS 9.3）— [繁中](python/CVE-2026-63470.zh-TW.md) / [EN](python/CVE-2026-63470.en.md)
 - CVE-2026-152979（P0-if-mcp-atlassian-sse-exposed，CVSS 10.0）— [繁中](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md)
 - CVE-2026-157026（high，CVSS 8.7）— [繁中](python/CVE-2026-157026.zh-TW.md) / [EN](python/CVE-2026-157026.en.md)
+- CVE-2026-1207（Django GeoDjango RasterField band 參數 SQL 注入; P0-if-geodjango-rasterfield-band-from-input）— [繁中](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md)
+- CVE-2026-44484（P0-if-malicious-version-installed，CVSS 9.3）— [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md)
+- CVE-2026-45758（P0-if-malicious-version-installed，CVSS 9.6）— [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md)
 
 ### cloudflare
 
 目前無項目，見 [cloudflare/README.md](cloudflare/README.md)。
 - CVE-2026-0933（high，CVSS 7.7）— [繁中](cloudflare/CVE-2026-0933.zh-TW.md) / [EN](cloudflare/CVE-2026-0933.en.md)
 - CVE-2026-11325（high，CVSS 8.8）— [繁中](cloudflare/CVE-2026-11325.zh-TW.md) / [EN](cloudflare/CVE-2026-11325.en.md)
+- CVE-2026-71499（high，CVSS 10.0）— [繁中](cloudflare/CVE-2026-71499.zh-TW.md) / [EN](cloudflare/CVE-2026-71499.en.md)
 
 ### windows-iis
 
