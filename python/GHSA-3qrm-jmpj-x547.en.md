@@ -35,6 +35,8 @@ Indicators of compromise: `hxxp://131[.]162[.]125[.]176:8080/collect`; marker st
 
 Re-filed on 2026-12-23 under GHSA-3qrm-jmpj-x547 (published 2026-12-22; affects 3.0.6 only, no patched version listed; use 3.0.5). OSV lists it as MAL-2026-22228 (published 2026-12-22 12:13 UTC). No CVE as of 2026-12-23.
 
+Added 2026-12-27, per the scan routine (official pymilvus notice of 12-24 on milvus.io; not read for this sync): no evidence that data was sent out; CI account credentials were changed and official releases now need a named approver. Anyone who installed from the GitHub master branch between 07:06 and 07:25 UTC on 12-22 is also affected (new). Malicious __init__.py SHA-256: 4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef. Clean version: 3.0.7. Rotate credentials in any environment that imported it.
+
 ## Restart / redeploy required
 
 Yes: rebuild and redeploy affected environments and container images after removing the bad version.

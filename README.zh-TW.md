@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 142 項）。
+基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 145 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -169,8 +169,11 @@
 | GHSA-54pg-9963-v8vg（intercom-client npm 7.0.4 遭植入） | frontend-vue | 9.3 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
 | CVE-2026-44484（PyTorch Lightning PyPI 2.6.2 與 2.6.3 遭植入） | python | 9.3 | — / 惡意版本已上架 | [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
 | CVE-2026-45758（guardrails-ai 0.10.1 PyPI 惡意版本） | python | 9.6 | — / 惡意版本已上架 | [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
+| GHSA-p5vf-pjf5-ggj3（@nuxt/image 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
+| GHSA-qf89-6xm4-66wm（ipx 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
+| CVE-2026-114111（sharp 內附 librsvg 記憶體漏洞可能導致執行程式碼） | frontend-vue | 8.9 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
 
-## 全部索引（共 241 項）
+## 全部索引（共 269 項）
 
 ### dotnet
 
@@ -234,6 +237,25 @@
 - CVE-2026-149481（medium，CVSS 5.4）— [繁中](dotnet/CVE-2026-149481.zh-TW.md) / [EN](dotnet/CVE-2026-149481.en.md)
 - CVE-2026-157030（high，CVSS 8.1）— [繁中](dotnet/CVE-2026-157030.zh-TW.md) / [EN](dotnet/CVE-2026-157030.en.md)
 - CVE-2026-158274（medium，CVSS 6.9）— [繁中](dotnet/CVE-2026-158274.zh-TW.md) / [EN](dotnet/CVE-2026-158274.en.md)
+- CVE-2026-50528（high，CVSS 8.2）— [繁中](dotnet/CVE-2026-50528.zh-TW.md) / [EN](dotnet/CVE-2026-50528.en.md)
+- CVE-2026-47300（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-47300.zh-TW.md) / [EN](dotnet/CVE-2026-47300.en.md)
+- CVE-2026-47303（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-47303.zh-TW.md) / [EN](dotnet/CVE-2026-47303.en.md)
+- CVE-2026-56170（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-56170.zh-TW.md) / [EN](dotnet/CVE-2026-56170.en.md)
+- CVE-2026-50646（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-50646.zh-TW.md) / [EN](dotnet/CVE-2026-50646.en.md)
+- CVE-2026-50649（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-50649.zh-TW.md) / [EN](dotnet/CVE-2026-50649.en.md)
+- CVE-2026-50650（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-50650.zh-TW.md) / [EN](dotnet/CVE-2026-50650.en.md)
+- CVE-2026-70354（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-70354.zh-TW.md) / [EN](dotnet/CVE-2026-70354.en.md)
+- CVE-2026-62897（high，CVSS 7.0）— [繁中](dotnet/CVE-2026-62897.zh-TW.md) / [EN](dotnet/CVE-2026-62897.en.md)
+- CVE-2026-62871（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-62871.zh-TW.md) / [EN](dotnet/CVE-2026-62871.en.md)
+- CVE-2026-62886（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-62886.zh-TW.md) / [EN](dotnet/CVE-2026-62886.en.md)
+- CVE-2026-62909（high，CVSS 7.8）— [繁中](dotnet/CVE-2026-62909.zh-TW.md) / [EN](dotnet/CVE-2026-62909.en.md)
+- CVE-2026-69522（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-69522.zh-TW.md) / [EN](dotnet/CVE-2026-69522.en.md)
+- CVE-2026-71328（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-71328.zh-TW.md) / [EN](dotnet/CVE-2026-71328.en.md)
+- CVE-2026-69439（high，CVSS 8.8）— [繁中](dotnet/CVE-2026-69439.zh-TW.md) / [EN](dotnet/CVE-2026-69439.en.md)
+- CVE-2026-69805（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-69805.zh-TW.md) / [EN](dotnet/CVE-2026-69805.en.md)
+- CVE-2026-69806（high，CVSS 7.0）— [繁中](dotnet/CVE-2026-69806.zh-TW.md) / [EN](dotnet/CVE-2026-69806.en.md)
+- CVE-2026-48109（high，CVSS 8.2）— [繁中](dotnet/CVE-2026-48109.zh-TW.md) / [EN](dotnet/CVE-2026-48109.en.md)
+- CVE-2026-48506（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
 
 ### azure
 
@@ -330,6 +352,14 @@
 - GHSA-pvh2-rg5g-69v7（node-ipc npm 惡意版本; P0-if-malicious-version-installed）— [繁中](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md)
 - GHSA-54pg-9963-v8vg（P0-if-malicious-version-installed，CVSS 9.3）— [繁中](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md)
 - CVE-2026-124078（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-124078.zh-TW.md) / [EN](frontend-vue/CVE-2026-124078.en.md)
+- GHSA-p5vf-pjf5-ggj3（P0-if-nuxt-image-ipx-on-server，CVSS 8.1）— [繁中](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md)
+- GHSA-qf89-6xm4-66wm（P0-if-nuxt-image-ipx-on-server，CVSS 8.1）— [繁中](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md)
+- CVE-2026-114111（P0-if-sharp-decodes-untrusted-svg-on-linux，CVSS 8.9）— [繁中](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md)
+- CVE-2026-114113（high，CVSS 8.4）— [繁中](frontend-vue/CVE-2026-114113.zh-TW.md) / [EN](frontend-vue/CVE-2026-114113.en.md)
+- GHSA-2jwj-r853-cwhh（art-template npm 惡意版本（瀏覽器版）; high）— [繁中](frontend-vue/GHSA-2jwj-r853-cwhh.zh-TW.md) / [EN](frontend-vue/GHSA-2jwj-r853-cwhh.en.md)
+- CVE-2026-159427（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-159427.zh-TW.md) / [EN](frontend-vue/CVE-2026-159427.en.md)
+- CVE-2026-152866（high，CVSS 8.3）— [繁中](frontend-vue/CVE-2026-152866.zh-TW.md) / [EN](frontend-vue/CVE-2026-152866.en.md)
+- CVE-2026-159416（medium，CVSS 6.9）— [繁中](frontend-vue/CVE-2026-159416.zh-TW.md) / [EN](frontend-vue/CVE-2026-159416.en.md)
 
 ### python
 
@@ -394,6 +424,7 @@
 - CVE-2026-1207（Django GeoDjango RasterField band 參數 SQL 注入; P0-if-geodjango-rasterfield-band-from-input）— [繁中](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md)
 - CVE-2026-44484（P0-if-malicious-version-installed，CVSS 9.3）— [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md)
 - CVE-2026-45758（P0-if-malicious-version-installed，CVSS 9.6）— [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md)
+- CVE-2026-49468（high，CVSS 9.5）— [繁中](python/CVE-2026-49468.zh-TW.md) / [EN](python/CVE-2026-49468.en.md)
 
 ### cloudflare
 

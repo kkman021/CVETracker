@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 142 items).
+As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 145 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -169,8 +169,11 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 | GHSA-54pg-9963-v8vg (intercom-client npm 7.0.4 compromised) | frontend-vue | 9.3 | — / malicious releases published | [ZH](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
 | CVE-2026-44484 (PyTorch Lightning PyPI 2.6.2 and 2.6.3 compromised) | python | 9.3 | — / malicious releases published | [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
 | CVE-2026-45758 (guardrails-ai 0.10.1 malicious release on PyPI) | python | 9.6 | — / malicious releases published | [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
+| GHSA-p5vf-pjf5-ggj3 (@nuxt/image image route can crash or run code via crafted images) | frontend-vue | 8.1 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
+| GHSA-qf89-6xm4-66wm (ipx image route can crash or run code via crafted images) | frontend-vue | 8.1 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
+| CVE-2026-114111 (sharp bundled librsvg memory flaw may allow code execution) | frontend-vue | 8.9 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
 
-## Full index (241 items)
+## Full index (269 items)
 
 ### dotnet
 
@@ -234,6 +237,25 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-149481（medium，CVSS 5.4）— [ZH](dotnet/CVE-2026-149481.zh-TW.md) / [EN](dotnet/CVE-2026-149481.en.md)
 - CVE-2026-157030（high，CVSS 8.1）— [ZH](dotnet/CVE-2026-157030.zh-TW.md) / [EN](dotnet/CVE-2026-157030.en.md)
 - CVE-2026-158274（medium，CVSS 6.9）— [ZH](dotnet/CVE-2026-158274.zh-TW.md) / [EN](dotnet/CVE-2026-158274.en.md)
+- CVE-2026-50528（high，CVSS 8.2）— [ZH](dotnet/CVE-2026-50528.zh-TW.md) / [EN](dotnet/CVE-2026-50528.en.md)
+- CVE-2026-47300（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-47300.zh-TW.md) / [EN](dotnet/CVE-2026-47300.en.md)
+- CVE-2026-47303（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-47303.zh-TW.md) / [EN](dotnet/CVE-2026-47303.en.md)
+- CVE-2026-56170（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-56170.zh-TW.md) / [EN](dotnet/CVE-2026-56170.en.md)
+- CVE-2026-50646（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-50646.zh-TW.md) / [EN](dotnet/CVE-2026-50646.en.md)
+- CVE-2026-50649（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-50649.zh-TW.md) / [EN](dotnet/CVE-2026-50649.en.md)
+- CVE-2026-50650（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-50650.zh-TW.md) / [EN](dotnet/CVE-2026-50650.en.md)
+- CVE-2026-70354（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-70354.zh-TW.md) / [EN](dotnet/CVE-2026-70354.en.md)
+- CVE-2026-62897（high，CVSS 7.0）— [ZH](dotnet/CVE-2026-62897.zh-TW.md) / [EN](dotnet/CVE-2026-62897.en.md)
+- CVE-2026-62871（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-62871.zh-TW.md) / [EN](dotnet/CVE-2026-62871.en.md)
+- CVE-2026-62886（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-62886.zh-TW.md) / [EN](dotnet/CVE-2026-62886.en.md)
+- CVE-2026-62909（high，CVSS 7.8）— [ZH](dotnet/CVE-2026-62909.zh-TW.md) / [EN](dotnet/CVE-2026-62909.en.md)
+- CVE-2026-69522（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-69522.zh-TW.md) / [EN](dotnet/CVE-2026-69522.en.md)
+- CVE-2026-71328（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-71328.zh-TW.md) / [EN](dotnet/CVE-2026-71328.en.md)
+- CVE-2026-69439（high，CVSS 8.8）— [ZH](dotnet/CVE-2026-69439.zh-TW.md) / [EN](dotnet/CVE-2026-69439.en.md)
+- CVE-2026-69805（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-69805.zh-TW.md) / [EN](dotnet/CVE-2026-69805.en.md)
+- CVE-2026-69806（high，CVSS 7.0）— [ZH](dotnet/CVE-2026-69806.zh-TW.md) / [EN](dotnet/CVE-2026-69806.en.md)
+- CVE-2026-48109（high，CVSS 8.2）— [ZH](dotnet/CVE-2026-48109.zh-TW.md) / [EN](dotnet/CVE-2026-48109.en.md)
+- CVE-2026-48506（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
 
 ### azure
 
@@ -330,6 +352,14 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - GHSA-pvh2-rg5g-69v7（node-ipc npm malicious releases; P0-if-malicious-version-installed）— [ZH](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md)
 - GHSA-54pg-9963-v8vg（P0-if-malicious-version-installed，CVSS 9.3）— [ZH](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md)
 - CVE-2026-124078（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-124078.zh-TW.md) / [EN](frontend-vue/CVE-2026-124078.en.md)
+- GHSA-p5vf-pjf5-ggj3（P0-if-nuxt-image-ipx-on-server，CVSS 8.1）— [ZH](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md)
+- GHSA-qf89-6xm4-66wm（P0-if-nuxt-image-ipx-on-server，CVSS 8.1）— [ZH](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md)
+- CVE-2026-114111（P0-if-sharp-decodes-untrusted-svg-on-linux，CVSS 8.9）— [ZH](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md)
+- CVE-2026-114113（high，CVSS 8.4）— [ZH](frontend-vue/CVE-2026-114113.zh-TW.md) / [EN](frontend-vue/CVE-2026-114113.en.md)
+- GHSA-2jwj-r853-cwhh（art-template npm malicious releases (browser build); high）— [ZH](frontend-vue/GHSA-2jwj-r853-cwhh.zh-TW.md) / [EN](frontend-vue/GHSA-2jwj-r853-cwhh.en.md)
+- CVE-2026-159427（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-159427.zh-TW.md) / [EN](frontend-vue/CVE-2026-159427.en.md)
+- CVE-2026-152866（high，CVSS 8.3）— [ZH](frontend-vue/CVE-2026-152866.zh-TW.md) / [EN](frontend-vue/CVE-2026-152866.en.md)
+- CVE-2026-159416（medium，CVSS 6.9）— [ZH](frontend-vue/CVE-2026-159416.zh-TW.md) / [EN](frontend-vue/CVE-2026-159416.en.md)
 
 ### python
 
@@ -394,6 +424,7 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-1207（Django GeoDjango SQL injection via RasterField band index; P0-if-geodjango-rasterfield-band-from-input）— [ZH](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md)
 - CVE-2026-44484（P0-if-malicious-version-installed，CVSS 9.3）— [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md)
 - CVE-2026-45758（P0-if-malicious-version-installed，CVSS 9.6）— [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md)
+- CVE-2026-49468（high，CVSS 9.5）— [ZH](python/CVE-2026-49468.zh-TW.md) / [EN](python/CVE-2026-49468.en.md)
 
 ### cloudflare
 
