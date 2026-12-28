@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 157 項）。
+基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 159 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -184,8 +184,10 @@
 | CVE-2026-56190（遠端桌面通訊協定 RDP 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
 | CVE-2026-62878（Windows DNS Server 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
 | CVE-2026-41096（Windows DNS Client 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
+| CVE-2026-145672（LiteLLM Enterprise Proxy 免登入讀取檔案） | python | 10.0 | 有人回報（VulnCheck KEV）；不在 CISA KEV | [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
+| CVE-2026-126983（Windows SMB 簽章偽造，ADV260003） | windows-iis | 7.4 | 說法不一（義大利 ACN 稱遭利用；微軟 12-23 稱未見） | [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 
-## 全部索引（共 299 項）
+## 全部索引（共 306 項）
 
 ### dotnet
 
@@ -391,6 +393,7 @@
 - GHSA-h4r5-vmch-5qgh（@wppconnect/server npm 惡意版本; high）— [繁中](frontend-vue/GHSA-h4r5-vmch-5qgh.zh-TW.md) / [EN](frontend-vue/GHSA-h4r5-vmch-5qgh.en.md)
 - CVE-2026-160626（high，CVSS 8.3）— [繁中](frontend-vue/CVE-2026-160626.zh-TW.md) / [EN](frontend-vue/CVE-2026-160626.en.md)
 - GHSA-hh7j-5m3j-23pf（@ethersphere/bee-js npm 套件遭植入，13.3.0; high）— [繁中](frontend-vue/GHSA-hh7j-5m3j-23pf.zh-TW.md) / [EN](frontend-vue/GHSA-hh7j-5m3j-23pf.en.md)
+- CVE-2026-160574（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-160574.zh-TW.md) / [EN](frontend-vue/CVE-2026-160574.en.md)
 
 ### python
 
@@ -459,6 +462,9 @@
 - CVE-2026-115915（high，CVSS 8.1）— [繁中](python/CVE-2026-115915.zh-TW.md) / [EN](python/CVE-2026-115915.en.md)
 - CVE-2026-115912（high，CVSS 7.5）— [繁中](python/CVE-2026-115912.zh-TW.md) / [EN](python/CVE-2026-115912.en.md)
 - CVE-2026-160572（high，CVSS 7.1）— [繁中](python/CVE-2026-160572.zh-TW.md) / [EN](python/CVE-2026-160572.en.md)
+- CVE-2026-21531（high，CVSS 9.8）— [繁中](python/CVE-2026-21531.zh-TW.md) / [EN](python/CVE-2026-21531.en.md)
+- CVE-2026-69244（high，CVSS 7.1）— [繁中](python/CVE-2026-69244.zh-TW.md) / [EN](python/CVE-2026-69244.en.md)
+- CVE-2026-145672（P0-if-litellm-enterprise-proxy，CVSS 10.0）— [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md)
 
 ### cloudflare
 
@@ -471,7 +477,7 @@
 
 - CVE-2026-105519（P0，CVSS 8.1）— [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
 - CVE-2026-145705（P0，CVSS 7.5）— [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
-- CVE-2026-126983（high，CVSS 7.4）— [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
+- CVE-2026-126983（P0，CVSS 7.4）— [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
 - CVE-2026-62815（P0-if-windows-quic-used，CVSS 9.8）— [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md)
 - CVE-2026-132566（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md)
 - CVE-2026-135353（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md)
@@ -504,3 +510,6 @@
 - CVE-2026-62878（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md)
 - CVE-2026-41096（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md)
 - CVE-2026-54121（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-54121.zh-TW.md) / [EN](windows-iis/CVE-2026-54121.en.md)
+- CVE-2026-142658（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-142658.zh-TW.md) / [EN](windows-iis/CVE-2026-142658.en.md)
+- CVE-2026-142659（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-142659.zh-TW.md) / [EN](windows-iis/CVE-2026-142659.en.md)
+- CVE-2026-141674（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-141674.zh-TW.md) / [EN](windows-iis/CVE-2026-141674.en.md)

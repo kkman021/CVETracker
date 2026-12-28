@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 157 items).
+As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 159 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -184,8 +184,10 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 | CVE-2026-56190 (Remote Desktop Protocol remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
 | CVE-2026-62878 (Windows DNS Server remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
 | CVE-2026-41096 (Windows DNS Client remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
+| CVE-2026-145672 (LiteLLM unauthenticated file read on Enterprise proxy) | python | 10.0 | Reported (VulnCheck KEV); not in CISA KEV | [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
+| CVE-2026-126983 (Windows SMB signing forgery, ADV260003) | windows-iis | 7.4 | Disputed (Italy's ACN says exploited; Microsoft said not, 12-23) | [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 
-## Full index (299 items)
+## Full index (306 items)
 
 ### dotnet
 
@@ -391,6 +393,7 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 - GHSA-h4r5-vmch-5qgh（@wppconnect/server npm malicious release; high）— [ZH](frontend-vue/GHSA-h4r5-vmch-5qgh.zh-TW.md) / [EN](frontend-vue/GHSA-h4r5-vmch-5qgh.en.md)
 - CVE-2026-160626（high，CVSS 8.3）— [ZH](frontend-vue/CVE-2026-160626.zh-TW.md) / [EN](frontend-vue/CVE-2026-160626.en.md)
 - GHSA-hh7j-5m3j-23pf（@ethersphere/bee-js npm package compromised, 13.3.0; high）— [ZH](frontend-vue/GHSA-hh7j-5m3j-23pf.zh-TW.md) / [EN](frontend-vue/GHSA-hh7j-5m3j-23pf.en.md)
+- CVE-2026-160574（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-160574.zh-TW.md) / [EN](frontend-vue/CVE-2026-160574.en.md)
 
 ### python
 
@@ -459,6 +462,9 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 - CVE-2026-115915（high，CVSS 8.1）— [ZH](python/CVE-2026-115915.zh-TW.md) / [EN](python/CVE-2026-115915.en.md)
 - CVE-2026-115912（high，CVSS 7.5）— [ZH](python/CVE-2026-115912.zh-TW.md) / [EN](python/CVE-2026-115912.en.md)
 - CVE-2026-160572（high，CVSS 7.1）— [ZH](python/CVE-2026-160572.zh-TW.md) / [EN](python/CVE-2026-160572.en.md)
+- CVE-2026-21531（high，CVSS 9.8）— [ZH](python/CVE-2026-21531.zh-TW.md) / [EN](python/CVE-2026-21531.en.md)
+- CVE-2026-69244（high，CVSS 7.1）— [ZH](python/CVE-2026-69244.zh-TW.md) / [EN](python/CVE-2026-69244.en.md)
+- CVE-2026-145672（P0-if-litellm-enterprise-proxy，CVSS 10.0）— [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md)
 
 ### cloudflare
 
@@ -471,7 +477,7 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 
 - CVE-2026-105519（P0，CVSS 8.1）— [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md)
 - CVE-2026-145705（P0，CVSS 7.5）— [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md)
-- CVE-2026-126983（high，CVSS 7.4）— [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
+- CVE-2026-126983（P0，CVSS 7.4）— [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md)
 - CVE-2026-62815（P0-if-windows-quic-used，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md)
 - CVE-2026-132566（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md)
 - CVE-2026-135353（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md)
@@ -504,3 +510,6 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-62878（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md)
 - CVE-2026-41096（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md)
 - CVE-2026-54121（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-54121.zh-TW.md) / [EN](windows-iis/CVE-2026-54121.en.md)
+- CVE-2026-142658（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-142658.zh-TW.md) / [EN](windows-iis/CVE-2026-142658.en.md)
+- CVE-2026-142659（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-142659.zh-TW.md) / [EN](windows-iis/CVE-2026-142659.en.md)
+- CVE-2026-141674（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-141674.zh-TW.md) / [EN](windows-iis/CVE-2026-141674.en.md)
