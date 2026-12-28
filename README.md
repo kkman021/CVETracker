@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 151 items).
+As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 157 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -178,8 +178,14 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 | CVE-2026-160657 (Papercut SMTP unauthenticated RCE via Rules API) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
 | CVE-2026-160694 (ITfoxtec.Identity.Saml2 signature verification bypass in HTTP-Redirect binding) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
 | CVE-2026-41089 (Windows Netlogon remote code execution) | windows-iis | 9.8 | Disputed (CCB claims exploited; Microsoft disputes) | [ZH](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
+| CVE-2026-47291 (HTTP.sys remote code execution, IIS core component) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-47291.zh-TW.md) / [EN](windows-iis/CVE-2026-47291.en.md) |
+| CVE-2026-45657 (Windows Kernel remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-45657.zh-TW.md) / [EN](windows-iis/CVE-2026-45657.en.md) |
+| CVE-2026-56188 (Windows Server network driver remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56188.zh-TW.md) / [EN](windows-iis/CVE-2026-56188.en.md) |
+| CVE-2026-56190 (Remote Desktop Protocol remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
+| CVE-2026-62878 (Windows DNS Server remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
+| CVE-2026-41096 (Windows DNS Client remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
 
-## Full index (292 items)
+## Full index (299 items)
 
 ### dotnet
 
@@ -491,3 +497,10 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-68820（P0，CVSS 7.0）— [ZH](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md)
 - CVE-2026-32202（P0，CVSS 4.3）— [ZH](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md)
 - CVE-2026-41089（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md)
+- CVE-2026-47291（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-47291.zh-TW.md) / [EN](windows-iis/CVE-2026-47291.en.md)
+- CVE-2026-45657（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-45657.zh-TW.md) / [EN](windows-iis/CVE-2026-45657.en.md)
+- CVE-2026-56188（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-56188.zh-TW.md) / [EN](windows-iis/CVE-2026-56188.en.md)
+- CVE-2026-56190（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md)
+- CVE-2026-62878（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md)
+- CVE-2026-41096（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md)
+- CVE-2026-54121（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-54121.zh-TW.md) / [EN](windows-iis/CVE-2026-54121.en.md)
