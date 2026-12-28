@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 148 項）。
+基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 149 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -175,8 +175,9 @@
 | CVE-2026-134316（@better-auth/electron 外洩伺服器 auth secret） | frontend-vue | 8.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
 | CVE-2026-53512（better-auth oidcProvider 與 mcp 外掛可重放 refresh token） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
 | CVE-2026-53513（@better-auth/sso 未驗證 OIDC 端點造成 SSRF） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
+| CVE-2026-160657（Papercut SMTP 規則 API 免登入執行程式） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
 
-## 全部索引（共 288 項）
+## 全部索引（共 289 項）
 
 ### dotnet
 
@@ -260,6 +261,7 @@
 - CVE-2026-48109（high，CVSS 8.2）— [繁中](dotnet/CVE-2026-48109.zh-TW.md) / [EN](dotnet/CVE-2026-48109.en.md)
 - CVE-2026-48506（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
 - CVE-2026-92707（medium，CVSS 5.3）— [繁中](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
+- CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
 
 ### azure
 

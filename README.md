@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 148 items).
+As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 149 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -175,8 +175,9 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 | CVE-2026-134316 (@better-auth/electron leaks server auth secret) | frontend-vue | 8.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
 | CVE-2026-53512 (better-auth refresh-token replay in oidcProvider and mcp plugins) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
 | CVE-2026-53513 (@better-auth/sso SSRF via unvalidated OIDC endpoints) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
+| CVE-2026-160657 (Papercut SMTP unauthenticated RCE via Rules API) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
 
-## Full index (288 items)
+## Full index (289 items)
 
 ### dotnet
 
@@ -260,6 +261,7 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 - CVE-2026-48109（high，CVSS 8.2）— [ZH](dotnet/CVE-2026-48109.zh-TW.md) / [EN](dotnet/CVE-2026-48109.en.md)
 - CVE-2026-48506（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
 - CVE-2026-92707（medium，CVSS 5.3）— [ZH](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
+- CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
 
 ### azure
 
