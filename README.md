@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity starting with P0; 148 items).
+As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 148 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -176,7 +176,7 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 | CVE-2026-53512 (better-auth refresh-token replay in oidcProvider and mcp plugins) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
 | CVE-2026-53513 (@better-auth/sso SSRF via unvalidated OIDC endpoints) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
 
-## Full index (286 items)
+## Full index (288 items)
 
 ### dotnet
 
@@ -378,6 +378,8 @@ As of 2026-12-27 (first recorded from 2026-11-27 to 2026-12-27, severity startin
 - CVE-2026-134312（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-134312.zh-TW.md) / [EN](frontend-vue/CVE-2026-134312.en.md)
 - GHSA-cxc9-87g6-qrj9（@wppconnect-team/wppconnect npm malicious release; high）— [ZH](frontend-vue/GHSA-cxc9-87g6-qrj9.zh-TW.md) / [EN](frontend-vue/GHSA-cxc9-87g6-qrj9.en.md)
 - GHSA-h4r5-vmch-5qgh（@wppconnect/server npm malicious release; high）— [ZH](frontend-vue/GHSA-h4r5-vmch-5qgh.zh-TW.md) / [EN](frontend-vue/GHSA-h4r5-vmch-5qgh.en.md)
+- CVE-2026-160626（high，CVSS 8.3）— [ZH](frontend-vue/CVE-2026-160626.zh-TW.md) / [EN](frontend-vue/CVE-2026-160626.en.md)
+- GHSA-hh7j-5m3j-23pf（@ethersphere/bee-js npm package compromised, 13.3.0; high）— [ZH](frontend-vue/GHSA-hh7j-5m3j-23pf.zh-TW.md) / [EN](frontend-vue/GHSA-hh7j-5m3j-23pf.en.md)
 
 ### python
 

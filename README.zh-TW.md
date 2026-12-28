@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-27（涵蓋 2026-11-27 至 2026-12-27 首次記錄、severity 以 P0 開頭者，共 148 項）。
+基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 148 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -176,7 +176,7 @@
 | CVE-2026-53512（better-auth oidcProvider 與 mcp 外掛可重放 refresh token） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
 | CVE-2026-53513（@better-auth/sso 未驗證 OIDC 端點造成 SSRF） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
 
-## 全部索引（共 286 項）
+## 全部索引（共 288 項）
 
 ### dotnet
 
@@ -378,6 +378,8 @@
 - CVE-2026-134312（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-134312.zh-TW.md) / [EN](frontend-vue/CVE-2026-134312.en.md)
 - GHSA-cxc9-87g6-qrj9（@wppconnect-team/wppconnect npm 惡意版本; high）— [繁中](frontend-vue/GHSA-cxc9-87g6-qrj9.zh-TW.md) / [EN](frontend-vue/GHSA-cxc9-87g6-qrj9.en.md)
 - GHSA-h4r5-vmch-5qgh（@wppconnect/server npm 惡意版本; high）— [繁中](frontend-vue/GHSA-h4r5-vmch-5qgh.zh-TW.md) / [EN](frontend-vue/GHSA-h4r5-vmch-5qgh.en.md)
+- CVE-2026-160626（high，CVSS 8.3）— [繁中](frontend-vue/CVE-2026-160626.zh-TW.md) / [EN](frontend-vue/CVE-2026-160626.en.md)
+- GHSA-hh7j-5m3j-23pf（@ethersphere/bee-js npm 套件遭植入，13.3.0; high）— [繁中](frontend-vue/GHSA-hh7j-5m3j-23pf.zh-TW.md) / [EN](frontend-vue/GHSA-hh7j-5m3j-23pf.en.md)
 
 ### python
 
