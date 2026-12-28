@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 149 items).
+As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 151 items).
 
 | CVE | Category | CVSS | KEV / Exploitation | Links |
 |---|---|---|---|---|
@@ -176,8 +176,10 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 | CVE-2026-53512 (better-auth refresh-token replay in oidcProvider and mcp plugins) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
 | CVE-2026-53513 (@better-auth/sso SSRF via unvalidated OIDC endpoints) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
 | CVE-2026-160657 (Papercut SMTP unauthenticated RCE via Rules API) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
+| CVE-2026-160694 (ITfoxtec.Identity.Saml2 signature verification bypass in HTTP-Redirect binding) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
+| CVE-2026-41089 (Windows Netlogon remote code execution) | windows-iis | 9.8 | Disputed (CCB claims exploited; Microsoft disputes) | [ZH](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
 
-## Full index (289 items)
+## Full index (292 items)
 
 ### dotnet
 
@@ -262,6 +264,7 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 - CVE-2026-48506（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
 - CVE-2026-92707（medium，CVSS 5.3）— [ZH](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
 - CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
+- CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
 
 ### azure
 
@@ -449,6 +452,7 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 - CVE-2026-49468（high，CVSS 9.5）— [ZH](python/CVE-2026-49468.zh-TW.md) / [EN](python/CVE-2026-49468.en.md)
 - CVE-2026-115915（high，CVSS 8.1）— [ZH](python/CVE-2026-115915.zh-TW.md) / [EN](python/CVE-2026-115915.en.md)
 - CVE-2026-115912（high，CVSS 7.5）— [ZH](python/CVE-2026-115912.zh-TW.md) / [EN](python/CVE-2026-115912.en.md)
+- CVE-2026-160572（high，CVSS 7.1）— [ZH](python/CVE-2026-160572.zh-TW.md) / [EN](python/CVE-2026-160572.en.md)
 
 ### cloudflare
 
@@ -486,3 +490,4 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-85880（P0，CVSS 7.8）— [ZH](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md)
 - CVE-2026-68820（P0，CVSS 7.0）— [ZH](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md)
 - CVE-2026-32202（P0，CVSS 4.3）— [ZH](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md)
+- CVE-2026-41089（P0，CVSS 9.8）— [ZH](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md)

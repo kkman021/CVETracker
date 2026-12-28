@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 149 項）。
+基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 151 項）。
 
 | CVE | 面向 | CVSS | KEV／利用 | 連結 |
 |---|---|---|---|---|
@@ -176,8 +176,10 @@
 | CVE-2026-53512（better-auth oidcProvider 與 mcp 外掛可重放 refresh token） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
 | CVE-2026-53513（@better-auth/sso 未驗證 OIDC 端點造成 SSRF） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
 | CVE-2026-160657（Papercut SMTP 規則 API 免登入執行程式） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
+| CVE-2026-160694（ITfoxtec.Identity.Saml2 HTTP-Redirect 簽章驗證繞過） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
+| CVE-2026-41089（Windows Netlogon 遠端執行程式碼） | windows-iis | 9.8 | 說法不一（比利時 CCB 稱遭利用；微軟稱無證據） | [繁中](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
 
-## 全部索引（共 289 項）
+## 全部索引（共 292 項）
 
 ### dotnet
 
@@ -262,6 +264,7 @@
 - CVE-2026-48506（high，CVSS 7.5）— [繁中](dotnet/CVE-2026-48506.zh-TW.md) / [EN](dotnet/CVE-2026-48506.en.md)
 - CVE-2026-92707（medium，CVSS 5.3）— [繁中](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
 - CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
+- CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [繁中](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
 
 ### azure
 
@@ -449,6 +452,7 @@
 - CVE-2026-49468（high，CVSS 9.5）— [繁中](python/CVE-2026-49468.zh-TW.md) / [EN](python/CVE-2026-49468.en.md)
 - CVE-2026-115915（high，CVSS 8.1）— [繁中](python/CVE-2026-115915.zh-TW.md) / [EN](python/CVE-2026-115915.en.md)
 - CVE-2026-115912（high，CVSS 7.5）— [繁中](python/CVE-2026-115912.zh-TW.md) / [EN](python/CVE-2026-115912.en.md)
+- CVE-2026-160572（high，CVSS 7.1）— [繁中](python/CVE-2026-160572.zh-TW.md) / [EN](python/CVE-2026-160572.en.md)
 
 ### cloudflare
 
@@ -486,3 +490,4 @@
 - CVE-2026-85880（P0，CVSS 7.8）— [繁中](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md)
 - CVE-2026-68820（P0，CVSS 7.0）— [繁中](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md)
 - CVE-2026-32202（P0，CVSS 4.3）— [繁中](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md)
+- CVE-2026-41089（P0，CVSS 9.8）— [繁中](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md)
