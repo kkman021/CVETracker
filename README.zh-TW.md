@@ -197,7 +197,7 @@
 | CVE-2026-69827（Windows DNS Server 遠端執行程式碼（競爭條件）） | windows-iis | 8.1 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-69827.zh-TW.md) / [EN](windows-iis/CVE-2026-69827.en.md) |
 | CVE-2026-72987（Windows DNS 遠端執行程式碼） | windows-iis | 8.1 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-72987.zh-TW.md) / [EN](windows-iis/CVE-2026-72987.en.md) |
 
-## 全部索引（共 359 項）
+## 全部索引（共 361 項）
 
 ### dotnet
 
@@ -441,6 +441,8 @@
 - CVE-2026-81735（high (scores 10.0 with exploitation claims, but the packages are niche; moves to P0 if the team uses them)，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-81735.zh-TW.md) / [EN](frontend-vue/CVE-2026-81735.en.md)
 - CVE-2026-160880（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-160880.zh-TW.md) / [EN](frontend-vue/CVE-2026-160880.en.md)
 - CVE-2026-161566（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-161566.zh-TW.md) / [EN](frontend-vue/CVE-2026-161566.en.md)
+- CVE-2026-161886（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-161886.zh-TW.md) / [EN](frontend-vue/CVE-2026-161886.en.md)
+- CVE-2026-82515（high (scores 9.3 / 9.8, but a niche tool with about 1,100 weekly downloads per the scan routine; moves to P0 if the team uses it)，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-82515.zh-TW.md) / [EN](frontend-vue/CVE-2026-82515.en.md)
 
 ### python
 

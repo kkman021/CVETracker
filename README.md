@@ -197,7 +197,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 | CVE-2026-69827 (Windows DNS Server remote code execution (race condition)) | windows-iis | 8.1 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-69827.zh-TW.md) / [EN](windows-iis/CVE-2026-69827.en.md) |
 | CVE-2026-72987 (Windows DNS remote code execution) | windows-iis | 8.1 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-72987.zh-TW.md) / [EN](windows-iis/CVE-2026-72987.en.md) |
 
-## Full index (359 items)
+## Full index (361 items)
 
 ### dotnet
 
@@ -441,6 +441,8 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-81735（high (scores 10.0 with exploitation claims, but the packages are niche; moves to P0 if the team uses them)，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-81735.zh-TW.md) / [EN](frontend-vue/CVE-2026-81735.en.md)
 - CVE-2026-160880（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-160880.zh-TW.md) / [EN](frontend-vue/CVE-2026-160880.en.md)
 - CVE-2026-161566（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-161566.zh-TW.md) / [EN](frontend-vue/CVE-2026-161566.en.md)
+- CVE-2026-161886（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-161886.zh-TW.md) / [EN](frontend-vue/CVE-2026-161886.en.md)
+- CVE-2026-82515（high (scores 9.3 / 9.8, but a niche tool with about 1,100 weekly downloads per the scan routine; moves to P0 if the team uses it)，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-82515.zh-TW.md) / [EN](frontend-vue/CVE-2026-82515.en.md)
 
 ### python
 
