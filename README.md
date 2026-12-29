@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 162 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 165 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -189,8 +189,11 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 | CVE-2026-139877 (mysql2 SQL injection via placeholder escaping under NO_BACKSLASH_ESCAPES) | frontend-vue | 9.1 | 2026-12-01 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
 | CVE-2026-59873 (node-tar: decompression and parse DoS via unlimited input) | frontend-vue | 9.2 | 2026-07-08 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md) |
 | CVE-2026-69240 (Sequelize SQL injection in the Oracle dialect) | frontend-vue | 9.8 | 2026-08-04 | — / PoC (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md) |
+| CVE-2026-69829 (Windows Shell remote code execution) | windows-iis | 9.8 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-69829.zh-TW.md) / [EN](windows-iis/CVE-2026-69829.en.md) |
+| CVE-2026-69730 (Windows DNS Server remote code execution) | windows-iis | 9.8 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-69730.zh-TW.md) / [EN](windows-iis/CVE-2026-69730.en.md) |
+| CVE-2026-72982 (Windows Netlogon remote code execution) | windows-iis | 9.8 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-72982.zh-TW.md) / [EN](windows-iis/CVE-2026-72982.en.md) |
 
-## Full index (340 items)
+## Full index (351 items)
 
 ### dotnet
 
@@ -430,6 +433,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-140240（high，CVSS 7.1）— [ZH](frontend-vue/CVE-2026-140240.zh-TW.md) / [EN](frontend-vue/CVE-2026-140240.en.md)
 - CVE-2026-140242（high，CVSS 7.1）— [ZH](frontend-vue/CVE-2026-140242.zh-TW.md) / [EN](frontend-vue/CVE-2026-140242.en.md)
 - CVE-2026-69240（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when Sequelize connects to an Oracle database)，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md)
+- CVE-2026-134164（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-134164.zh-TW.md) / [EN](frontend-vue/CVE-2026-134164.en.md)
 
 ### python
 
@@ -502,6 +506,13 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-69244（high，CVSS 7.1）— [ZH](python/CVE-2026-69244.zh-TW.md) / [EN](python/CVE-2026-69244.en.md)
 - CVE-2026-145672（P0-if-litellm-enterprise-proxy，CVSS 10.0）— [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md)
 - CVE-2026-161175（high，CVSS 8.8）— [ZH](python/CVE-2026-161175.zh-TW.md) / [EN](python/CVE-2026-161175.en.md)
+- CVE-2026-126195（high，CVSS 8.0）— [ZH](python/CVE-2026-126195.zh-TW.md) / [EN](python/CVE-2026-126195.en.md)
+- CVE-2026-149038（high，CVSS 7.2）— [ZH](python/CVE-2026-149038.zh-TW.md) / [EN](python/CVE-2026-149038.en.md)
+- CVE-2026-63185（high，CVSS 7.5）— [ZH](python/CVE-2026-63185.zh-TW.md) / [EN](python/CVE-2026-63185.en.md)
+- CVE-2026-62980（high，CVSS 7.5）— [ZH](python/CVE-2026-62980.zh-TW.md) / [EN](python/CVE-2026-62980.en.md)
+- CVE-2026-62981（high，CVSS 7.5）— [ZH](python/CVE-2026-62981.zh-TW.md) / [EN](python/CVE-2026-62981.en.md)
+- CVE-2026-150441（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [ZH](python/CVE-2026-150441.zh-TW.md) / [EN](python/CVE-2026-150441.en.md)
+- CVE-2026-59719（high，CVSS 8.2）— [ZH](python/CVE-2026-59719.zh-TW.md) / [EN](python/CVE-2026-59719.en.md)
 
 ### cloudflare
 
@@ -550,3 +561,6 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-142658（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-142658.zh-TW.md) / [EN](windows-iis/CVE-2026-142658.en.md)
 - CVE-2026-142659（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-142659.zh-TW.md) / [EN](windows-iis/CVE-2026-142659.en.md)
 - CVE-2026-141674（high，CVSS 8.8）— [ZH](windows-iis/CVE-2026-141674.zh-TW.md) / [EN](windows-iis/CVE-2026-141674.en.md)
+- CVE-2026-69829（P0 (CVSS ≥ 9.0, unauthenticated RCE; covered by the September 2026 and later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-69829.zh-TW.md) / [EN](windows-iis/CVE-2026-69829.en.md)
+- CVE-2026-69730（P0 (CVSS ≥ 9.0, unauthenticated RCE; covered by the September 2026 and later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-69730.zh-TW.md) / [EN](windows-iis/CVE-2026-69730.en.md)
+- CVE-2026-72982（P0 (CVSS ≥ 9.0, unauthenticated RCE; covered by the September 2026 and later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-72982.zh-TW.md) / [EN](windows-iis/CVE-2026-72982.en.md)

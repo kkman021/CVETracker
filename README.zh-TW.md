@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 162 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 165 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -189,8 +189,11 @@
 | CVE-2026-139877（mysql2 在 NO_BACKSLASH_ESCAPES 下經佔位符跳脫導致 SQL injection） | frontend-vue | 9.1 | 2026-12-01 | —／有公開 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
 | CVE-2026-59873（node-tar：未限制輸入量導致解壓與解析阻斷服務） | frontend-vue | 9.2 | 2026-07-08 | —／有公開 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md) |
 | CVE-2026-69240（Sequelize Oracle 方言 SQL injection） | frontend-vue | 9.8 | 2026-08-04 | —／有 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md) |
+| CVE-2026-69829（Windows Shell 遠端執行程式碼） | windows-iis | 9.8 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-69829.zh-TW.md) / [EN](windows-iis/CVE-2026-69829.en.md) |
+| CVE-2026-69730（Windows DNS Server 遠端執行程式碼） | windows-iis | 9.8 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-69730.zh-TW.md) / [EN](windows-iis/CVE-2026-69730.en.md) |
+| CVE-2026-72982（Windows Netlogon 遠端執行程式碼） | windows-iis | 9.8 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-72982.zh-TW.md) / [EN](windows-iis/CVE-2026-72982.en.md) |
 
-## 全部索引（共 340 項）
+## 全部索引（共 351 項）
 
 ### dotnet
 
@@ -430,6 +433,7 @@
 - CVE-2026-140240（high，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-140240.zh-TW.md) / [EN](frontend-vue/CVE-2026-140240.en.md)
 - CVE-2026-140242（high，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-140242.zh-TW.md) / [EN](frontend-vue/CVE-2026-140242.en.md)
 - CVE-2026-69240（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when Sequelize connects to an Oracle database)，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md)
+- CVE-2026-134164（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-134164.zh-TW.md) / [EN](frontend-vue/CVE-2026-134164.en.md)
 
 ### python
 
@@ -502,6 +506,13 @@
 - CVE-2026-69244（high，CVSS 7.1）— [繁中](python/CVE-2026-69244.zh-TW.md) / [EN](python/CVE-2026-69244.en.md)
 - CVE-2026-145672（P0-if-litellm-enterprise-proxy，CVSS 10.0）— [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md)
 - CVE-2026-161175（high，CVSS 8.8）— [繁中](python/CVE-2026-161175.zh-TW.md) / [EN](python/CVE-2026-161175.en.md)
+- CVE-2026-126195（high，CVSS 8.0）— [繁中](python/CVE-2026-126195.zh-TW.md) / [EN](python/CVE-2026-126195.en.md)
+- CVE-2026-149038（high，CVSS 7.2）— [繁中](python/CVE-2026-149038.zh-TW.md) / [EN](python/CVE-2026-149038.en.md)
+- CVE-2026-63185（high，CVSS 7.5）— [繁中](python/CVE-2026-63185.zh-TW.md) / [EN](python/CVE-2026-63185.en.md)
+- CVE-2026-62980（high，CVSS 7.5）— [繁中](python/CVE-2026-62980.zh-TW.md) / [EN](python/CVE-2026-62980.en.md)
+- CVE-2026-62981（high，CVSS 7.5）— [繁中](python/CVE-2026-62981.zh-TW.md) / [EN](python/CVE-2026-62981.en.md)
+- CVE-2026-150441（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [繁中](python/CVE-2026-150441.zh-TW.md) / [EN](python/CVE-2026-150441.en.md)
+- CVE-2026-59719（high，CVSS 8.2）— [繁中](python/CVE-2026-59719.zh-TW.md) / [EN](python/CVE-2026-59719.en.md)
 
 ### cloudflare
 
@@ -550,3 +561,6 @@
 - CVE-2026-142658（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-142658.zh-TW.md) / [EN](windows-iis/CVE-2026-142658.en.md)
 - CVE-2026-142659（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-142659.zh-TW.md) / [EN](windows-iis/CVE-2026-142659.en.md)
 - CVE-2026-141674（high，CVSS 8.8）— [繁中](windows-iis/CVE-2026-141674.zh-TW.md) / [EN](windows-iis/CVE-2026-141674.en.md)
+- CVE-2026-69829（P0 (CVSS ≥ 9.0, unauthenticated RCE; covered by the September 2026 and later cumulative updates)，CVSS 9.8）— [繁中](windows-iis/CVE-2026-69829.zh-TW.md) / [EN](windows-iis/CVE-2026-69829.en.md)
+- CVE-2026-69730（P0 (CVSS ≥ 9.0, unauthenticated RCE; covered by the September 2026 and later cumulative updates)，CVSS 9.8）— [繁中](windows-iis/CVE-2026-69730.zh-TW.md) / [EN](windows-iis/CVE-2026-69730.en.md)
+- CVE-2026-72982（P0 (CVSS ≥ 9.0, unauthenticated RCE; covered by the September 2026 and later cumulative updates)，CVSS 9.8）— [繁中](windows-iis/CVE-2026-72982.zh-TW.md) / [EN](windows-iis/CVE-2026-72982.en.md)
