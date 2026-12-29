@@ -188,7 +188,7 @@
 | CVE-2026-126983（Windows SMB 簽章偽造，ADV260003） | windows-iis | 7.4 | 2026-12-11 | 說法不一（義大利 ACN 稱遭利用；微軟 12-23 稱未見） | [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 | CVE-2026-139877（mysql2 在 NO_BACKSLASH_ESCAPES 下經佔位符跳脫導致 SQL injection） | frontend-vue | 9.1 | 2026-12-01 | —／有公開 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
 
-## 全部索引（共 316 項）
+## 全部索引（共 322 項）
 
 ### dotnet
 
@@ -274,6 +274,7 @@
 - CVE-2026-92707（medium，CVSS 5.3）— [繁中](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
 - CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
 - CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [繁中](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
+- CVE-2026-160857（high，CVSS 7.3）— [繁中](dotnet/CVE-2026-160857.zh-TW.md) / [EN](dotnet/CVE-2026-160857.en.md)
 
 ### azure
 
@@ -405,6 +406,10 @@
 - CVE-2026-95856（high，CVSS 9.5）— [繁中](frontend-vue/CVE-2026-95856.zh-TW.md) / [EN](frontend-vue/CVE-2026-95856.en.md)
 - CVE-2026-95855（high，CVSS 9.0）— [繁中](frontend-vue/CVE-2026-95855.zh-TW.md) / [EN](frontend-vue/CVE-2026-95855.en.md)
 - CVE-2026-95858（high，CVSS 9.0）— [繁中](frontend-vue/CVE-2026-95858.zh-TW.md) / [EN](frontend-vue/CVE-2026-95858.en.md)
+- CVE-2026-161319（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161319.zh-TW.md) / [EN](frontend-vue/CVE-2026-161319.en.md)
+- CVE-2026-145165（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-145165.zh-TW.md) / [EN](frontend-vue/CVE-2026-145165.en.md)
+- CVE-2026-145164（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-145164.zh-TW.md) / [EN](frontend-vue/CVE-2026-145164.en.md)
+- CVE-2026-150442（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-150442.zh-TW.md) / [EN](frontend-vue/CVE-2026-150442.en.md)
 
 ### python
 
@@ -476,6 +481,7 @@
 - CVE-2026-21531（high，CVSS 9.8）— [繁中](python/CVE-2026-21531.zh-TW.md) / [EN](python/CVE-2026-21531.en.md)
 - CVE-2026-69244（high，CVSS 7.1）— [繁中](python/CVE-2026-69244.zh-TW.md) / [EN](python/CVE-2026-69244.en.md)
 - CVE-2026-145672（P0-if-litellm-enterprise-proxy，CVSS 10.0）— [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md)
+- CVE-2026-161175（high，CVSS 8.8）— [繁中](python/CVE-2026-161175.zh-TW.md) / [EN](python/CVE-2026-161175.en.md)
 
 ### cloudflare
 

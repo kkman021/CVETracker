@@ -188,7 +188,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 | CVE-2026-126983 (Windows SMB signing forgery, ADV260003) | windows-iis | 7.4 | 2026-12-11 | Disputed (Italy's ACN says exploited; Microsoft said not, 12-23) | [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 | CVE-2026-139877 (mysql2 SQL injection via placeholder escaping under NO_BACKSLASH_ESCAPES) | frontend-vue | 9.1 | 2026-12-01 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
 
-## Full index (316 items)
+## Full index (322 items)
 
 ### dotnet
 
@@ -274,6 +274,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-92707（medium，CVSS 5.3）— [ZH](dotnet/CVE-2026-92707.zh-TW.md) / [EN](dotnet/CVE-2026-92707.en.md)
 - CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
 - CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
+- CVE-2026-160857（high，CVSS 7.3）— [ZH](dotnet/CVE-2026-160857.zh-TW.md) / [EN](dotnet/CVE-2026-160857.en.md)
 
 ### azure
 
@@ -405,6 +406,10 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-95856（high，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-95856.zh-TW.md) / [EN](frontend-vue/CVE-2026-95856.en.md)
 - CVE-2026-95855（high，CVSS 9.0）— [ZH](frontend-vue/CVE-2026-95855.zh-TW.md) / [EN](frontend-vue/CVE-2026-95855.en.md)
 - CVE-2026-95858（high，CVSS 9.0）— [ZH](frontend-vue/CVE-2026-95858.zh-TW.md) / [EN](frontend-vue/CVE-2026-95858.en.md)
+- CVE-2026-161319（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161319.zh-TW.md) / [EN](frontend-vue/CVE-2026-161319.en.md)
+- CVE-2026-145165（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-145165.zh-TW.md) / [EN](frontend-vue/CVE-2026-145165.en.md)
+- CVE-2026-145164（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-145164.zh-TW.md) / [EN](frontend-vue/CVE-2026-145164.en.md)
+- CVE-2026-150442（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-150442.zh-TW.md) / [EN](frontend-vue/CVE-2026-150442.en.md)
 
 ### python
 
@@ -476,6 +481,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-21531（high，CVSS 9.8）— [ZH](python/CVE-2026-21531.zh-TW.md) / [EN](python/CVE-2026-21531.en.md)
 - CVE-2026-69244（high，CVSS 7.1）— [ZH](python/CVE-2026-69244.zh-TW.md) / [EN](python/CVE-2026-69244.en.md)
 - CVE-2026-145672（P0-if-litellm-enterprise-proxy，CVSS 10.0）— [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md)
+- CVE-2026-161175（high，CVSS 8.8）— [ZH](python/CVE-2026-161175.zh-TW.md) / [EN](python/CVE-2026-161175.en.md)
 
 ### cloudflare
 
