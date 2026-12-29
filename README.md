@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 160 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 162 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -187,8 +187,10 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 | CVE-2026-145672 (LiteLLM unauthenticated file read on Enterprise proxy) | python | 10.0 | 2026-12-06 | Reported (VulnCheck KEV); not in CISA KEV | [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
 | CVE-2026-126983 (Windows SMB signing forgery, ADV260003) | windows-iis | 7.4 | 2026-12-11 | Disputed (Italy's ACN says exploited; Microsoft said not, 12-23) | [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 | CVE-2026-139877 (mysql2 SQL injection via placeholder escaping under NO_BACKSLASH_ESCAPES) | frontend-vue | 9.1 | 2026-12-01 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
+| CVE-2026-59873 (node-tar: decompression and parse DoS via unlimited input) | frontend-vue | 9.2 | 2026-07-08 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md) |
+| CVE-2026-69240 (Sequelize SQL injection in the Oracle dialect) | frontend-vue | 9.8 | 2026-08-04 | — / PoC (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md) |
 
-## Full index (322 items)
+## Full index (330 items)
 
 ### dotnet
 
@@ -275,6 +277,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
 - CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
 - CVE-2026-160857（high，CVSS 7.3）— [ZH](dotnet/CVE-2026-160857.zh-TW.md) / [EN](dotnet/CVE-2026-160857.en.md)
+- CVE-2026-161359（high (the earlier fix 8.1.1 for CVE-2026-160657 is still affected)，CVSS 8.7）— [ZH](dotnet/CVE-2026-161359.zh-TW.md) / [EN](dotnet/CVE-2026-161359.en.md)
 
 ### azure
 
@@ -410,6 +413,13 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-145165（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-145165.zh-TW.md) / [EN](frontend-vue/CVE-2026-145165.en.md)
 - CVE-2026-145164（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-145164.zh-TW.md) / [EN](frontend-vue/CVE-2026-145164.en.md)
 - CVE-2026-150442（high，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-150442.zh-TW.md) / [EN](frontend-vue/CVE-2026-150442.en.md)
+- CVE-2026-59873（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when a server or CI job extracts untrusted tarballs with node-tar)，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md)
+- CVE-2026-140249（high，CVSS 7.2）— [ZH](frontend-vue/CVE-2026-140249.zh-TW.md) / [EN](frontend-vue/CVE-2026-140249.en.md)
+- CVE-2026-140233（high，CVSS 7.2）— [ZH](frontend-vue/CVE-2026-140233.zh-TW.md) / [EN](frontend-vue/CVE-2026-140233.en.md)
+- CVE-2026-140239（high，CVSS 7.2）— [ZH](frontend-vue/CVE-2026-140239.zh-TW.md) / [EN](frontend-vue/CVE-2026-140239.en.md)
+- CVE-2026-140240（high，CVSS 7.1）— [ZH](frontend-vue/CVE-2026-140240.zh-TW.md) / [EN](frontend-vue/CVE-2026-140240.en.md)
+- CVE-2026-140242（high，CVSS 7.1）— [ZH](frontend-vue/CVE-2026-140242.zh-TW.md) / [EN](frontend-vue/CVE-2026-140242.en.md)
+- CVE-2026-69240（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when Sequelize connects to an Oracle database)，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md)
 
 ### python
 

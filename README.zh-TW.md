@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 160 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 162 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -187,8 +187,10 @@
 | CVE-2026-145672（LiteLLM Enterprise Proxy 免登入讀取檔案） | python | 10.0 | 2026-12-06 | 有人回報（VulnCheck KEV）；不在 CISA KEV | [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
 | CVE-2026-126983（Windows SMB 簽章偽造，ADV260003） | windows-iis | 7.4 | 2026-12-11 | 說法不一（義大利 ACN 稱遭利用；微軟 12-23 稱未見） | [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 | CVE-2026-139877（mysql2 在 NO_BACKSLASH_ESCAPES 下經佔位符跳脫導致 SQL injection） | frontend-vue | 9.1 | 2026-12-01 | —／有公開 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
+| CVE-2026-59873（node-tar：未限制輸入量導致解壓與解析阻斷服務） | frontend-vue | 9.2 | 2026-07-08 | —／有公開 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md) |
+| CVE-2026-69240（Sequelize Oracle 方言 SQL injection） | frontend-vue | 9.8 | 2026-08-04 | —／有 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md) |
 
-## 全部索引（共 322 項）
+## 全部索引（共 330 項）
 
 ### dotnet
 
@@ -275,6 +277,7 @@
 - CVE-2026-160657（P0-if-papercut-smtp-8x-web-port-exposed，CVSS 9.3）— [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md)
 - CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [繁中](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
 - CVE-2026-160857（high，CVSS 7.3）— [繁中](dotnet/CVE-2026-160857.zh-TW.md) / [EN](dotnet/CVE-2026-160857.en.md)
+- CVE-2026-161359（high (the earlier fix 8.1.1 for CVE-2026-160657 is still affected)，CVSS 8.7）— [繁中](dotnet/CVE-2026-161359.zh-TW.md) / [EN](dotnet/CVE-2026-161359.en.md)
 
 ### azure
 
@@ -410,6 +413,13 @@
 - CVE-2026-145165（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-145165.zh-TW.md) / [EN](frontend-vue/CVE-2026-145165.en.md)
 - CVE-2026-145164（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-145164.zh-TW.md) / [EN](frontend-vue/CVE-2026-145164.en.md)
 - CVE-2026-150442（high，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-150442.zh-TW.md) / [EN](frontend-vue/CVE-2026-150442.en.md)
+- CVE-2026-59873（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when a server or CI job extracts untrusted tarballs with node-tar)，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md)
+- CVE-2026-140249（high，CVSS 7.2）— [繁中](frontend-vue/CVE-2026-140249.zh-TW.md) / [EN](frontend-vue/CVE-2026-140249.en.md)
+- CVE-2026-140233（high，CVSS 7.2）— [繁中](frontend-vue/CVE-2026-140233.zh-TW.md) / [EN](frontend-vue/CVE-2026-140233.en.md)
+- CVE-2026-140239（high，CVSS 7.2）— [繁中](frontend-vue/CVE-2026-140239.zh-TW.md) / [EN](frontend-vue/CVE-2026-140239.en.md)
+- CVE-2026-140240（high，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-140240.zh-TW.md) / [EN](frontend-vue/CVE-2026-140240.en.md)
+- CVE-2026-140242（high，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-140242.zh-TW.md) / [EN](frontend-vue/CVE-2026-140242.en.md)
+- CVE-2026-69240（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when Sequelize connects to an Oracle database)，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md)
 
 ### python
 
