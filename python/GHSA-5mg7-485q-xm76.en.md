@@ -8,6 +8,7 @@
 | CISA KEV | No |
 | Category | python |
 | First recorded | 2026-12-25T20:19:00+08:00 |
+| First published | 2026-03-25 (GitHub advisory published date, Taipei date) |
 | Team status | To be confirmed (whether the team installed litellm 1.82.7 or 1.82.8 around 2026-03-24 is to be confirmed) |
 
 ## Summary

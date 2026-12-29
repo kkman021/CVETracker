@@ -8,6 +8,7 @@
 | CISA KEV | No |
 | Category | frontend-vue |
 | First recorded | 2026-12-27T12:19:00+08:00 |
+| First published | 2026-05-08 (GitHub advisory published date, Taipei date) |
 | Team status | To be confirmed (whether any team Node.js project installed intercom-client 7.0.4 is to be confirmed) |
 
 ## Summary

@@ -18,174 +18,174 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 1. For a new CVE, use the `templates/` templates and create `CVE-YYYY-NNNNN.zh-TW.md` and `CVE-YYYY-NNNNN.en.md` in its primary category folder, covering severity, CVSS, confirmed exploitation and KEV status, summary, affected conditions, recommended remediation, restart/redeploy requirements, team status, and official references. Never fabricate sources; note when a source link is still to be added.
 2. Keep team status as "to be confirmed" until patching or non-applicability is verified.
-3. **On every update, recalculate the "P0 list for the last 30 days" below** (first recorded date `first_seen_at` within 30 days and severity starting with `P0`), and update both this English README.md (primary) and README.zh-TW.md, plus the full index.
+3. **On every update, recalculate the "P0 list for the last 30 days" below** (first recorded date `first_seen_at` within 30 days and severity starting with `P0`), and update both this English README.md (primary) and README.zh-TW.md, plus the full index. The P0 table includes a "First published" column, taken from each file's `First published` field: for a CVE, the CVE record's `datePublished` converted to Taipei date (UTC+8); for an item without a CVE, the original advisory's published date. If no official date can be found, write "To be confirmed"; never guess. Fill this field whenever a file is created, and update the file and the date when a GHSA later gets a CVE.
 4. Distinguish confirmed in-the-wild exploitation, CISA KEV listing, vendor claims, laboratory PoCs, and unverified PoCs.
 
 ## P0 list for the last 30 days
 
-As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity starting with P0; 159 items).
+As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 159 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
-| CVE | Category | CVSS | KEV / Exploitation | Links |
-|---|---|---|---|---|
-| CVE-2026-142748 | dotnet | 9.8 | KEV / exploited | [ZH](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md) |
-| CVE-2026-139934 | azure | 9.8 | KEV / exploited | [ZH](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
-| CVE-2026-135352 | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
-| CVE-2026-131914 | dotnet | 9.3 | KEV / exploited | [ZH](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
-| CVE-2026-111497 (Node2Shell, Brotli) | frontend-vue | 9.2 | KEV / exploited | [ZH](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md) |
-| CVE-2026-140097 | frontend-vue | 9.1 | KEV / exploited | [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
-| CVE-2026-143945 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
-| CVE-2026-136558 | azure | 9.9 | — / not confirmed exploited | [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
-| CVE-2026-132092 | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
-| CVE-2026-111182 | python | 8.2 | — / not confirmed exploited | [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
-| CVE-2026-111186 | python | 8.4 | — / not confirmed exploited | [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
-| CVE-2026-111189 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md) |
-| CVE-2026-120505 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
-| CVE-2026-120506 | python | — | — / not confirmed exploited | [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
-| CVE-2026-105519 | windows-iis | 8.1 | KEV / exploited | [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
-| CVE-2026-145705 | windows-iis | 7.5 | KEV / exploited | [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md) |
-| CVE-2026-150443 | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
-| CVE-2026-150674 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
-| CVE-2026-150675 | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
-| CVE-2026-65320 | python | 9.2 | — / not confirmed exploited (public PoC) | [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
-| GHSA-6g5v-v6mm-qqfv (LiteLLM Proxy, 5 advisories, no CVE yet) | python | 9.9 | — / not confirmed exploited | [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
-| CVE-2026-40217 (LiteLLM Proxy guardrail sandbox escape) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
-| GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE) | python | — | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
-| GHSA-764m-3ppc-5m73 (Microsoft agent-framework 1.26.1/1.26.2 PyPI supply chain compromise, no CVE) | python | — | — / malicious releases published; credential theft reported second-hand | [ZH](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
-| GHSA-h42g-x9f9-rgvr (Nu Html Checker / vnu-jar RCE, no CVE) | frontend-vue | 9.8 | — / exploited (W3C breach) | [ZH](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md) |
-| CVE-2026-149818 (grpcio AsyncIO server) | python | 9.2 | — / not confirmed exploited (unverified public PoC reported) | [ZH](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md) |
-| CVE-2026-112900 (Pillow EPS/Ghostscript) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md) |
-| CVE-2026-112398 (Pillow FlashPix) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md) |
-| CVE-2026-112403 (Pillow JPEG thumbnail) | python | 9.2 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-112403.zh-TW.md) / [EN](python/CVE-2026-112403.en.md) |
-| CVE-2026-112393 (Pillow TIFF to BytesIO) | python | 9.2 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-112393.zh-TW.md) / [EN](python/CVE-2026-112393.en.md) |
-| CVE-2026-96639 (Pillow multi-frame) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md) |
-| CVE-2026-106102 (Quasar SSR XSS) | frontend-vue | 10.0 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md) |
-| CVE-2026-106446 (Handlebars AST) | frontend-vue | 9.8 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md) |
-| CVE-2026-106445 (Handlebars templates) | frontend-vue | 9.2 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md) |
-| CVE-2026-125120 (Mongoose countDocuments) | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-125120.zh-TW.md) / [EN](frontend-vue/CVE-2026-125120.en.md) |
-| CVE-2026-107722 (fast-jwt) | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-107722.zh-TW.md) / [EN](frontend-vue/CVE-2026-107722.en.md) |
-| CVE-2026-104846 (seroval) | frontend-vue | 9.8 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md) |
-| CVE-2026-104848 (tinypool) | frontend-vue | 9.5 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md) |
-| CVE-2026-104849 (tinypool) | frontend-vue | 9.5 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
-| CVE-2026-116692 (MLflow) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
-| CVE-2026-114612 (LiteLLM Proxy) | python | 9.9 | — / not confirmed exploited | [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
-| CVE-2026-14284 (Keras from_config) | python | 9.8 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
-| CVE-2026-145650 (pnpm global virtual store) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
-| CVE-2026-93606 (vm2 sandbox escape) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
-| CVE-2026-93603 (vm2 sandbox escape) | frontend-vue | 10.0 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
-| CVE-2026-88092 (ASP.NET Core request smuggling) | dotnet | 9.4 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md) |
-| CVE-2026-70188 (ASP.NET Core request smuggling) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
-| CVE-2026-105016 (Microsoft QUIC RCE) | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
-| CVE-2026-149991 (Ocelot IP block list bypass) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
-| CVE-2026-118741 (ASP.NET Core Identity password reset) | dotnet | 8.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-118741.zh-TW.md) / [EN](dotnet/CVE-2026-118741.en.md) |
-| CVE-2026-114146 (ASP.NET Core SignalR authorization) | dotnet | 9.0 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md) |
-| CVE-2026-118740 (Aspire Dashboard missing authorization) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
-| CVE-2026-40372 (ASP.NET Core DataProtection signature) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
-| CVE-2026-70175 (ASP.NET Core Identity password reset) | dotnet | 8.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
-| CVE-2026-96760 (Authlib JWS signature bypass) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md) |
-| CVE-2026-110862 (better-auth Magic Link bypass) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md) |
-| CVE-2026-110864 (better-auth OAuth Proxy bypass) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md) |
-| CVE-2026-121802 (@better-auth/expo account takeover) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md) |
-| CVE-2026-54782 (CoreWCF SAML bypass) | dotnet | 10.0 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md) |
-| CVE-2026-63374 (AnyIO TLS host name check) | python | 9.3 | — / not confirmed exploited | [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md) |
-| CVE-2026-102422 (shell-quote command injection) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md) |
-| CVE-2026-102828 (simple-git trailer command) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md) |
-| CVE-2026-102829 (simple-git VISUAL editor) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
-| CVE-2026-102992 (piscina prototype-pollution gadget) | frontend-vue | 9.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
-| CVE-2026-62815 (Microsoft QUIC RCE, August) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
-| GHSA-jhmh-wq24-gp3p (Vercel eve RCE, no CVE) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
-| CVE-2026-159417 (Convex Auth phone sign-in account takeover) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
-| CVE-2026-159420 (Convex Auth sign-in rate-limit bypass) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
-| CVE-2026-159421 (Convex Auth verification-code brute force) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
-| CVE-2026-132566 (Windows Kerberos remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md) |
-| CVE-2026-135353 (Windows OLE remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md) |
-| CVE-2026-125570 (Microsoft OpenSSH for Windows remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md) |
-| CVE-2026-122851 (Windows DNS elevation of privilege) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md) |
-| CVE-2026-128008 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
-| CVE-2026-128142 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
-| CVE-2026-128170 (Windows IIS remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
-| CVE-2026-70024 (Windows IIS remote code execution (October)) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md) |
-| CVE-2026-83910 (RPC Runtime Library remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md) |
-| CVE-2026-97816 (Microsoft OpenSSH for Windows remote code execution (October)) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
-| CVE-2026-85844 (Windows Kerberos elevation of privilege) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
-| CVE-2026-119961 (Windows IIS remote code execution (November)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
-| CVE-2026-122206 (Windows DNS remote code execution (use-after-free)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md) |
-| CVE-2026-142747 (Windows DNS remote code execution (use-after-free, second issue)) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md) |
-| CVE-2026-129192 (Line Printer Daemon (LPD) service remote code execution) | windows-iis | 8.1 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
-| CVE-2026-119958 (Windows LDAP remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
-| GHSA-3p9h-f68w-m6fx (keyv / cacheable npm worm, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
-| CVE-2026-45321 (TanStack npm worm, Mini Shai-Hulud, 84 malicious versions of 42 @tanstack/* packages) | frontend-vue | 9.6 | KEV / exploited | [ZH](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md) |
-| GHSA-fw8c-xr5c-95f9 (axios npm compromise, 1.14.1 and 0.30.4, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md) |
-| GHSA-5mg7-485q-xm76 (LiteLLM PyPI compromise, 1.82.7 and 1.82.8, TeamPCP, no CVE) | python | — | — / malicious releases published | [ZH](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md) |
-| GHSA-955r-262c-33jc (telnyx PyPI compromise, 4.87.1 and 4.87.2, TeamPCP, no CVE) | python | — | — / malicious releases published | [ZH](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
-| CVE-2026-102268 (PyJWT signature check bypass with reformatted public-key PEM) | python | 9.1 | — / not confirmed exploited | [ZH](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
-| CVE-2026-110858 (GitPython command injection via Remote.pull() refspec) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
-| CVE-2021-23758 (AjaxPro / Ajax.NET Professional deserialization RCE) | dotnet | 8.1 | KEV / exploited | [ZH](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md) |
-| CVE-2026-48710 (Starlette BadHost: malformed Host header bypasses path-based checks) | python | 6.5 | KEV / exploited | [ZH](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md) |
-| CVE-2026-59822 (LiteLLM MCP authentication bypass) | python | 8.8 | KEV / exploited | [ZH](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md) |
-| CVE-2026-33824 (Windows IKE Service Extensions remote code execution) | windows-iis | 9.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md) |
-| CVE-2026-96951 (Windows Shell security feature bypass) | windows-iis | 8.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md) |
-| CVE-2026-81963 (Windows Update Stack elevation of privilege) | windows-iis | 7.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md) |
-| CVE-2026-85880 (Windows ALPC elevation of privilege) | windows-iis | 7.8 | KEV / exploited | [ZH](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md) |
-| CVE-2026-68820 (Windows Ancillary Function Driver for WinSock elevation of privilege) | windows-iis | 7.0 | KEV / exploited | [ZH](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md) |
-| CVE-2026-32202 (Windows Shell spoofing) | windows-iis | 4.3 | KEV / exploited | [ZH](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md) |
-| GHSA-5jj9-3vg7-7785 (AsyncAPI npm compromise, Miasma RAT, no CVE) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md) |
-| CVE-2025-54313 (eslint-config-prettier npm compromise (Windows malware)) | frontend-vue | 7.5 | KEV / exploited | [ZH](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md) |
-| CVE-2026-101894 (decompress path traversal via symlink chain) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md) |
-| CVE-2026-100721 (vm2 NodeVM custom resolver sandbox escape) | frontend-vue | 9.5 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md) |
-| CVE-2026-103922 (Capacitor remote content loaded at the app origin) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md) |
-| CVE-2026-114139 (@sentry/nextjs middleware bypass with tunnelRoute) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md) |
-| CVE-2026-96620 (Claude Agent SDK for Python argument injection via resume) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md) |
-| CVE-2026-114053 (vLLM RCE via client-chosen code_revision) | python | 9.2 | — / not confirmed exploited | [ZH](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
-| CVE-2026-77244 (mcp-atlassian HTTP transport authentication bypass) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
-| CVE-2025-62593 (Ray RCE via DNS rebinding from Firefox or Safari) | python | 9.4 | KEV / exploited | [ZH](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
-| CVE-2026-134019 (PyTables / pandas.read_hdf RCE via auto-unpickled HDF5 attributes) | python | 9.8 | — / not confirmed exploited | [ZH](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
-| CVE-2026-102989 (TanStack Start reflected XSS in server-function responses) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
-| CVE-2026-42994 (@bitwarden/cli npm compromise, 2026.4.0) | frontend-vue | 8.8 | — / malicious release published | [ZH](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
-| CVE-2026-39364 (Vite server.fs.deny bypass with ?raw queries; mass scanning for cloud credentials) | frontend-vue | 8.2 | — / mass scanning, success not confirmed | [ZH](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
-| CVE-2026-71319 (Nuxt DevTools unauthenticated WebSocket RPC leads to code execution on the developer machine) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md) |
-| CVE-2026-71320 (Nuxt server island props template injection RCE) | frontend-vue | 8.1 | — / VulnCheck reports exploitation, CISA KEV no | [ZH](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
-| CVE-2026-71315 (Nuxt route rules dropped for mixed-case paths, bypassing appMiddleware auth) | frontend-vue | 8.2 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
-| CVE-2026-108551 (openapi-typescript-codegen code injection via OpenAPI documents) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
-| CVE-2021-48010 (find-process command injection via the pid argument) | frontend-vue | 9.3 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
-| CVE-2026-73061 (Scriban arbitrary property write via TypedObjectAccessor) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
-| CVE-2026-74790 (Scriban MemberFilter bypass via TemplateContext cache) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
-| CVE-2026-144304 (certifi still trusts compromised emSign roots) | python | 9.1 | — / not confirmed exploited | [ZH](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md) |
-| CVE-2026-115557 (CPython ssl adds a denylist for compromised emSign intermediates) | python | 9.4 | — / not confirmed exploited | [ZH](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md) |
-| CVE-2026-133949 (pip bundles compromised eMudhra certificates via certifi) | python | 9.3 | — / not confirmed exploited | [ZH](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md) |
-| CVE-2026-25592 (Semantic Kernel .NET arbitrary file write via SessionsPythonPlugin) | dotnet | 10.0 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md) |
-| CVE-2026-26030 (Semantic Kernel Python RCE via InMemoryVectorStore filter) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md) |
-| CVE-2026-59866 (Kiota file write outside the output folder and code injection via x-ms-kiota-info class and namespace names) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
-| CVE-2026-59864 (Kiota path injection into Copilot plugin manifests via x-ai-* extensions) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
-| CVE-2026-59865 (Kiota command injection via dependencyInstallCommand shown by kiota info) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
-| CVE-2026-40324 (Hot Chocolate GraphQL parser stack overflow DoS) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
-| CVE-2026-45288 (Marten SQL injection via full-text search regConfig) | dotnet | 9.8 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
-| CVE-2026-75513 (Marten SQL injection in LINQ provider via unescaped literals) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
-| CVE-2026-160212 (MySqlConnector authentication relay via deferred TLS validation) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
-| CVE-2023-54430 (eventsource skips TLS certificate checks when rejectUnauthorized is omitted) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
-| CVE-2026-152979 (mcp-atlassian authentication bypass via SSE transport) | python | 10.0 | — / not confirmed exploited | [ZH](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
-| CVE-2026-1207 (Django GeoDjango SQL injection via RasterField band index) | python | — | — / attack attempts reported | [ZH](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md) |
-| GHSA-2w6w-qxwv-qv2q (AntV / echarts-for-react npm compromise, Mini Shai-Hulud) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md) |
-| GHSA-pvh2-rg5g-69v7 (node-ipc npm malicious releases) | frontend-vue | — | — / malicious releases published | [ZH](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md) |
-| GHSA-54pg-9963-v8vg (intercom-client npm 7.0.4 compromised) | frontend-vue | 9.3 | — / malicious releases published | [ZH](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
-| CVE-2026-44484 (PyTorch Lightning PyPI 2.6.2 and 2.6.3 compromised) | python | 9.3 | — / malicious releases published | [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
-| CVE-2026-45758 (guardrails-ai 0.10.1 malicious release on PyPI) | python | 9.6 | — / malicious releases published | [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
-| GHSA-p5vf-pjf5-ggj3 (@nuxt/image image route can crash or run code via crafted images) | frontend-vue | 8.1 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
-| GHSA-qf89-6xm4-66wm (ipx image route can crash or run code via crafted images) | frontend-vue | 8.1 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
-| CVE-2026-114111 (sharp bundled librsvg memory flaw may allow code execution) | frontend-vue | 8.9 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
-| CVE-2026-134316 (@better-auth/electron leaks server auth secret) | frontend-vue | 8.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
-| CVE-2026-53512 (better-auth refresh-token replay in oidcProvider and mcp plugins) | frontend-vue | 9.1 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
-| CVE-2026-53513 (@better-auth/sso SSRF via unvalidated OIDC endpoints) | frontend-vue | 9.6 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
-| CVE-2026-160657 (Papercut SMTP unauthenticated RCE via Rules API) | dotnet | 9.3 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
-| CVE-2026-160694 (ITfoxtec.Identity.Saml2 signature verification bypass in HTTP-Redirect binding) | dotnet | 9.1 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
-| CVE-2026-41089 (Windows Netlogon remote code execution) | windows-iis | 9.8 | Disputed (CCB claims exploited; Microsoft disputes) | [ZH](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
-| CVE-2026-47291 (HTTP.sys remote code execution, IIS core component) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-47291.zh-TW.md) / [EN](windows-iis/CVE-2026-47291.en.md) |
-| CVE-2026-45657 (Windows Kernel remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-45657.zh-TW.md) / [EN](windows-iis/CVE-2026-45657.en.md) |
-| CVE-2026-56188 (Windows Server network driver remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56188.zh-TW.md) / [EN](windows-iis/CVE-2026-56188.en.md) |
-| CVE-2026-56190 (Remote Desktop Protocol remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
-| CVE-2026-62878 (Windows DNS Server remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
-| CVE-2026-41096 (Windows DNS Client remote code execution) | windows-iis | 9.8 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
-| CVE-2026-145672 (LiteLLM unauthenticated file read on Enterprise proxy) | python | 10.0 | Reported (VulnCheck KEV); not in CISA KEV | [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
-| CVE-2026-126983 (Windows SMB signing forgery, ADV260003) | windows-iis | 7.4 | Disputed (Italy's ACN says exploited; Microsoft said not, 12-23) | [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
+| CVE | Category | CVSS | First published | KEV / Exploitation | Links |
+|---|---|---|---|---|---|
+| CVE-2026-142748 | dotnet | 9.8 | 2026-12-09 | KEV / exploited | [ZH](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md) |
+| CVE-2026-139934 | azure | 9.8 | 2026-12-04 | KEV / exploited | [ZH](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
+| CVE-2026-135352 | dotnet | 9.8 | 2026-12-09 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
+| CVE-2026-131914 | dotnet | 9.3 | 2026-11-19 | KEV / exploited | [ZH](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
+| CVE-2026-111497 (Node2Shell, Brotli) | frontend-vue | 9.2 | 2026-10-22 | KEV / exploited | [ZH](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md) |
+| CVE-2026-140097 | frontend-vue | 9.1 | 2026-12-01 | KEV / exploited | [ZH](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
+| CVE-2026-143945 | frontend-vue | 9.8 | 2026-12-18 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
+| CVE-2026-136558 | azure | 9.9 | 2026-12-09 | — / not confirmed exploited | [ZH](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
+| CVE-2026-132092 | python | 9.8 | 2026-12-02 | — / not confirmed exploited | [ZH](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
+| CVE-2026-111182 | python | 8.2 | 2026-12-10 | — / not confirmed exploited | [ZH](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
+| CVE-2026-111186 | python | 8.4 | 2026-12-10 | — / not confirmed exploited | [ZH](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
+| CVE-2026-111189 | python | — | 2026-12-10 | — / not confirmed exploited | [ZH](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md) |
+| CVE-2026-120505 | python | — | 2026-12-08 | — / not confirmed exploited | [ZH](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
+| CVE-2026-120506 | python | — | 2026-12-09 | — / not confirmed exploited | [ZH](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
+| CVE-2026-105519 | windows-iis | 8.1 | 2026-12-11 | KEV / exploited | [ZH](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
+| CVE-2026-145705 | windows-iis | 7.5 | 2026-12-09 | KEV / exploited | [ZH](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md) |
+| CVE-2026-150443 | frontend-vue | 9.8 | 2026-12-12 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
+| CVE-2026-150674 | frontend-vue | 9.1 | 2026-12-12 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
+| CVE-2026-150675 | frontend-vue | 9.1 | 2026-12-12 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
+| CVE-2026-65320 | python | 9.2 | 2026-11-24 | — / not confirmed exploited (public PoC) | [ZH](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
+| GHSA-6g5v-v6mm-qqfv (LiteLLM Proxy, 5 advisories, no CVE yet) | python | 9.9 | 2026-12-18 | — / not confirmed exploited | [ZH](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
+| CVE-2026-40217 (LiteLLM Proxy guardrail sandbox escape) | python | 8.8 | 2026-04-10 | KEV / exploited | [ZH](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
+| GHSA-3qrm-jmpj-x547 (pymilvus 3.0.6 PyPI supply chain compromise, no CVE) | python | — | 2026-12-22 | — / malicious release published; stealer broken, no confirmed theft | [ZH](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
+| GHSA-764m-3ppc-5m73 (Microsoft agent-framework 1.26.1/1.26.2 PyPI supply chain compromise, no CVE) | python | — | 2026-11-18 | — / malicious releases published; credential theft reported second-hand | [ZH](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
+| CVE-2026-161211 (Nu Html Checker / vnu-jar RCE, GHSA-h42g-x9f9-rgvr) | frontend-vue | 9.8 | 2026-12-29 | — / exploited (W3C breach) | [ZH](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md) |
+| CVE-2026-149818 (grpcio AsyncIO server) | python | 9.2 | 2026-12-17 | — / not confirmed exploited (unverified public PoC reported) | [ZH](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md) |
+| CVE-2026-112900 (Pillow EPS/Ghostscript) | python | 9.2 | 2026-10-20 | — / not confirmed exploited | [ZH](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md) |
+| CVE-2026-112398 (Pillow FlashPix) | python | 9.2 | 2026-10-20 | — / not confirmed exploited | [ZH](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md) |
+| CVE-2026-112403 (Pillow JPEG thumbnail) | python | 9.2 | 2026-10-20 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-112403.zh-TW.md) / [EN](python/CVE-2026-112403.en.md) |
+| CVE-2026-112393 (Pillow TIFF to BytesIO) | python | 9.2 | 2026-10-20 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-112393.zh-TW.md) / [EN](python/CVE-2026-112393.en.md) |
+| CVE-2026-96639 (Pillow multi-frame) | python | 9.8 | 2026-10-22 | — / not confirmed exploited | [ZH](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md) |
+| CVE-2026-106102 (Quasar SSR XSS) | frontend-vue | 10.0 | 2026-10-07 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md) |
+| CVE-2026-106446 (Handlebars AST) | frontend-vue | 9.8 | 2026-10-07 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md) |
+| CVE-2026-106445 (Handlebars templates) | frontend-vue | 9.2 | 2026-10-07 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md) |
+| CVE-2026-125120 (Mongoose countDocuments) | frontend-vue | 9.8 | 2026-11-10 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-125120.zh-TW.md) / [EN](frontend-vue/CVE-2026-125120.en.md) |
+| CVE-2026-107722 (fast-jwt) | frontend-vue | 9.8 | 2026-10-09 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-107722.zh-TW.md) / [EN](frontend-vue/CVE-2026-107722.en.md) |
+| CVE-2026-104846 (seroval) | frontend-vue | 9.8 | 2026-10-02 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md) |
+| CVE-2026-104848 (tinypool) | frontend-vue | 9.5 | 2026-10-03 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md) |
+| CVE-2026-104849 (tinypool) | frontend-vue | 9.5 | 2026-10-03 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
+| CVE-2026-116692 (MLflow) | python | 9.8 | 2026-10-28 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
+| CVE-2026-114612 (LiteLLM Proxy) | python | 9.9 | 2026-10-23 | — / not confirmed exploited | [ZH](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
+| CVE-2026-14284 (Keras from_config) | python | 9.8 | 2026-12-23 | — / not confirmed exploited (PoC) | [ZH](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
+| CVE-2026-145650 (pnpm global virtual store) | frontend-vue | 10.0 | 2026-12-06 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
+| CVE-2026-93606 (vm2 sandbox escape) | frontend-vue | 10.0 | 2026-09-18 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
+| CVE-2026-93603 (vm2 sandbox escape) | frontend-vue | 10.0 | 2026-09-18 | — / not confirmed exploited (PoC) | [ZH](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
+| CVE-2026-88092 (ASP.NET Core request smuggling) | dotnet | 9.4 | 2026-10-14 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md) |
+| CVE-2026-70188 (ASP.NET Core request smuggling) | dotnet | 9.1 | 2026-10-14 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
+| CVE-2026-105016 (Microsoft QUIC RCE) | dotnet | 9.8 | 2026-10-14 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
+| CVE-2026-149991 (Ocelot IP block list bypass) | dotnet | 9.3 | 2026-12-11 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
+| CVE-2026-118741 (ASP.NET Core Identity password reset) | dotnet | 8.1 | 2026-11-11 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-118741.zh-TW.md) / [EN](dotnet/CVE-2026-118741.en.md) |
+| CVE-2026-114146 (ASP.NET Core SignalR authorization) | dotnet | 9.0 | 2026-11-11 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md) |
+| CVE-2026-118740 (Aspire Dashboard missing authorization) | dotnet | 9.1 | 2026-11-11 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
+| CVE-2026-40372 (ASP.NET Core DataProtection signature) | dotnet | 9.1 | 2026-04-22 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
+| CVE-2026-70175 (ASP.NET Core Identity password reset) | dotnet | 8.1 | 2026-10-14 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
+| CVE-2026-96760 (Authlib JWS signature bypass) | python | 9.8 | 2026-09-29 | — / not confirmed exploited | [ZH](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md) |
+| CVE-2026-110862 (better-auth Magic Link bypass) | frontend-vue | 9.3 | 2026-10-15 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md) |
+| CVE-2026-110864 (better-auth OAuth Proxy bypass) | frontend-vue | 9.1 | 2026-10-15 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md) |
+| CVE-2026-121802 (@better-auth/expo account takeover) | frontend-vue | 9.1 | 2026-11-04 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md) |
+| CVE-2026-54782 (CoreWCF SAML bypass) | dotnet | 10.0 | 2026-07-09 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md) |
+| CVE-2026-63374 (AnyIO TLS host name check) | python | 9.3 | 2026-09-22 | — / not confirmed exploited | [ZH](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md) |
+| CVE-2026-102422 (shell-quote command injection) | frontend-vue | 9.2 | 2026-09-29 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md) |
+| CVE-2026-102828 (simple-git trailer command) | frontend-vue | 9.2 | 2026-09-30 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md) |
+| CVE-2026-102829 (simple-git VISUAL editor) | frontend-vue | 9.2 | 2026-09-30 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
+| CVE-2026-102992 (piscina prototype-pollution gadget) | frontend-vue | 9.2 | 2026-10-01 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
+| CVE-2026-62815 (Microsoft QUIC RCE, August) | windows-iis | 9.8 | 2026-08-12 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
+| GHSA-jhmh-wq24-gp3p (Vercel eve RCE, no CVE) | frontend-vue | 9.3 | 2026-12-18 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
+| CVE-2026-159417 (Convex Auth phone sign-in account takeover) | frontend-vue | 9.3 | 2026-12-24 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
+| CVE-2026-159420 (Convex Auth sign-in rate-limit bypass) | frontend-vue | 9.1 | 2026-12-24 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
+| CVE-2026-159421 (Convex Auth verification-code brute force) | frontend-vue | 9.1 | 2026-12-24 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
+| CVE-2026-132566 (Windows Kerberos remote code execution) | windows-iis | 9.8 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md) |
+| CVE-2026-135353 (Windows OLE remote code execution) | windows-iis | 9.8 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md) |
+| CVE-2026-125570 (Microsoft OpenSSH for Windows remote code execution) | windows-iis | 9.8 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md) |
+| CVE-2026-122851 (Windows DNS elevation of privilege) | windows-iis | 9.8 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md) |
+| CVE-2026-128008 (Windows IIS remote code execution) | windows-iis | 8.1 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
+| CVE-2026-128142 (Windows IIS remote code execution) | windows-iis | 8.1 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
+| CVE-2026-128170 (Windows IIS remote code execution) | windows-iis | 8.1 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
+| CVE-2026-70024 (Windows IIS remote code execution (October)) | windows-iis | 9.8 | 2026-10-14 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md) |
+| CVE-2026-83910 (RPC Runtime Library remote code execution) | windows-iis | 9.8 | 2026-10-14 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md) |
+| CVE-2026-97816 (Microsoft OpenSSH for Windows remote code execution (October)) | windows-iis | 9.8 | 2026-10-14 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
+| CVE-2026-85844 (Windows Kerberos elevation of privilege) | windows-iis | 9.8 | 2026-11-11 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
+| CVE-2026-119961 (Windows IIS remote code execution (November)) | windows-iis | 8.1 | 2026-11-11 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
+| CVE-2026-122206 (Windows DNS remote code execution (use-after-free)) | windows-iis | 8.1 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md) |
+| CVE-2026-142747 (Windows DNS remote code execution (use-after-free, second issue)) | windows-iis | 8.1 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md) |
+| CVE-2026-129192 (Line Printer Daemon (LPD) service remote code execution) | windows-iis | 8.1 | 2026-12-09 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
+| CVE-2026-119958 (Windows LDAP remote code execution) | windows-iis | 9.8 | 2026-11-11 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
+| GHSA-3p9h-f68w-m6fx (keyv / cacheable npm worm, no CVE) | frontend-vue | — | 2026-08-04 | — / malicious releases published | [ZH](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
+| CVE-2026-45321 (TanStack npm worm, Mini Shai-Hulud, 84 malicious versions of 42 @tanstack/* packages) | frontend-vue | 9.6 | 2026-05-12 | KEV / exploited | [ZH](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md) |
+| GHSA-fw8c-xr5c-95f9 (axios npm compromise, 1.14.1 and 0.30.4, no CVE) | frontend-vue | — | 2026-03-31 | — / malicious releases published | [ZH](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md) |
+| GHSA-5mg7-485q-xm76 (LiteLLM PyPI compromise, 1.82.7 and 1.82.8, TeamPCP, no CVE) | python | — | 2026-03-25 | — / malicious releases published | [ZH](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md) |
+| GHSA-955r-262c-33jc (telnyx PyPI compromise, 4.87.1 and 4.87.2, TeamPCP, no CVE) | python | — | 2026-03-31 | — / malicious releases published | [ZH](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
+| CVE-2026-102268 (PyJWT signature check bypass with reformatted public-key PEM) | python | 9.1 | 2026-09-29 | — / not confirmed exploited | [ZH](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
+| CVE-2026-110858 (GitPython command injection via Remote.pull() refspec) | python | 9.2 | 2026-10-15 | — / not confirmed exploited | [ZH](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
+| CVE-2021-23758 (AjaxPro / Ajax.NET Professional deserialization RCE) | dotnet | 8.1 | 2021-12-04 | KEV / exploited | [ZH](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md) |
+| CVE-2026-48710 (Starlette BadHost: malformed Host header bypasses path-based checks) | python | 6.5 | 2026-05-27 | KEV / exploited | [ZH](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md) |
+| CVE-2026-59822 (LiteLLM MCP authentication bypass) | python | 8.8 | 2026-07-09 | KEV / exploited | [ZH](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md) |
+| CVE-2026-33824 (Windows IKE Service Extensions remote code execution) | windows-iis | 9.8 | 2026-04-15 | KEV / exploited | [ZH](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md) |
+| CVE-2026-96951 (Windows Shell security feature bypass) | windows-iis | 8.8 | 2026-10-14 | KEV / exploited | [ZH](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md) |
+| CVE-2026-81963 (Windows Update Stack elevation of privilege) | windows-iis | 7.8 | 2026-09-09 | KEV / exploited | [ZH](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md) |
+| CVE-2026-85880 (Windows ALPC elevation of privilege) | windows-iis | 7.8 | 2026-09-09 | KEV / exploited | [ZH](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md) |
+| CVE-2026-68820 (Windows Ancillary Function Driver for WinSock elevation of privilege) | windows-iis | 7.0 | 2026-08-12 | KEV / exploited | [ZH](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md) |
+| CVE-2026-32202 (Windows Shell spoofing) | windows-iis | 4.3 | 2026-04-15 | KEV / exploited | [ZH](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md) |
+| GHSA-5jj9-3vg7-7785 (AsyncAPI npm compromise, Miasma RAT, no CVE) | frontend-vue | — | To be confirmed | — / malicious releases published | [ZH](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md) |
+| CVE-2025-54313 (eslint-config-prettier npm compromise (Windows malware)) | frontend-vue | 7.5 | 2025-07-19 | KEV / exploited | [ZH](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md) |
+| CVE-2026-101894 (decompress path traversal via symlink chain) | frontend-vue | 9.1 | 2026-09-29 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md) |
+| CVE-2026-100721 (vm2 NodeVM custom resolver sandbox escape) | frontend-vue | 9.5 | 2026-09-27 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md) |
+| CVE-2026-103922 (Capacitor remote content loaded at the app origin) | frontend-vue | 9.3 | 2026-10-02 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md) |
+| CVE-2026-114139 (@sentry/nextjs middleware bypass with tunnelRoute) | frontend-vue | 9.1 | 2026-10-22 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md) |
+| CVE-2026-96620 (Claude Agent SDK for Python argument injection via resume) | python | 9.2 | 2026-10-17 | — / not confirmed exploited | [ZH](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md) |
+| CVE-2026-114053 (vLLM RCE via client-chosen code_revision) | python | 9.2 | 2026-10-21 | — / not confirmed exploited | [ZH](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
+| CVE-2026-77244 (mcp-atlassian HTTP transport authentication bypass) | python | 10.0 | 2026-09-23 | — / not confirmed exploited | [ZH](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
+| CVE-2025-62593 (Ray RCE via DNS rebinding from Firefox or Safari) | python | 9.4 | 2025-11-27 | KEV / exploited | [ZH](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
+| CVE-2026-134019 (PyTables / pandas.read_hdf RCE via auto-unpickled HDF5 attributes) | python | 9.8 | 2026-11-25 | — / not confirmed exploited | [ZH](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
+| CVE-2026-102989 (TanStack Start reflected XSS in server-function responses) | frontend-vue | 9.3 | 2026-10-14 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
+| CVE-2026-42994 (@bitwarden/cli npm compromise, 2026.4.0) | frontend-vue | 8.8 | 2026-05-01 | — / malicious release published | [ZH](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
+| CVE-2026-39364 (Vite server.fs.deny bypass with ?raw queries; mass scanning for cloud credentials) | frontend-vue | 8.2 | 2026-04-08 | — / mass scanning, success not confirmed | [ZH](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
+| CVE-2026-71319 (Nuxt DevTools unauthenticated WebSocket RPC leads to code execution on the developer machine) | frontend-vue | 9.6 | 2026-08-06 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md) |
+| CVE-2026-71320 (Nuxt server island props template injection RCE) | frontend-vue | 8.1 | 2026-08-06 | — / VulnCheck reports exploitation, CISA KEV no | [ZH](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
+| CVE-2026-71315 (Nuxt route rules dropped for mixed-case paths, bypassing appMiddleware auth) | frontend-vue | 8.2 | 2026-08-06 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
+| CVE-2026-108551 (openapi-typescript-codegen code injection via OpenAPI documents) | frontend-vue | 9.3 | 2026-10-10 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
+| CVE-2021-48010 (find-process command injection via the pid argument) | frontend-vue | 9.3 | 2026-12-22 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
+| CVE-2026-73061 (Scriban arbitrary property write via TypedObjectAccessor) | dotnet | 9.3 | 2026-08-16 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
+| CVE-2026-74790 (Scriban MemberFilter bypass via TemplateContext cache) | dotnet | 9.3 | 2026-08-16 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
+| CVE-2026-144304 (certifi still trusts compromised emSign roots) | python | 9.1 | 2026-12-04 | — / not confirmed exploited | [ZH](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md) |
+| CVE-2026-115557 (CPython ssl adds a denylist for compromised emSign intermediates) | python | 9.4 | 2026-10-24 | — / not confirmed exploited | [ZH](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md) |
+| CVE-2026-133949 (pip bundles compromised eMudhra certificates via certifi) | python | 9.3 | 2026-11-21 | — / not confirmed exploited | [ZH](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md) |
+| CVE-2026-25592 (Semantic Kernel .NET arbitrary file write via SessionsPythonPlugin) | dotnet | 10.0 | 2026-02-07 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md) |
+| CVE-2026-26030 (Semantic Kernel Python RCE via InMemoryVectorStore filter) | python | 10.0 | 2026-02-20 | — / not confirmed exploited | [ZH](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md) |
+| CVE-2026-59866 (Kiota file write outside the output folder and code injection via x-ms-kiota-info class and namespace names) | dotnet | 9.3 | 2026-07-16 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
+| CVE-2026-59864 (Kiota path injection into Copilot plugin manifests via x-ai-* extensions) | dotnet | 9.3 | 2026-07-16 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
+| CVE-2026-59865 (Kiota command injection via dependencyInstallCommand shown by kiota info) | dotnet | 9.3 | 2026-07-16 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
+| CVE-2026-40324 (Hot Chocolate GraphQL parser stack overflow DoS) | dotnet | 9.1 | 2026-04-18 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
+| CVE-2026-45288 (Marten SQL injection via full-text search regConfig) | dotnet | 9.8 | 2026-05-29 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
+| CVE-2026-75513 (Marten SQL injection in LINQ provider via unescaped literals) | dotnet | 9.1 | 2026-09-17 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
+| CVE-2026-160212 (MySqlConnector authentication relay via deferred TLS validation) | dotnet | 9.1 | 2026-12-26 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
+| CVE-2023-54430 (eventsource skips TLS certificate checks when rejectUnauthorized is omitted) | frontend-vue | 9.1 | 2026-12-26 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
+| CVE-2026-152979 (mcp-atlassian authentication bypass via SSE transport) | python | 10.0 | 2026-12-16 | — / not confirmed exploited | [ZH](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
+| CVE-2026-1207 (Django GeoDjango SQL injection via RasterField band index) | python | — | 2026-02-03 | — / attack attempts reported | [ZH](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md) |
+| GHSA-2w6w-qxwv-qv2q (AntV / echarts-for-react npm compromise, Mini Shai-Hulud) | frontend-vue | — | 2026-05-19 | — / malicious releases published | [ZH](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md) |
+| GHSA-pvh2-rg5g-69v7 (node-ipc npm malicious releases) | frontend-vue | — | 2026-05-29 | — / malicious releases published | [ZH](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md) |
+| GHSA-54pg-9963-v8vg (intercom-client npm 7.0.4 compromised) | frontend-vue | 9.3 | 2026-05-08 | — / malicious releases published | [ZH](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
+| CVE-2026-44484 (PyTorch Lightning PyPI 2.6.2 and 2.6.3 compromised) | python | 9.3 | 2026-05-14 | — / malicious releases published | [ZH](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
+| CVE-2026-45758 (guardrails-ai 0.10.1 malicious release on PyPI) | python | 9.6 | 2026-06-06 | — / malicious releases published | [ZH](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
+| GHSA-p5vf-pjf5-ggj3 (@nuxt/image image route can crash or run code via crafted images) | frontend-vue | 8.1 | 2026-10-30 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
+| GHSA-qf89-6xm4-66wm (ipx image route can crash or run code via crafted images) | frontend-vue | 8.1 | 2026-10-30 | — / not confirmed exploited | [ZH](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
+| CVE-2026-114111 (sharp bundled librsvg memory flaw may allow code execution) | frontend-vue | 8.9 | 2026-10-21 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
+| CVE-2026-134316 (@better-auth/electron leaks server auth secret) | frontend-vue | 8.6 | 2026-11-22 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
+| CVE-2026-53512 (better-auth refresh-token replay in oidcProvider and mcp plugins) | frontend-vue | 9.1 | 2026-07-16 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
+| CVE-2026-53513 (@better-auth/sso SSRF via unvalidated OIDC endpoints) | frontend-vue | 9.6 | 2026-07-16 | — / not confirmed exploited | [ZH](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
+| CVE-2026-160657 (Papercut SMTP unauthenticated RCE via Rules API) | dotnet | 9.3 | 2026-12-28 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
+| CVE-2026-160694 (ITfoxtec.Identity.Saml2 signature verification bypass in HTTP-Redirect binding) | dotnet | 9.1 | 2026-12-28 | — / not confirmed exploited | [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
+| CVE-2026-41089 (Windows Netlogon remote code execution) | windows-iis | 9.8 | 2026-05-13 | Disputed (CCB claims exploited; Microsoft disputes) | [ZH](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
+| CVE-2026-47291 (HTTP.sys remote code execution, IIS core component) | windows-iis | 9.8 | 2026-06-10 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-47291.zh-TW.md) / [EN](windows-iis/CVE-2026-47291.en.md) |
+| CVE-2026-45657 (Windows Kernel remote code execution) | windows-iis | 9.8 | 2026-06-10 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-45657.zh-TW.md) / [EN](windows-iis/CVE-2026-45657.en.md) |
+| CVE-2026-56188 (Windows Server network driver remote code execution) | windows-iis | 9.8 | 2026-07-15 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56188.zh-TW.md) / [EN](windows-iis/CVE-2026-56188.en.md) |
+| CVE-2026-56190 (Remote Desktop Protocol remote code execution) | windows-iis | 9.8 | 2026-07-15 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
+| CVE-2026-62878 (Windows DNS Server remote code execution) | windows-iis | 9.8 | 2026-08-12 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
+| CVE-2026-41096 (Windows DNS Client remote code execution) | windows-iis | 9.8 | 2026-05-13 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
+| CVE-2026-145672 (LiteLLM unauthenticated file read on Enterprise proxy) | python | 10.0 | 2026-12-06 | Reported (VulnCheck KEV); not in CISA KEV | [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
+| CVE-2026-126983 (Windows SMB signing forgery, ADV260003) | windows-iis | 7.4 | 2026-12-11 | Disputed (Italy's ACN says exploited; Microsoft said not, 12-23) | [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 
 ## Full index (306 items)
 
@@ -301,7 +301,7 @@ As of 2026-12-28 (first recorded from 2026-11-28 to 2026-12-28, severity startin
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 - CVE-2026-150675（P0-if-better-auth-electron-used，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md)
-- GHSA-h42g-x9f9-rgvr (Nu Html Checker / vnu-jar RCE, no CVE; P0-if-nu-html-checker-run-as-service, CVSS 9.8) — [ZH](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md)
+- CVE-2026-161211 (Nu Html Checker / vnu-jar RCE, GHSA-h42g-x9f9-rgvr; P0-if-nu-html-checker-run-as-service, CVSS 9.8) — [ZH](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md)
 - CVE-2026-106102（P0-if-quasar-ssr-usemeta-with-user-content，CVSS 10.0）— [ZH](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md)
 - CVE-2026-106446（P0-if-handlebars-compiles-untrusted-ast，CVSS 9.8）— [ZH](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md)
 - CVE-2026-106445（P0-if-handlebars-renders-untrusted-templates，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md)

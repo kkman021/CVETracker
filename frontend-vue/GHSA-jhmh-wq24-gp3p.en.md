@@ -8,6 +8,7 @@
 | CISA KEV | No |
 | Category | frontend-vue |
 | First recorded | 2026-12-24T22:18:00+08:00 |
+| First published | 2026-12-18 (GitHub advisory published date as shown on the advisory page) |
 | Team status | To be confirmed (whether any team project self-hosts the eve agent framework with `eve start` is to be confirmed) |
 
 ## Summary

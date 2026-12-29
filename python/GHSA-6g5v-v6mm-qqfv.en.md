@@ -8,6 +8,7 @@
 | CISA KEV | No (the five new advisories) |
 | Category | python |
 | First recorded | 2026-12-22T12:19:00+08:00 |
+| First published | 2026-12-18 (GitHub advisory published date as shown on the advisory page) |
 | Team status | To be confirmed (whether LiteLLM, especially the Proxy, is used is to be confirmed) |
 
 > This file uses a GHSA ID in place of a CVE: none of the five had a CVE assigned as of 2026-12-22. It will be re-filed under CVE IDs once assigned.

@@ -8,6 +8,7 @@
 | CISA KEV | No |
 | Category | frontend-vue |
 | First recorded | 2026-12-27T16:19:00+08:00 |
+| First published | 2026-10-30 (GitHub advisory published date as shown on the advisory page) |
 | Team status | To be confirmed (whether any team Nuxt app runs on a server with the default IPX image provider, and with which @nuxt/image / ipx / sharp versions, is to be confirmed) |
 
 ## Summary

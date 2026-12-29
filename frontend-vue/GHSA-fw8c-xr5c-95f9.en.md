@@ -8,6 +8,7 @@
 | CISA KEV | No |
 | Category | frontend-vue |
 | First recorded | 2026-12-25T20:19:00+08:00 |
+| First published | 2026-03-31 (GitHub advisory published date as shown on the advisory page) |
 | Team status | To be confirmed (whether any project, CI run or developer machine installed one of the malicious versions while they were published is to be confirmed) |
 
 ## Summary

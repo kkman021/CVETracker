@@ -8,6 +8,7 @@
 | CISA KEV | No (no CVE) |
 | Category | python (also affects Azure workloads and Azure DevOps / GitHub Actions CI) |
 | First recorded | 2026-12-23T12:19:00+08:00 |
+| First published | 2026-11-18 (GitHub advisory published date as shown on the advisory page) |
 | Team status | To be confirmed (whether agent-framework is used, and whether 1.26.1 or 1.26.2 was ever installed, is to be confirmed) |
 
 > The incident happened on 2026-11-17 but was missed by earlier runs; recorded here on 2026-12-23. No CVE, so the file uses the GHSA ID.

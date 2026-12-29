@@ -8,6 +8,7 @@
 | CISA KEV | No |
 | Category | python |
 | First recorded | 2026-12-22T18:19:00+08:00 |
+| First published | 2026-12-22 (GitHub advisory published date as shown on the advisory page) |
 | Team status | To be confirmed (whether pymilvus is used, and whether 3.0.6 was ever installed, is to be confirmed) |
 
 ## Summary

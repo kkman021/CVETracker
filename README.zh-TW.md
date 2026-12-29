@@ -18,174 +18,174 @@
 
 1. 新增 CVE 時用 `templates/` 範本，在主要面向資料夾建立 `CVE-YYYY-NNNNN.zh-TW.md` 與 `CVE-YYYY-NNNNN.en.md`，內容含等級、CVSS、是否已證實遭利用與 KEV、摘要、受影響條件、建議處置、是否需重啟／重新部署、團隊狀態與官方參考來源；不得捏造來源，無來源連結時註明待補。
 2. 團隊狀態未確認前一律寫「待確認」，確認修補或不受影響後再更新。
-3. **每次更新時，依當日日期重算下方「最近 30 天 P0 清單」，並同步更新英文版 README.md 與本繁中版 README.zh-TW.md（英文為主要版本）**（以首次記錄日期 `first_seen_at` 在 30 天內、且 severity 以 `P0` 開頭為準），並同步更新全部索引。
+3. **每次更新時，依當日日期重算下方「最近 30 天 P0 清單」，並同步更新英文版 README.md 與本繁中版 README.zh-TW.md（英文為主要版本）**（以首次記錄日期 `first_seen_at` 在 30 天內、且 severity 以 `P0` 開頭為準），並同步更新全部索引。P0 表格含「首次發布」欄，取自各檔的「首次發布」欄位：有 CVE 者為 CVE 記錄的 `datePublished` 換算台北日期（UTC+8）；沒有 CVE 者為原始公告的發布日期。查不到官方日期時寫「待確認」，不可推測。建立新檔時就要填，GHSA 之後分配 CVE 時改檔名並更新日期。
 4. 區分已證實野外利用、CISA KEV、廠商宣稱、實驗室 PoC 與未驗證 PoC，不要混為一談。
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-28（涵蓋 2026-11-28 至 2026-12-28 首次記錄、severity 以 P0 開頭者，共 159 項）。
+基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 159 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
-| CVE | 面向 | CVSS | KEV／利用 | 連結 |
-|---|---|---|---|---|
-| CVE-2026-142748 | dotnet | 9.8 | KEV / 已利用 | [繁中](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md) |
-| CVE-2026-139934 | azure | 9.8 | KEV / 已利用 | [繁中](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
-| CVE-2026-135352 | dotnet | 9.8 | — / 未證實利用 | [繁中](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
-| CVE-2026-131914 | dotnet | 9.3 | KEV / 已利用 | [繁中](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
-| CVE-2026-111497（Node2Shell，Brotli） | frontend-vue | 9.2 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md) |
-| CVE-2026-140097 | frontend-vue | 9.1 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
-| CVE-2026-143945 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
-| CVE-2026-136558 | azure | 9.9 | — / 未證實利用 | [繁中](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
-| CVE-2026-132092 | python | 9.8 | — / 未證實利用 | [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
-| CVE-2026-111182 | python | 8.2 | — / 未證實利用 | [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
-| CVE-2026-111186 | python | 8.4 | — / 未證實利用 | [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
-| CVE-2026-111189 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md) |
-| CVE-2026-120505 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
-| CVE-2026-120506 | python | — | — / 未證實利用 | [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
-| CVE-2026-105519 | windows-iis | 8.1 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
-| CVE-2026-145705 | windows-iis | 7.5 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md) |
-| CVE-2026-150443 | frontend-vue | 9.8 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
-| CVE-2026-150674 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
-| CVE-2026-150675 | frontend-vue | 9.1 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
-| CVE-2026-65320 | python | 9.2 | — / 未證實利用（有公開 PoC） | [繁中](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
-| GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE） | python | 9.9 | — / 未證實利用 | [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
-| CVE-2026-40217（LiteLLM Proxy guardrail 沙箱逃逸） | python | 8.8 | KEV / 已利用 | [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
-| GHSA-3qrm-jmpj-x547（pymilvus 3.0.6 PyPI 供應鏈攻擊，尚無 CVE） | python | — | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
-| GHSA-764m-3ppc-5m73（Microsoft agent-framework 1.26.1／1.26.2 PyPI 供應鏈攻擊，無 CVE） | python | — | — / 惡意版本確實上架；憑證外洩僅二手報導 | [繁中](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
-| GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE） | frontend-vue | 9.8 | — / 已利用（W3C 遭入侵） | [繁中](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md) |
-| CVE-2026-149818（grpcio AsyncIO server） | python | 9.2 | —／未確認遭利用（有人回報未驗證的公開 PoC） | [繁中](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md) |
-| CVE-2026-112900（Pillow EPS/Ghostscript） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md) |
-| CVE-2026-112398（Pillow FlashPix） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md) |
-| CVE-2026-112403（Pillow JPEG thumbnail） | python | 9.2 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-112403.zh-TW.md) / [EN](python/CVE-2026-112403.en.md) |
-| CVE-2026-112393（Pillow TIFF to BytesIO） | python | 9.2 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-112393.zh-TW.md) / [EN](python/CVE-2026-112393.en.md) |
-| CVE-2026-96639（Pillow multi-frame） | python | 9.8 | —／未確認遭利用 | [繁中](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md) |
-| CVE-2026-106102（Quasar SSR XSS） | frontend-vue | 10.0 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md) |
-| CVE-2026-106446（Handlebars AST） | frontend-vue | 9.8 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md) |
-| CVE-2026-106445（Handlebars templates） | frontend-vue | 9.2 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md) |
-| CVE-2026-125120（Mongoose countDocuments） | frontend-vue | 9.8 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-125120.zh-TW.md) / [EN](frontend-vue/CVE-2026-125120.en.md) |
-| CVE-2026-107722（fast-jwt） | frontend-vue | 9.8 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-107722.zh-TW.md) / [EN](frontend-vue/CVE-2026-107722.en.md) |
-| CVE-2026-104846（seroval） | frontend-vue | 9.8 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md) |
-| CVE-2026-104848（tinypool） | frontend-vue | 9.5 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md) |
-| CVE-2026-104849（tinypool） | frontend-vue | 9.5 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
-| CVE-2026-116692（MLflow） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
-| CVE-2026-114612（LiteLLM Proxy） | python | 9.9 | —／未確認遭利用 | [繁中](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
-| CVE-2026-14284（Keras from_config） | python | 9.8 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
-| CVE-2026-145650（pnpm 全域虛擬儲存區） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
-| CVE-2026-93606（vm2 沙箱逃逸） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
-| CVE-2026-93603（vm2 沙箱逃逸） | frontend-vue | 10.0 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
-| CVE-2026-88092（ASP.NET Core 請求走私） | dotnet | 9.4 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md) |
-| CVE-2026-70188（ASP.NET Core 請求走私） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
-| CVE-2026-105016（Microsoft QUIC 遠端執行） | dotnet | 9.8 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
-| CVE-2026-149991（Ocelot IP 封鎖清單繞過） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
-| CVE-2026-118741（ASP.NET Core Identity 重設密碼） | dotnet | 8.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118741.zh-TW.md) / [EN](dotnet/CVE-2026-118741.en.md) |
-| CVE-2026-114146（ASP.NET Core SignalR 授權） | dotnet | 9.0 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md) |
-| CVE-2026-118740（Aspire Dashboard 缺授權） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
-| CVE-2026-40372（ASP.NET Core DataProtection 簽章） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
-| CVE-2026-70175（ASP.NET Core Identity 重設密碼） | dotnet | 8.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
-| CVE-2026-96760（Authlib JWS 簽章繞過） | python | 9.8 | —／未確認遭利用 | [繁中](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md) |
-| CVE-2026-110862（better-auth Magic Link 繞過） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md) |
-| CVE-2026-110864（better-auth OAuth Proxy 繞過） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md) |
-| CVE-2026-121802（@better-auth/expo 帳號接管） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md) |
-| CVE-2026-54782（CoreWCF SAML 繞過） | dotnet | 10.0 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md) |
-| CVE-2026-63374（AnyIO TLS 主機名稱驗證） | python | 9.3 | —／未確認遭利用 | [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md) |
-| CVE-2026-102422（shell-quote 命令注入） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md) |
-| CVE-2026-102828（simple-git trailer 命令） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md) |
-| CVE-2026-102829（simple-git VISUAL 編輯器） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
-| CVE-2026-102992（piscina 原型污染利用點） | frontend-vue | 9.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
-| CVE-2026-62815（Microsoft QUIC 遠端執行（8 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
-| GHSA-jhmh-wq24-gp3p（Vercel eve 遠端執行，尚無 CVE） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
-| CVE-2026-159417（Convex Auth 簡訊登入帳號接管） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
-| CVE-2026-159420（Convex Auth 登入次數限制繞過） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
-| CVE-2026-159421（Convex Auth 驗證碼暴力猜測） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
-| CVE-2026-132566（Windows Kerberos 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md) |
-| CVE-2026-135353（Windows OLE 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md) |
-| CVE-2026-125570（Microsoft OpenSSH for Windows 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md) |
-| CVE-2026-122851（Windows DNS 權限提升） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md) |
-| CVE-2026-128008（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
-| CVE-2026-128142（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
-| CVE-2026-128170（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
-| CVE-2026-70024（Windows IIS 遠端執行程式碼（10 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md) |
-| CVE-2026-83910（RPC Runtime Library 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md) |
-| CVE-2026-97816（Microsoft OpenSSH for Windows 遠端執行程式碼（10 月）） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
-| CVE-2026-85844（Windows Kerberos 權限提升） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
-| CVE-2026-119961（Windows IIS 遠端執行程式碼（11 月）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
-| CVE-2026-122206（Windows DNS 遠端執行程式碼（釋放後使用）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md) |
-| CVE-2026-142747（Windows DNS 遠端執行程式碼（釋放後使用，另一筆）） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md) |
-| CVE-2026-129192（Line Printer Daemon（LPD）服務遠端執行程式碼） | windows-iis | 8.1 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
-| CVE-2026-119958（Windows LDAP 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
-| GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
-| CVE-2026-45321（TanStack npm 蠕蟲 Mini Shai-Hulud，42 個 @tanstack/* 套件共 84 個惡意版本） | frontend-vue | 9.6 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md) |
-| GHSA-fw8c-xr5c-95f9（axios npm 遭植入 1.14.1、0.30.4，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md) |
-| GHSA-5mg7-485q-xm76（LiteLLM PyPI 遭植入 1.82.7、1.82.8（TeamPCP），尚無 CVE） | python | — | — / 惡意版本已上架 | [繁中](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md) |
-| GHSA-955r-262c-33jc（telnyx PyPI 遭植入 4.87.1、4.87.2（TeamPCP），尚無 CVE） | python | — | — / 惡意版本已上架 | [繁中](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
-| CVE-2026-102268（PyJWT 公鑰 PEM 格式變形繞過簽章檢查） | python | 9.1 | —／未確認遭利用 | [繁中](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
-| CVE-2026-110858（GitPython Remote.pull() refspec 命令注入） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
-| CVE-2021-23758（AjaxPro／Ajax.NET Professional 反序列化 RCE） | dotnet | 8.1 | KEV / 已利用 | [繁中](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md) |
-| CVE-2026-48710（Starlette BadHost：異常 Host 標頭繞過以路徑判斷的檢查） | python | 6.5 | KEV / 已利用 | [繁中](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md) |
-| CVE-2026-59822（LiteLLM MCP 驗證繞過） | python | 8.8 | KEV / 已利用 | [繁中](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md) |
-| CVE-2026-33824（Windows IKE 服務擴充遠端執行程式碼） | windows-iis | 9.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md) |
-| CVE-2026-96951（Windows Shell 安全功能繞過） | windows-iis | 8.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md) |
-| CVE-2026-81963（Windows Update Stack 權限提升） | windows-iis | 7.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md) |
-| CVE-2026-85880（Windows ALPC 權限提升） | windows-iis | 7.8 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md) |
-| CVE-2026-68820（Windows WinSock 輔助函式驅動程式權限提升） | windows-iis | 7.0 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md) |
-| CVE-2026-32202（Windows Shell 欺騙） | windows-iis | 4.3 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md) |
-| GHSA-5jj9-3vg7-7785（AsyncAPI npm 遭植入 Miasma RAT，尚無 CVE） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md) |
-| CVE-2025-54313（eslint-config-prettier npm 遭植入（Windows 惡意程式）） | frontend-vue | 7.5 | KEV / 已利用 | [繁中](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md) |
-| CVE-2026-101894（decompress 經符號連結鏈的路徑穿越） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md) |
-| CVE-2026-100721（vm2 NodeVM 自訂 resolver 沙箱逃逸） | frontend-vue | 9.5 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md) |
-| CVE-2026-103922（Capacitor 遠端內容以 App 來源載入） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md) |
-| CVE-2026-114139（@sentry/nextjs tunnelRoute 繞過 middleware） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md) |
-| CVE-2026-96620（Claude Agent SDK（Python）resume 參數注入） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md) |
-| CVE-2026-114053（vLLM 由用戶端指定 code_revision 執行程式碼） | python | 9.2 | —／未確認遭利用 | [繁中](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
-| CVE-2026-77244（mcp-atlassian HTTP 傳輸驗證繞過） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
-| CVE-2025-62593（Ray 經 Firefox／Safari DNS rebinding 遠端執行程式碼） | python | 9.4 | KEV / 已利用 | [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
-| CVE-2026-134019（PyTables／pandas.read_hdf 自動反序列化 HDF5 屬性 RCE） | python | 9.8 | —／未確認遭利用 | [繁中](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
-| CVE-2026-102989（TanStack Start server function 回應的反射型 XSS） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
-| CVE-2026-42994（@bitwarden/cli npm 遭植入 2026.4.0） | frontend-vue | 8.8 | — / 惡意版本已上架 | [繁中](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
-| CVE-2026-39364（Vite 以 ?raw 查詢繞過 server.fs.deny，遭大規模掃描竊取雲端憑證） | frontend-vue | 8.2 | — / 大規模掃描、未確認成功 | [繁中](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
-| CVE-2026-71319（Nuxt DevTools 未驗證的 WebSocket RPC 可在開發機執行程式碼） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md) |
-| CVE-2026-71320（Nuxt server island props 樣板注入 RCE） | frontend-vue | 8.1 | — / VulnCheck 稱遭利用、CISA KEV 未列 | [繁中](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
-| CVE-2026-71315（Nuxt 混合大小寫路徑使 route rules 失效，繞過 appMiddleware 授權） | frontend-vue | 8.2 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
-| CVE-2026-108551（openapi-typescript-codegen 經 OpenAPI 文件注入程式碼） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
-| CVE-2021-48010（find-process 經 pid 參數命令注入） | frontend-vue | 9.3 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
-| CVE-2026-73061（Scriban 經 TypedObjectAccessor 任意寫入屬性） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
-| CVE-2026-74790（Scriban 經 TemplateContext 快取繞過 MemberFilter） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
-| CVE-2026-144304（certifi 仍信任私鑰外洩的 emSign 根憑證） | python | 9.1 | —／未確認遭利用 | [繁中](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md) |
-| CVE-2026-115557（CPython ssl 新增封鎖私鑰外洩的 emSign 中繼憑證） | python | 9.4 | —／未確認遭利用 | [繁中](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md) |
-| CVE-2026-133949（pip 內附 certifi 含私鑰外洩的 eMudhra 憑證） | python | 9.3 | —／未確認遭利用 | [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md) |
-| CVE-2026-25592（Semantic Kernel .NET 經 SessionsPythonPlugin 任意寫檔） | dotnet | 10.0 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md) |
-| CVE-2026-26030（Semantic Kernel Python 經 InMemoryVectorStore filter 執行程式碼） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md) |
-| CVE-2026-59866（Kiota 經 x-ms-kiota-info 的類別與命名空間名稱寫檔到輸出目錄外並注入程式） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
-| CVE-2026-59864（Kiota 經 x-ai-* 擴充注入 Copilot 外掛 manifest 路徑） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
-| CVE-2026-59865（Kiota 經 kiota info 顯示的 dependencyInstallCommand 命令注入） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
-| CVE-2026-40324（Hot Chocolate GraphQL 解析器堆疊溢位 DoS） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
-| CVE-2026-45288（Marten 全文搜尋 regConfig 參數 SQL 注入） | dotnet | 9.8 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
-| CVE-2026-75513（Marten LINQ 未跳脫字串 SQL 注入） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
-| CVE-2026-160212（MySqlConnector 延後驗證 TLS 憑證可轉送登入） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
-| CVE-2023-54430（eventsource 未寫 rejectUnauthorized 時不驗證 TLS 憑證） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
-| CVE-2026-152979（mcp-atlassian 經 SSE 傳輸繞過驗證） | python | 10.0 | —／未確認遭利用 | [繁中](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
-| CVE-2026-1207（Django GeoDjango RasterField band 參數 SQL 注入） | python | — | —／有攻擊嘗試、未確認成功 | [繁中](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md) |
-| GHSA-2w6w-qxwv-qv2q（AntV／echarts-for-react npm 遭植入 Mini Shai-Hulud） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md) |
-| GHSA-pvh2-rg5g-69v7（node-ipc npm 惡意版本） | frontend-vue | — | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md) |
-| GHSA-54pg-9963-v8vg（intercom-client npm 7.0.4 遭植入） | frontend-vue | 9.3 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
-| CVE-2026-44484（PyTorch Lightning PyPI 2.6.2 與 2.6.3 遭植入） | python | 9.3 | — / 惡意版本已上架 | [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
-| CVE-2026-45758（guardrails-ai 0.10.1 PyPI 惡意版本） | python | 9.6 | — / 惡意版本已上架 | [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
-| GHSA-p5vf-pjf5-ggj3（@nuxt/image 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
-| GHSA-qf89-6xm4-66wm（ipx 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
-| CVE-2026-114111（sharp 內附 librsvg 記憶體漏洞可能導致執行程式碼） | frontend-vue | 8.9 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
-| CVE-2026-134316（@better-auth/electron 外洩伺服器 auth secret） | frontend-vue | 8.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
-| CVE-2026-53512（better-auth oidcProvider 與 mcp 外掛可重放 refresh token） | frontend-vue | 9.1 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
-| CVE-2026-53513（@better-auth/sso 未驗證 OIDC 端點造成 SSRF） | frontend-vue | 9.6 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
-| CVE-2026-160657（Papercut SMTP 規則 API 免登入執行程式） | dotnet | 9.3 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
-| CVE-2026-160694（ITfoxtec.Identity.Saml2 HTTP-Redirect 簽章驗證繞過） | dotnet | 9.1 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
-| CVE-2026-41089（Windows Netlogon 遠端執行程式碼） | windows-iis | 9.8 | 說法不一（比利時 CCB 稱遭利用；微軟稱無證據） | [繁中](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
-| CVE-2026-47291（HTTP.sys 遠端執行程式碼，IIS 核心元件） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-47291.zh-TW.md) / [EN](windows-iis/CVE-2026-47291.en.md) |
-| CVE-2026-45657（Windows 核心遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-45657.zh-TW.md) / [EN](windows-iis/CVE-2026-45657.en.md) |
-| CVE-2026-56188（Windows Server 網路驅動程式遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-56188.zh-TW.md) / [EN](windows-iis/CVE-2026-56188.en.md) |
-| CVE-2026-56190（遠端桌面通訊協定 RDP 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
-| CVE-2026-62878（Windows DNS Server 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
-| CVE-2026-41096（Windows DNS Client 遠端執行程式碼） | windows-iis | 9.8 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
-| CVE-2026-145672（LiteLLM Enterprise Proxy 免登入讀取檔案） | python | 10.0 | 有人回報（VulnCheck KEV）；不在 CISA KEV | [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
-| CVE-2026-126983（Windows SMB 簽章偽造，ADV260003） | windows-iis | 7.4 | 說法不一（義大利 ACN 稱遭利用；微軟 12-23 稱未見） | [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
+| CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
+|---|---|---|---|---|---|
+| CVE-2026-142748 | dotnet | 9.8 | 2026-12-09 | KEV / 已利用 | [繁中](dotnet/CVE-2026-142748.zh-TW.md) / [EN](dotnet/CVE-2026-142748.en.md) |
+| CVE-2026-139934 | azure | 9.8 | 2026-12-04 | KEV / 已利用 | [繁中](azure/CVE-2026-139934.zh-TW.md) / [EN](azure/CVE-2026-139934.en.md) |
+| CVE-2026-135352 | dotnet | 9.8 | 2026-12-09 | — / 未證實利用 | [繁中](dotnet/CVE-2026-135352.zh-TW.md) / [EN](dotnet/CVE-2026-135352.en.md) |
+| CVE-2026-131914 | dotnet | 9.3 | 2026-11-19 | KEV / 已利用 | [繁中](dotnet/CVE-2026-131914.zh-TW.md) / [EN](dotnet/CVE-2026-131914.en.md) |
+| CVE-2026-111497（Node2Shell，Brotli） | frontend-vue | 9.2 | 2026-10-22 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-111497.zh-TW.md) / [EN](frontend-vue/CVE-2026-111497.en.md) |
+| CVE-2026-140097 | frontend-vue | 9.1 | 2026-12-01 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-140097.zh-TW.md) / [EN](frontend-vue/CVE-2026-140097.en.md) |
+| CVE-2026-143945 | frontend-vue | 9.8 | 2026-12-18 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-143945.zh-TW.md) / [EN](frontend-vue/CVE-2026-143945.en.md) |
+| CVE-2026-136558 | azure | 9.9 | 2026-12-09 | — / 未證實利用 | [繁中](azure/CVE-2026-136558.zh-TW.md) / [EN](azure/CVE-2026-136558.en.md) |
+| CVE-2026-132092 | python | 9.8 | 2026-12-02 | — / 未證實利用 | [繁中](python/CVE-2026-132092.zh-TW.md) / [EN](python/CVE-2026-132092.en.md) |
+| CVE-2026-111182 | python | 8.2 | 2026-12-10 | — / 未證實利用 | [繁中](python/CVE-2026-111182.zh-TW.md) / [EN](python/CVE-2026-111182.en.md) |
+| CVE-2026-111186 | python | 8.4 | 2026-12-10 | — / 未證實利用 | [繁中](python/CVE-2026-111186.zh-TW.md) / [EN](python/CVE-2026-111186.en.md) |
+| CVE-2026-111189 | python | — | 2026-12-10 | — / 未證實利用 | [繁中](python/CVE-2026-111189.zh-TW.md) / [EN](python/CVE-2026-111189.en.md) |
+| CVE-2026-120505 | python | — | 2026-12-08 | — / 未證實利用 | [繁中](python/CVE-2026-120505.zh-TW.md) / [EN](python/CVE-2026-120505.en.md) |
+| CVE-2026-120506 | python | — | 2026-12-09 | — / 未證實利用 | [繁中](python/CVE-2026-120506.zh-TW.md) / [EN](python/CVE-2026-120506.en.md) |
+| CVE-2026-105519 | windows-iis | 8.1 | 2026-12-11 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-105519.zh-TW.md) / [EN](windows-iis/CVE-2026-105519.en.md) |
+| CVE-2026-145705 | windows-iis | 7.5 | 2026-12-09 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-145705.zh-TW.md) / [EN](windows-iis/CVE-2026-145705.en.md) |
+| CVE-2026-150443 | frontend-vue | 9.8 | 2026-12-12 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md) |
+| CVE-2026-150674 | frontend-vue | 9.1 | 2026-12-12 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md) |
+| CVE-2026-150675 | frontend-vue | 9.1 | 2026-12-12 | — / 未證實利用 | [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md) |
+| CVE-2026-65320 | python | 9.2 | 2026-11-24 | — / 未證實利用（有公開 PoC） | [繁中](python/CVE-2026-65320.zh-TW.md) / [EN](python/CVE-2026-65320.en.md) |
+| GHSA-6g5v-v6mm-qqfv（LiteLLM Proxy 五筆公告，尚無 CVE） | python | 9.9 | 2026-12-18 | — / 未證實利用 | [繁中](python/GHSA-6g5v-v6mm-qqfv.zh-TW.md) / [EN](python/GHSA-6g5v-v6mm-qqfv.en.md) |
+| CVE-2026-40217（LiteLLM Proxy guardrail 沙箱逃逸） | python | 8.8 | 2026-04-10 | KEV / 已利用 | [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
+| GHSA-3qrm-jmpj-x547（pymilvus 3.0.6 PyPI 供應鏈攻擊，尚無 CVE） | python | — | 2026-12-22 | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
+| GHSA-764m-3ppc-5m73（Microsoft agent-framework 1.26.1／1.26.2 PyPI 供應鏈攻擊，無 CVE） | python | — | 2026-11-18 | — / 惡意版本確實上架；憑證外洩僅二手報導 | [繁中](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
+| GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE） | frontend-vue | 9.8 | 2026-12-29 | — / 已利用（W3C 遭入侵） | [繁中](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md) |
+| CVE-2026-149818（grpcio AsyncIO server） | python | 9.2 | 2026-12-17 | —／未確認遭利用（有人回報未驗證的公開 PoC） | [繁中](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md) |
+| CVE-2026-112900（Pillow EPS/Ghostscript） | python | 9.2 | 2026-10-20 | —／未確認遭利用 | [繁中](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md) |
+| CVE-2026-112398（Pillow FlashPix） | python | 9.2 | 2026-10-20 | —／未確認遭利用 | [繁中](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md) |
+| CVE-2026-112403（Pillow JPEG thumbnail） | python | 9.2 | 2026-10-20 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-112403.zh-TW.md) / [EN](python/CVE-2026-112403.en.md) |
+| CVE-2026-112393（Pillow TIFF to BytesIO） | python | 9.2 | 2026-10-20 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-112393.zh-TW.md) / [EN](python/CVE-2026-112393.en.md) |
+| CVE-2026-96639（Pillow multi-frame） | python | 9.8 | 2026-10-22 | —／未確認遭利用 | [繁中](python/CVE-2026-96639.zh-TW.md) / [EN](python/CVE-2026-96639.en.md) |
+| CVE-2026-106102（Quasar SSR XSS） | frontend-vue | 10.0 | 2026-10-07 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md) |
+| CVE-2026-106446（Handlebars AST） | frontend-vue | 9.8 | 2026-10-07 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md) |
+| CVE-2026-106445（Handlebars templates） | frontend-vue | 9.2 | 2026-10-07 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md) |
+| CVE-2026-125120（Mongoose countDocuments） | frontend-vue | 9.8 | 2026-11-10 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-125120.zh-TW.md) / [EN](frontend-vue/CVE-2026-125120.en.md) |
+| CVE-2026-107722（fast-jwt） | frontend-vue | 9.8 | 2026-10-09 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-107722.zh-TW.md) / [EN](frontend-vue/CVE-2026-107722.en.md) |
+| CVE-2026-104846（seroval） | frontend-vue | 9.8 | 2026-10-02 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-104846.zh-TW.md) / [EN](frontend-vue/CVE-2026-104846.en.md) |
+| CVE-2026-104848（tinypool） | frontend-vue | 9.5 | 2026-10-03 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-104848.zh-TW.md) / [EN](frontend-vue/CVE-2026-104848.en.md) |
+| CVE-2026-104849（tinypool） | frontend-vue | 9.5 | 2026-10-03 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-104849.zh-TW.md) / [EN](frontend-vue/CVE-2026-104849.en.md) |
+| CVE-2026-116692（MLflow） | python | 9.8 | 2026-10-28 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-116692.zh-TW.md) / [EN](python/CVE-2026-116692.en.md) |
+| CVE-2026-114612（LiteLLM Proxy） | python | 9.9 | 2026-10-23 | —／未確認遭利用 | [繁中](python/CVE-2026-114612.zh-TW.md) / [EN](python/CVE-2026-114612.en.md) |
+| CVE-2026-14284（Keras from_config） | python | 9.8 | 2026-12-23 | —／未確認遭利用（有 PoC） | [繁中](python/CVE-2026-14284.zh-TW.md) / [EN](python/CVE-2026-14284.en.md) |
+| CVE-2026-145650（pnpm 全域虛擬儲存區） | frontend-vue | 10.0 | 2026-12-06 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-145650.zh-TW.md) / [EN](frontend-vue/CVE-2026-145650.en.md) |
+| CVE-2026-93606（vm2 沙箱逃逸） | frontend-vue | 10.0 | 2026-09-18 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93606.zh-TW.md) / [EN](frontend-vue/CVE-2026-93606.en.md) |
+| CVE-2026-93603（vm2 沙箱逃逸） | frontend-vue | 10.0 | 2026-09-18 | —／未確認遭利用（有 PoC） | [繁中](frontend-vue/CVE-2026-93603.zh-TW.md) / [EN](frontend-vue/CVE-2026-93603.en.md) |
+| CVE-2026-88092（ASP.NET Core 請求走私） | dotnet | 9.4 | 2026-10-14 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-88092.zh-TW.md) / [EN](dotnet/CVE-2026-88092.en.md) |
+| CVE-2026-70188（ASP.NET Core 請求走私） | dotnet | 9.1 | 2026-10-14 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70188.zh-TW.md) / [EN](dotnet/CVE-2026-70188.en.md) |
+| CVE-2026-105016（Microsoft QUIC 遠端執行） | dotnet | 9.8 | 2026-10-14 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-105016.zh-TW.md) / [EN](dotnet/CVE-2026-105016.en.md) |
+| CVE-2026-149991（Ocelot IP 封鎖清單繞過） | dotnet | 9.3 | 2026-12-11 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-149991.zh-TW.md) / [EN](dotnet/CVE-2026-149991.en.md) |
+| CVE-2026-118741（ASP.NET Core Identity 重設密碼） | dotnet | 8.1 | 2026-11-11 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118741.zh-TW.md) / [EN](dotnet/CVE-2026-118741.en.md) |
+| CVE-2026-114146（ASP.NET Core SignalR 授權） | dotnet | 9.0 | 2026-11-11 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-114146.zh-TW.md) / [EN](dotnet/CVE-2026-114146.en.md) |
+| CVE-2026-118740（Aspire Dashboard 缺授權） | dotnet | 9.1 | 2026-11-11 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-118740.zh-TW.md) / [EN](dotnet/CVE-2026-118740.en.md) |
+| CVE-2026-40372（ASP.NET Core DataProtection 簽章） | dotnet | 9.1 | 2026-04-22 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40372.zh-TW.md) / [EN](dotnet/CVE-2026-40372.en.md) |
+| CVE-2026-70175（ASP.NET Core Identity 重設密碼） | dotnet | 8.1 | 2026-10-14 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-70175.zh-TW.md) / [EN](dotnet/CVE-2026-70175.en.md) |
+| CVE-2026-96760（Authlib JWS 簽章繞過） | python | 9.8 | 2026-09-29 | —／未確認遭利用 | [繁中](python/CVE-2026-96760.zh-TW.md) / [EN](python/CVE-2026-96760.en.md) |
+| CVE-2026-110862（better-auth Magic Link 繞過） | frontend-vue | 9.3 | 2026-10-15 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-110862.zh-TW.md) / [EN](frontend-vue/CVE-2026-110862.en.md) |
+| CVE-2026-110864（better-auth OAuth Proxy 繞過） | frontend-vue | 9.1 | 2026-10-15 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-110864.zh-TW.md) / [EN](frontend-vue/CVE-2026-110864.en.md) |
+| CVE-2026-121802（@better-auth/expo 帳號接管） | frontend-vue | 9.1 | 2026-11-04 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-121802.zh-TW.md) / [EN](frontend-vue/CVE-2026-121802.en.md) |
+| CVE-2026-54782（CoreWCF SAML 繞過） | dotnet | 10.0 | 2026-07-09 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-54782.zh-TW.md) / [EN](dotnet/CVE-2026-54782.en.md) |
+| CVE-2026-63374（AnyIO TLS 主機名稱驗證） | python | 9.3 | 2026-09-22 | —／未確認遭利用 | [繁中](python/CVE-2026-63374.zh-TW.md) / [EN](python/CVE-2026-63374.en.md) |
+| CVE-2026-102422（shell-quote 命令注入） | frontend-vue | 9.2 | 2026-09-29 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102422.zh-TW.md) / [EN](frontend-vue/CVE-2026-102422.en.md) |
+| CVE-2026-102828（simple-git trailer 命令） | frontend-vue | 9.2 | 2026-09-30 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102828.zh-TW.md) / [EN](frontend-vue/CVE-2026-102828.en.md) |
+| CVE-2026-102829（simple-git VISUAL 編輯器） | frontend-vue | 9.2 | 2026-09-30 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102829.zh-TW.md) / [EN](frontend-vue/CVE-2026-102829.en.md) |
+| CVE-2026-102992（piscina 原型污染利用點） | frontend-vue | 9.2 | 2026-10-01 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102992.zh-TW.md) / [EN](frontend-vue/CVE-2026-102992.en.md) |
+| CVE-2026-62815（Microsoft QUIC 遠端執行（8 月）） | windows-iis | 9.8 | 2026-08-12 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62815.zh-TW.md) / [EN](windows-iis/CVE-2026-62815.en.md) |
+| GHSA-jhmh-wq24-gp3p（Vercel eve 遠端執行，尚無 CVE） | frontend-vue | 9.3 | 2026-12-18 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-jhmh-wq24-gp3p.zh-TW.md) / [EN](frontend-vue/GHSA-jhmh-wq24-gp3p.en.md) |
+| CVE-2026-159417（Convex Auth 簡訊登入帳號接管） | frontend-vue | 9.3 | 2026-12-24 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159417.zh-TW.md) / [EN](frontend-vue/CVE-2026-159417.en.md) |
+| CVE-2026-159420（Convex Auth 登入次數限制繞過） | frontend-vue | 9.1 | 2026-12-24 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159420.zh-TW.md) / [EN](frontend-vue/CVE-2026-159420.en.md) |
+| CVE-2026-159421（Convex Auth 驗證碼暴力猜測） | frontend-vue | 9.1 | 2026-12-24 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-159421.zh-TW.md) / [EN](frontend-vue/CVE-2026-159421.en.md) |
+| CVE-2026-132566（Windows Kerberos 遠端執行程式碼） | windows-iis | 9.8 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-132566.zh-TW.md) / [EN](windows-iis/CVE-2026-132566.en.md) |
+| CVE-2026-135353（Windows OLE 遠端執行程式碼） | windows-iis | 9.8 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-135353.zh-TW.md) / [EN](windows-iis/CVE-2026-135353.en.md) |
+| CVE-2026-125570（Microsoft OpenSSH for Windows 遠端執行程式碼） | windows-iis | 9.8 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-125570.zh-TW.md) / [EN](windows-iis/CVE-2026-125570.en.md) |
+| CVE-2026-122851（Windows DNS 權限提升） | windows-iis | 9.8 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-122851.zh-TW.md) / [EN](windows-iis/CVE-2026-122851.en.md) |
+| CVE-2026-128008（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128008.zh-TW.md) / [EN](windows-iis/CVE-2026-128008.en.md) |
+| CVE-2026-128142（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128142.zh-TW.md) / [EN](windows-iis/CVE-2026-128142.en.md) |
+| CVE-2026-128170（Windows IIS 遠端執行程式碼） | windows-iis | 8.1 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-128170.zh-TW.md) / [EN](windows-iis/CVE-2026-128170.en.md) |
+| CVE-2026-70024（Windows IIS 遠端執行程式碼（10 月）） | windows-iis | 9.8 | 2026-10-14 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-70024.zh-TW.md) / [EN](windows-iis/CVE-2026-70024.en.md) |
+| CVE-2026-83910（RPC Runtime Library 遠端執行程式碼） | windows-iis | 9.8 | 2026-10-14 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-83910.zh-TW.md) / [EN](windows-iis/CVE-2026-83910.en.md) |
+| CVE-2026-97816（Microsoft OpenSSH for Windows 遠端執行程式碼（10 月）） | windows-iis | 9.8 | 2026-10-14 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-97816.zh-TW.md) / [EN](windows-iis/CVE-2026-97816.en.md) |
+| CVE-2026-85844（Windows Kerberos 權限提升） | windows-iis | 9.8 | 2026-11-11 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-85844.zh-TW.md) / [EN](windows-iis/CVE-2026-85844.en.md) |
+| CVE-2026-119961（Windows IIS 遠端執行程式碼（11 月）） | windows-iis | 8.1 | 2026-11-11 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119961.zh-TW.md) / [EN](windows-iis/CVE-2026-119961.en.md) |
+| CVE-2026-122206（Windows DNS 遠端執行程式碼（釋放後使用）） | windows-iis | 8.1 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-122206.zh-TW.md) / [EN](windows-iis/CVE-2026-122206.en.md) |
+| CVE-2026-142747（Windows DNS 遠端執行程式碼（釋放後使用，另一筆）） | windows-iis | 8.1 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-142747.zh-TW.md) / [EN](windows-iis/CVE-2026-142747.en.md) |
+| CVE-2026-129192（Line Printer Daemon（LPD）服務遠端執行程式碼） | windows-iis | 8.1 | 2026-12-09 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-129192.zh-TW.md) / [EN](windows-iis/CVE-2026-129192.en.md) |
+| CVE-2026-119958（Windows LDAP 遠端執行程式碼） | windows-iis | 9.8 | 2026-11-11 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-119958.zh-TW.md) / [EN](windows-iis/CVE-2026-119958.en.md) |
+| GHSA-3p9h-f68w-m6fx（keyv／cacheable npm 蠕蟲，尚無 CVE） | frontend-vue | — | 2026-08-04 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-3p9h-f68w-m6fx.zh-TW.md) / [EN](frontend-vue/GHSA-3p9h-f68w-m6fx.en.md) |
+| CVE-2026-45321（TanStack npm 蠕蟲 Mini Shai-Hulud，42 個 @tanstack/* 套件共 84 個惡意版本） | frontend-vue | 9.6 | 2026-05-12 | KEV / 已利用 | [繁中](frontend-vue/CVE-2026-45321.zh-TW.md) / [EN](frontend-vue/CVE-2026-45321.en.md) |
+| GHSA-fw8c-xr5c-95f9（axios npm 遭植入 1.14.1、0.30.4，尚無 CVE） | frontend-vue | — | 2026-03-31 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-fw8c-xr5c-95f9.zh-TW.md) / [EN](frontend-vue/GHSA-fw8c-xr5c-95f9.en.md) |
+| GHSA-5mg7-485q-xm76（LiteLLM PyPI 遭植入 1.82.7、1.82.8（TeamPCP），尚無 CVE） | python | — | 2026-03-25 | — / 惡意版本已上架 | [繁中](python/GHSA-5mg7-485q-xm76.zh-TW.md) / [EN](python/GHSA-5mg7-485q-xm76.en.md) |
+| GHSA-955r-262c-33jc（telnyx PyPI 遭植入 4.87.1、4.87.2（TeamPCP），尚無 CVE） | python | — | 2026-03-31 | — / 惡意版本已上架 | [繁中](python/GHSA-955r-262c-33jc.zh-TW.md) / [EN](python/GHSA-955r-262c-33jc.en.md) |
+| CVE-2026-102268（PyJWT 公鑰 PEM 格式變形繞過簽章檢查） | python | 9.1 | 2026-09-29 | —／未確認遭利用 | [繁中](python/CVE-2026-102268.zh-TW.md) / [EN](python/CVE-2026-102268.en.md) |
+| CVE-2026-110858（GitPython Remote.pull() refspec 命令注入） | python | 9.2 | 2026-10-15 | —／未確認遭利用 | [繁中](python/CVE-2026-110858.zh-TW.md) / [EN](python/CVE-2026-110858.en.md) |
+| CVE-2021-23758（AjaxPro／Ajax.NET Professional 反序列化 RCE） | dotnet | 8.1 | 2021-12-04 | KEV / 已利用 | [繁中](dotnet/CVE-2021-23758.zh-TW.md) / [EN](dotnet/CVE-2021-23758.en.md) |
+| CVE-2026-48710（Starlette BadHost：異常 Host 標頭繞過以路徑判斷的檢查） | python | 6.5 | 2026-05-27 | KEV / 已利用 | [繁中](python/CVE-2026-48710.zh-TW.md) / [EN](python/CVE-2026-48710.en.md) |
+| CVE-2026-59822（LiteLLM MCP 驗證繞過） | python | 8.8 | 2026-07-09 | KEV / 已利用 | [繁中](python/CVE-2026-59822.zh-TW.md) / [EN](python/CVE-2026-59822.en.md) |
+| CVE-2026-33824（Windows IKE 服務擴充遠端執行程式碼） | windows-iis | 9.8 | 2026-04-15 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-33824.zh-TW.md) / [EN](windows-iis/CVE-2026-33824.en.md) |
+| CVE-2026-96951（Windows Shell 安全功能繞過） | windows-iis | 8.8 | 2026-10-14 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-96951.zh-TW.md) / [EN](windows-iis/CVE-2026-96951.en.md) |
+| CVE-2026-81963（Windows Update Stack 權限提升） | windows-iis | 7.8 | 2026-09-09 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-81963.zh-TW.md) / [EN](windows-iis/CVE-2026-81963.en.md) |
+| CVE-2026-85880（Windows ALPC 權限提升） | windows-iis | 7.8 | 2026-09-09 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-85880.zh-TW.md) / [EN](windows-iis/CVE-2026-85880.en.md) |
+| CVE-2026-68820（Windows WinSock 輔助函式驅動程式權限提升） | windows-iis | 7.0 | 2026-08-12 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-68820.zh-TW.md) / [EN](windows-iis/CVE-2026-68820.en.md) |
+| CVE-2026-32202（Windows Shell 欺騙） | windows-iis | 4.3 | 2026-04-15 | KEV / 已利用 | [繁中](windows-iis/CVE-2026-32202.zh-TW.md) / [EN](windows-iis/CVE-2026-32202.en.md) |
+| GHSA-5jj9-3vg7-7785（AsyncAPI npm 遭植入 Miasma RAT，尚無 CVE） | frontend-vue | — | 待確認 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-5jj9-3vg7-7785.zh-TW.md) / [EN](frontend-vue/GHSA-5jj9-3vg7-7785.en.md) |
+| CVE-2025-54313（eslint-config-prettier npm 遭植入（Windows 惡意程式）） | frontend-vue | 7.5 | 2025-07-19 | KEV / 已利用 | [繁中](frontend-vue/CVE-2025-54313.zh-TW.md) / [EN](frontend-vue/CVE-2025-54313.en.md) |
+| CVE-2026-101894（decompress 經符號連結鏈的路徑穿越） | frontend-vue | 9.1 | 2026-09-29 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-101894.zh-TW.md) / [EN](frontend-vue/CVE-2026-101894.en.md) |
+| CVE-2026-100721（vm2 NodeVM 自訂 resolver 沙箱逃逸） | frontend-vue | 9.5 | 2026-09-27 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-100721.zh-TW.md) / [EN](frontend-vue/CVE-2026-100721.en.md) |
+| CVE-2026-103922（Capacitor 遠端內容以 App 來源載入） | frontend-vue | 9.3 | 2026-10-02 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-103922.zh-TW.md) / [EN](frontend-vue/CVE-2026-103922.en.md) |
+| CVE-2026-114139（@sentry/nextjs tunnelRoute 繞過 middleware） | frontend-vue | 9.1 | 2026-10-22 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114139.zh-TW.md) / [EN](frontend-vue/CVE-2026-114139.en.md) |
+| CVE-2026-96620（Claude Agent SDK（Python）resume 參數注入） | python | 9.2 | 2026-10-17 | —／未確認遭利用 | [繁中](python/CVE-2026-96620.zh-TW.md) / [EN](python/CVE-2026-96620.en.md) |
+| CVE-2026-114053（vLLM 由用戶端指定 code_revision 執行程式碼） | python | 9.2 | 2026-10-21 | —／未確認遭利用 | [繁中](python/CVE-2026-114053.zh-TW.md) / [EN](python/CVE-2026-114053.en.md) |
+| CVE-2026-77244（mcp-atlassian HTTP 傳輸驗證繞過） | python | 10.0 | 2026-09-23 | —／未確認遭利用 | [繁中](python/CVE-2026-77244.zh-TW.md) / [EN](python/CVE-2026-77244.en.md) |
+| CVE-2025-62593（Ray 經 Firefox／Safari DNS rebinding 遠端執行程式碼） | python | 9.4 | 2025-11-27 | KEV / 已利用 | [繁中](python/CVE-2025-62593.zh-TW.md) / [EN](python/CVE-2025-62593.en.md) |
+| CVE-2026-134019（PyTables／pandas.read_hdf 自動反序列化 HDF5 屬性 RCE） | python | 9.8 | 2026-11-25 | —／未確認遭利用 | [繁中](python/CVE-2026-134019.zh-TW.md) / [EN](python/CVE-2026-134019.en.md) |
+| CVE-2026-102989（TanStack Start server function 回應的反射型 XSS） | frontend-vue | 9.3 | 2026-10-14 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-102989.zh-TW.md) / [EN](frontend-vue/CVE-2026-102989.en.md) |
+| CVE-2026-42994（@bitwarden/cli npm 遭植入 2026.4.0） | frontend-vue | 8.8 | 2026-05-01 | — / 惡意版本已上架 | [繁中](frontend-vue/CVE-2026-42994.zh-TW.md) / [EN](frontend-vue/CVE-2026-42994.en.md) |
+| CVE-2026-39364（Vite 以 ?raw 查詢繞過 server.fs.deny，遭大規模掃描竊取雲端憑證） | frontend-vue | 8.2 | 2026-04-08 | — / 大規模掃描、未確認成功 | [繁中](frontend-vue/CVE-2026-39364.zh-TW.md) / [EN](frontend-vue/CVE-2026-39364.en.md) |
+| CVE-2026-71319（Nuxt DevTools 未驗證的 WebSocket RPC 可在開發機執行程式碼） | frontend-vue | 9.6 | 2026-08-06 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71319.zh-TW.md) / [EN](frontend-vue/CVE-2026-71319.en.md) |
+| CVE-2026-71320（Nuxt server island props 樣板注入 RCE） | frontend-vue | 8.1 | 2026-08-06 | — / VulnCheck 稱遭利用、CISA KEV 未列 | [繁中](frontend-vue/CVE-2026-71320.zh-TW.md) / [EN](frontend-vue/CVE-2026-71320.en.md) |
+| CVE-2026-71315（Nuxt 混合大小寫路徑使 route rules 失效，繞過 appMiddleware 授權） | frontend-vue | 8.2 | 2026-08-06 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-71315.zh-TW.md) / [EN](frontend-vue/CVE-2026-71315.en.md) |
+| CVE-2026-108551（openapi-typescript-codegen 經 OpenAPI 文件注入程式碼） | frontend-vue | 9.3 | 2026-10-10 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-108551.zh-TW.md) / [EN](frontend-vue/CVE-2026-108551.en.md) |
+| CVE-2021-48010（find-process 經 pid 參數命令注入） | frontend-vue | 9.3 | 2026-12-22 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2021-48010.zh-TW.md) / [EN](frontend-vue/CVE-2021-48010.en.md) |
+| CVE-2026-73061（Scriban 經 TypedObjectAccessor 任意寫入屬性） | dotnet | 9.3 | 2026-08-16 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-73061.zh-TW.md) / [EN](dotnet/CVE-2026-73061.en.md) |
+| CVE-2026-74790（Scriban 經 TemplateContext 快取繞過 MemberFilter） | dotnet | 9.3 | 2026-08-16 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-74790.zh-TW.md) / [EN](dotnet/CVE-2026-74790.en.md) |
+| CVE-2026-144304（certifi 仍信任私鑰外洩的 emSign 根憑證） | python | 9.1 | 2026-12-04 | —／未確認遭利用 | [繁中](python/CVE-2026-144304.zh-TW.md) / [EN](python/CVE-2026-144304.en.md) |
+| CVE-2026-115557（CPython ssl 新增封鎖私鑰外洩的 emSign 中繼憑證） | python | 9.4 | 2026-10-24 | —／未確認遭利用 | [繁中](python/CVE-2026-115557.zh-TW.md) / [EN](python/CVE-2026-115557.en.md) |
+| CVE-2026-133949（pip 內附 certifi 含私鑰外洩的 eMudhra 憑證） | python | 9.3 | 2026-11-21 | —／未確認遭利用 | [繁中](python/CVE-2026-133949.zh-TW.md) / [EN](python/CVE-2026-133949.en.md) |
+| CVE-2026-25592（Semantic Kernel .NET 經 SessionsPythonPlugin 任意寫檔） | dotnet | 10.0 | 2026-02-07 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-25592.zh-TW.md) / [EN](dotnet/CVE-2026-25592.en.md) |
+| CVE-2026-26030（Semantic Kernel Python 經 InMemoryVectorStore filter 執行程式碼） | python | 10.0 | 2026-02-20 | —／未確認遭利用 | [繁中](python/CVE-2026-26030.zh-TW.md) / [EN](python/CVE-2026-26030.en.md) |
+| CVE-2026-59866（Kiota 經 x-ms-kiota-info 的類別與命名空間名稱寫檔到輸出目錄外並注入程式） | dotnet | 9.3 | 2026-07-16 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59866.zh-TW.md) / [EN](dotnet/CVE-2026-59866.en.md) |
+| CVE-2026-59864（Kiota 經 x-ai-* 擴充注入 Copilot 外掛 manifest 路徑） | dotnet | 9.3 | 2026-07-16 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59864.zh-TW.md) / [EN](dotnet/CVE-2026-59864.en.md) |
+| CVE-2026-59865（Kiota 經 kiota info 顯示的 dependencyInstallCommand 命令注入） | dotnet | 9.3 | 2026-07-16 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-59865.zh-TW.md) / [EN](dotnet/CVE-2026-59865.en.md) |
+| CVE-2026-40324（Hot Chocolate GraphQL 解析器堆疊溢位 DoS） | dotnet | 9.1 | 2026-04-18 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-40324.zh-TW.md) / [EN](dotnet/CVE-2026-40324.en.md) |
+| CVE-2026-45288（Marten 全文搜尋 regConfig 參數 SQL 注入） | dotnet | 9.8 | 2026-05-29 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-45288.zh-TW.md) / [EN](dotnet/CVE-2026-45288.en.md) |
+| CVE-2026-75513（Marten LINQ 未跳脫字串 SQL 注入） | dotnet | 9.1 | 2026-09-17 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-75513.zh-TW.md) / [EN](dotnet/CVE-2026-75513.en.md) |
+| CVE-2026-160212（MySqlConnector 延後驗證 TLS 憑證可轉送登入） | dotnet | 9.1 | 2026-12-26 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160212.zh-TW.md) / [EN](dotnet/CVE-2026-160212.en.md) |
+| CVE-2023-54430（eventsource 未寫 rejectUnauthorized 時不驗證 TLS 憑證） | frontend-vue | 9.1 | 2026-12-26 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2023-54430.zh-TW.md) / [EN](frontend-vue/CVE-2023-54430.en.md) |
+| CVE-2026-152979（mcp-atlassian 經 SSE 傳輸繞過驗證） | python | 10.0 | 2026-12-16 | —／未確認遭利用 | [繁中](python/CVE-2026-152979.zh-TW.md) / [EN](python/CVE-2026-152979.en.md) |
+| CVE-2026-1207（Django GeoDjango RasterField band 參數 SQL 注入） | python | — | 2026-02-03 | —／有攻擊嘗試、未確認成功 | [繁中](python/CVE-2026-1207.zh-TW.md) / [EN](python/CVE-2026-1207.en.md) |
+| GHSA-2w6w-qxwv-qv2q（AntV／echarts-for-react npm 遭植入 Mini Shai-Hulud） | frontend-vue | — | 2026-05-19 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-2w6w-qxwv-qv2q.zh-TW.md) / [EN](frontend-vue/GHSA-2w6w-qxwv-qv2q.en.md) |
+| GHSA-pvh2-rg5g-69v7（node-ipc npm 惡意版本） | frontend-vue | — | 2026-05-29 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-pvh2-rg5g-69v7.zh-TW.md) / [EN](frontend-vue/GHSA-pvh2-rg5g-69v7.en.md) |
+| GHSA-54pg-9963-v8vg（intercom-client npm 7.0.4 遭植入） | frontend-vue | 9.3 | 2026-05-08 | — / 惡意版本已上架 | [繁中](frontend-vue/GHSA-54pg-9963-v8vg.zh-TW.md) / [EN](frontend-vue/GHSA-54pg-9963-v8vg.en.md) |
+| CVE-2026-44484（PyTorch Lightning PyPI 2.6.2 與 2.6.3 遭植入） | python | 9.3 | 2026-05-14 | — / 惡意版本已上架 | [繁中](python/CVE-2026-44484.zh-TW.md) / [EN](python/CVE-2026-44484.en.md) |
+| CVE-2026-45758（guardrails-ai 0.10.1 PyPI 惡意版本） | python | 9.6 | 2026-06-06 | — / 惡意版本已上架 | [繁中](python/CVE-2026-45758.zh-TW.md) / [EN](python/CVE-2026-45758.en.md) |
+| GHSA-p5vf-pjf5-ggj3（@nuxt/image 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | 2026-10-30 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-p5vf-pjf5-ggj3.zh-TW.md) / [EN](frontend-vue/GHSA-p5vf-pjf5-ggj3.en.md) |
+| GHSA-qf89-6xm4-66wm（ipx 圖片路由可被特製圖片弄當或執行程式碼） | frontend-vue | 8.1 | 2026-10-30 | —／未確認遭利用 | [繁中](frontend-vue/GHSA-qf89-6xm4-66wm.zh-TW.md) / [EN](frontend-vue/GHSA-qf89-6xm4-66wm.en.md) |
+| CVE-2026-114111（sharp 內附 librsvg 記憶體漏洞可能導致執行程式碼） | frontend-vue | 8.9 | 2026-10-21 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-114111.zh-TW.md) / [EN](frontend-vue/CVE-2026-114111.en.md) |
+| CVE-2026-134316（@better-auth/electron 外洩伺服器 auth secret） | frontend-vue | 8.6 | 2026-11-22 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-134316.zh-TW.md) / [EN](frontend-vue/CVE-2026-134316.en.md) |
+| CVE-2026-53512（better-auth oidcProvider 與 mcp 外掛可重放 refresh token） | frontend-vue | 9.1 | 2026-07-16 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53512.zh-TW.md) / [EN](frontend-vue/CVE-2026-53512.en.md) |
+| CVE-2026-53513（@better-auth/sso 未驗證 OIDC 端點造成 SSRF） | frontend-vue | 9.6 | 2026-07-16 | —／未確認遭利用 | [繁中](frontend-vue/CVE-2026-53513.zh-TW.md) / [EN](frontend-vue/CVE-2026-53513.en.md) |
+| CVE-2026-160657（Papercut SMTP 規則 API 免登入執行程式） | dotnet | 9.3 | 2026-12-28 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160657.zh-TW.md) / [EN](dotnet/CVE-2026-160657.en.md) |
+| CVE-2026-160694（ITfoxtec.Identity.Saml2 HTTP-Redirect 簽章驗證繞過） | dotnet | 9.1 | 2026-12-28 | —／未確認遭利用 | [繁中](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md) |
+| CVE-2026-41089（Windows Netlogon 遠端執行程式碼） | windows-iis | 9.8 | 2026-05-13 | 說法不一（比利時 CCB 稱遭利用；微軟稱無證據） | [繁中](windows-iis/CVE-2026-41089.zh-TW.md) / [EN](windows-iis/CVE-2026-41089.en.md) |
+| CVE-2026-47291（HTTP.sys 遠端執行程式碼，IIS 核心元件） | windows-iis | 9.8 | 2026-06-10 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-47291.zh-TW.md) / [EN](windows-iis/CVE-2026-47291.en.md) |
+| CVE-2026-45657（Windows 核心遠端執行程式碼） | windows-iis | 9.8 | 2026-06-10 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-45657.zh-TW.md) / [EN](windows-iis/CVE-2026-45657.en.md) |
+| CVE-2026-56188（Windows Server 網路驅動程式遠端執行程式碼） | windows-iis | 9.8 | 2026-07-15 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-56188.zh-TW.md) / [EN](windows-iis/CVE-2026-56188.en.md) |
+| CVE-2026-56190（遠端桌面通訊協定 RDP 遠端執行程式碼） | windows-iis | 9.8 | 2026-07-15 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-56190.zh-TW.md) / [EN](windows-iis/CVE-2026-56190.en.md) |
+| CVE-2026-62878（Windows DNS Server 遠端執行程式碼） | windows-iis | 9.8 | 2026-08-12 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-62878.zh-TW.md) / [EN](windows-iis/CVE-2026-62878.en.md) |
+| CVE-2026-41096（Windows DNS Client 遠端執行程式碼） | windows-iis | 9.8 | 2026-05-13 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
+| CVE-2026-145672（LiteLLM Enterprise Proxy 免登入讀取檔案） | python | 10.0 | 2026-12-06 | 有人回報（VulnCheck KEV）；不在 CISA KEV | [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
+| CVE-2026-126983（Windows SMB 簽章偽造，ADV260003） | windows-iis | 7.4 | 2026-12-11 | 說法不一（義大利 ACN 稱遭利用；微軟 12-23 稱未見） | [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
 
 ## 全部索引（共 306 項）
 
@@ -301,7 +301,7 @@
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 - CVE-2026-150675（P0-if-better-auth-electron-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md)
-- GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE；P0-if-nu-html-checker-run-as-service，CVSS 9.8） — [繁中](frontend-vue/GHSA-h42g-x9f9-rgvr.zh-TW.md) / [EN](frontend-vue/GHSA-h42g-x9f9-rgvr.en.md)
+- GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE；P0-if-nu-html-checker-run-as-service，CVSS 9.8） — [繁中](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md)
 - CVE-2026-106102（P0-if-quasar-ssr-usemeta-with-user-content，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md)
 - CVE-2026-106446（P0-if-handlebars-compiles-untrusted-ast，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md)
 - CVE-2026-106445（P0-if-handlebars-renders-untrusted-templates，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md)
