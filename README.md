@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 159 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity starting with P0; 160 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -186,8 +186,9 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 | CVE-2026-41096 (Windows DNS Client remote code execution) | windows-iis | 9.8 | 2026-05-13 | — / not confirmed exploited | [ZH](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
 | CVE-2026-145672 (LiteLLM unauthenticated file read on Enterprise proxy) | python | 10.0 | 2026-12-06 | Reported (VulnCheck KEV); not in CISA KEV | [ZH](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
 | CVE-2026-126983 (Windows SMB signing forgery, ADV260003) | windows-iis | 7.4 | 2026-12-11 | Disputed (Italy's ACN says exploited; Microsoft said not, 12-23) | [ZH](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
+| CVE-2026-139877 (mysql2 SQL injection via placeholder escaping under NO_BACKSLASH_ESCAPES) | frontend-vue | 9.1 | 2026-12-01 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
 
-## Full index (306 items)
+## Full index (316 items)
 
 ### dotnet
 
@@ -394,6 +395,16 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-160626（high，CVSS 8.3）— [ZH](frontend-vue/CVE-2026-160626.zh-TW.md) / [EN](frontend-vue/CVE-2026-160626.en.md)
 - GHSA-hh7j-5m3j-23pf（@ethersphere/bee-js npm package compromised, 13.3.0; high）— [ZH](frontend-vue/GHSA-hh7j-5m3j-23pf.zh-TW.md) / [EN](frontend-vue/GHSA-hh7j-5m3j-23pf.en.md)
 - CVE-2026-160574（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-160574.zh-TW.md) / [EN](frontend-vue/CVE-2026-160574.en.md)
+- CVE-2026-139877（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when MySQL runs with NO_BACKSLASH_ESCAPES)，CVSS 9.1）— [ZH](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md)
+- CVE-2026-161164（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161164.zh-TW.md) / [EN](frontend-vue/CVE-2026-161164.en.md)
+- CVE-2026-159117（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-159117.zh-TW.md) / [EN](frontend-vue/CVE-2026-159117.en.md)
+- CVE-2026-161320（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161320.zh-TW.md) / [EN](frontend-vue/CVE-2026-161320.en.md)
+- CVE-2026-161304（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-161304.zh-TW.md) / [EN](frontend-vue/CVE-2026-161304.en.md)
+- CVE-2026-161291（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-161291.zh-TW.md) / [EN](frontend-vue/CVE-2026-161291.en.md)
+- CVE-2026-161292（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-161292.zh-TW.md) / [EN](frontend-vue/CVE-2026-161292.en.md)
+- CVE-2026-95856（high，CVSS 9.5）— [ZH](frontend-vue/CVE-2026-95856.zh-TW.md) / [EN](frontend-vue/CVE-2026-95856.en.md)
+- CVE-2026-95855（high，CVSS 9.0）— [ZH](frontend-vue/CVE-2026-95855.zh-TW.md) / [EN](frontend-vue/CVE-2026-95855.en.md)
+- CVE-2026-95858（high，CVSS 9.0）— [ZH](frontend-vue/CVE-2026-95858.zh-TW.md) / [EN](frontend-vue/CVE-2026-95858.en.md)
 
 ### python
 

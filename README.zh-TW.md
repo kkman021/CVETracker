@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 159 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 160 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -186,8 +186,9 @@
 | CVE-2026-41096（Windows DNS Client 遠端執行程式碼） | windows-iis | 9.8 | 2026-05-13 | —／未確認遭利用 | [繁中](windows-iis/CVE-2026-41096.zh-TW.md) / [EN](windows-iis/CVE-2026-41096.en.md) |
 | CVE-2026-145672（LiteLLM Enterprise Proxy 免登入讀取檔案） | python | 10.0 | 2026-12-06 | 有人回報（VulnCheck KEV）；不在 CISA KEV | [繁中](python/CVE-2026-145672.zh-TW.md) / [EN](python/CVE-2026-145672.en.md) |
 | CVE-2026-126983（Windows SMB 簽章偽造，ADV260003） | windows-iis | 7.4 | 2026-12-11 | 說法不一（義大利 ACN 稱遭利用；微軟 12-23 稱未見） | [繁中](windows-iis/CVE-2026-126983.zh-TW.md) / [EN](windows-iis/CVE-2026-126983.en.md) |
+| CVE-2026-139877（mysql2 在 NO_BACKSLASH_ESCAPES 下經佔位符跳脫導致 SQL injection） | frontend-vue | 9.1 | 2026-12-01 | —／有公開 PoC（SSVC poc）；未見利用 | [繁中](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md) |
 
-## 全部索引（共 306 項）
+## 全部索引（共 316 項）
 
 ### dotnet
 
@@ -394,6 +395,16 @@
 - CVE-2026-160626（high，CVSS 8.3）— [繁中](frontend-vue/CVE-2026-160626.zh-TW.md) / [EN](frontend-vue/CVE-2026-160626.en.md)
 - GHSA-hh7j-5m3j-23pf（@ethersphere/bee-js npm 套件遭植入，13.3.0; high）— [繁中](frontend-vue/GHSA-hh7j-5m3j-23pf.zh-TW.md) / [EN](frontend-vue/GHSA-hh7j-5m3j-23pf.en.md)
 - CVE-2026-160574（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-160574.zh-TW.md) / [EN](frontend-vue/CVE-2026-160574.en.md)
+- CVE-2026-139877（P0 (CVSS ≥ 9.0, unauthenticated, popular npm package; relevant only when MySQL runs with NO_BACKSLASH_ESCAPES)，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-139877.zh-TW.md) / [EN](frontend-vue/CVE-2026-139877.en.md)
+- CVE-2026-161164（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161164.zh-TW.md) / [EN](frontend-vue/CVE-2026-161164.en.md)
+- CVE-2026-159117（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-159117.zh-TW.md) / [EN](frontend-vue/CVE-2026-159117.en.md)
+- CVE-2026-161320（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161320.zh-TW.md) / [EN](frontend-vue/CVE-2026-161320.en.md)
+- CVE-2026-161304（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-161304.zh-TW.md) / [EN](frontend-vue/CVE-2026-161304.en.md)
+- CVE-2026-161291（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-161291.zh-TW.md) / [EN](frontend-vue/CVE-2026-161291.en.md)
+- CVE-2026-161292（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-161292.zh-TW.md) / [EN](frontend-vue/CVE-2026-161292.en.md)
+- CVE-2026-95856（high，CVSS 9.5）— [繁中](frontend-vue/CVE-2026-95856.zh-TW.md) / [EN](frontend-vue/CVE-2026-95856.en.md)
+- CVE-2026-95855（high，CVSS 9.0）— [繁中](frontend-vue/CVE-2026-95855.zh-TW.md) / [EN](frontend-vue/CVE-2026-95855.en.md)
+- CVE-2026-95858（high，CVSS 9.0）— [繁中](frontend-vue/CVE-2026-95858.zh-TW.md) / [EN](frontend-vue/CVE-2026-95858.en.md)
 
 ### python
 
