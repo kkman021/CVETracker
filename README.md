@@ -190,7 +190,7 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 | CVE-2026-59873 (node-tar: decompression and parse DoS via unlimited input) | frontend-vue | 9.2 | 2026-07-08 | — / PoC public (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-59873.zh-TW.md) / [EN](frontend-vue/CVE-2026-59873.en.md) |
 | CVE-2026-69240 (Sequelize SQL injection in the Oracle dialect) | frontend-vue | 9.8 | 2026-08-04 | — / PoC (SSVC poc); not exploited | [ZH](frontend-vue/CVE-2026-69240.zh-TW.md) / [EN](frontend-vue/CVE-2026-69240.en.md) |
 
-## Full index (330 items)
+## Full index (340 items)
 
 ### dotnet
 
@@ -278,6 +278,16 @@ As of 2026-12-29 (first recorded from 2026-11-29 to 2026-12-29, severity startin
 - CVE-2026-160694（P0-if-itfoxtec-saml2-acs-accepts-get，CVSS 9.1）— [ZH](dotnet/CVE-2026-160694.zh-TW.md) / [EN](dotnet/CVE-2026-160694.en.md)
 - CVE-2026-160857（high，CVSS 7.3）— [ZH](dotnet/CVE-2026-160857.zh-TW.md) / [EN](dotnet/CVE-2026-160857.en.md)
 - CVE-2026-161359（high (the earlier fix 8.1.1 for CVE-2026-160657 is still affected)，CVSS 8.7）— [ZH](dotnet/CVE-2026-161359.zh-TW.md) / [EN](dotnet/CVE-2026-161359.en.md)
+- CVE-2026-142198（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-142198.zh-TW.md) / [EN](dotnet/CVE-2026-142198.en.md)
+- CVE-2026-142199（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [ZH](dotnet/CVE-2026-142199.zh-TW.md) / [EN](dotnet/CVE-2026-142199.en.md)
+- CVE-2026-138702（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-138702.zh-TW.md) / [EN](dotnet/CVE-2026-138702.en.md)
+- CVE-2026-138703（high，CVSS 7.5）— [ZH](dotnet/CVE-2026-138703.zh-TW.md) / [EN](dotnet/CVE-2026-138703.en.md)
+- CVE-2026-150677（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-150677.zh-TW.md) / [EN](dotnet/CVE-2026-150677.en.md)
+- CVE-2026-137508（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-137508.zh-TW.md) / [EN](dotnet/CVE-2026-137508.en.md)
+- CVE-2026-137509（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-137509.zh-TW.md) / [EN](dotnet/CVE-2026-137509.en.md)
+- CVE-2026-137510（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-137510.zh-TW.md) / [EN](dotnet/CVE-2026-137510.en.md)
+- CVE-2026-137511（high，CVSS 7.6）— [ZH](dotnet/CVE-2026-137511.zh-TW.md) / [EN](dotnet/CVE-2026-137511.en.md)
+- CVE-2026-137512（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-137512.zh-TW.md) / [EN](dotnet/CVE-2026-137512.en.md)
 
 ### azure
 
