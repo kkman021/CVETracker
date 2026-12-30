@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity starting with P0; 171 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity starting with P0; 177 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -198,8 +198,14 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 | CVE-2026-72987 (Windows DNS remote code execution) | windows-iis | 8.1 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-72987.zh-TW.md) / [EN](windows-iis/CVE-2026-72987.en.md) |
 | CVE-2026-162148 (needle: shared agent keeps disabled certificate checks for later hosts) | frontend-vue | 9.1 | 2026-12-30 | — / not exploited | [ZH](frontend-vue/CVE-2026-162148.zh-TW.md) / [EN](frontend-vue/CVE-2026-162148.en.md) |
 | CVE-2026-162050 (dj-rest-auth: TOTP codes can be reused) | python | 9.1 | 2026-12-30 | — / not exploited (SSVC none) | [ZH](python/CVE-2026-162050.zh-TW.md) / [EN](python/CVE-2026-162050.en.md) |
+| CVE-2026-85394 (python-jose: DER public key accepted as HMAC secret allows forged JWTs) | python | 9.3 | 2026-09-04 | — / not exploited (SSVC none) | [ZH](python/CVE-2026-85394.zh-TW.md) / [EN](python/CVE-2026-85394.en.md) |
+| CVE-2026-120459 (python-jose: empty HMAC key allows forged JWTs) | python | 9.1 | 2026-11-02 | — / PoC in issue #398; not exploited | [ZH](python/CVE-2026-120459.zh-TW.md) / [EN](python/CVE-2026-120459.en.md) |
+| CVE-2026-73010 (Windows Failover Cluster remote code execution) | windows-iis | 9.8 | 2026-09-09 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-73010.zh-TW.md) / [EN](windows-iis/CVE-2026-73010.en.md) |
+| CVE-2026-56159 (DHCP Server remote code execution) | windows-iis | 9.8 | 2026-07-15 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-56159.zh-TW.md) / [EN](windows-iis/CVE-2026-56159.en.md) |
+| CVE-2026-50518 (DHCP Server remote code execution) | windows-iis | 9.8 | 2026-07-15 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-50518.zh-TW.md) / [EN](windows-iis/CVE-2026-50518.en.md) |
+| CVE-2026-62893 (Windows Deployment Services TFTP Server remote code execution) | windows-iis | 9.8 | 2026-08-12 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-62893.zh-TW.md) / [EN](windows-iis/CVE-2026-62893.en.md) |
 
-## Full index (388 items)
+## Full index (405 items)
 
 ### dotnet
 
@@ -466,6 +472,8 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-161286（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161286.zh-TW.md) / [EN](frontend-vue/CVE-2026-161286.en.md)
 - CVE-2026-161287（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-161287.zh-TW.md) / [EN](frontend-vue/CVE-2026-161287.en.md)
 - CVE-2026-162118（high，CVSS 7.0）— [ZH](frontend-vue/CVE-2026-162118.zh-TW.md) / [EN](frontend-vue/CVE-2026-162118.en.md)
+- CVE-2026-162103（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-162103.zh-TW.md) / [EN](frontend-vue/CVE-2026-162103.en.md)
+- CVE-2026-159083（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-159083.zh-TW.md) / [EN](frontend-vue/CVE-2026-159083.en.md)
 
 ### python
 
@@ -552,6 +560,15 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-162157（high，CVSS 8.5）— [ZH](python/CVE-2026-162157.zh-TW.md) / [EN](python/CVE-2026-162157.en.md)
 - CVE-2026-162158（high，CVSS 8.5）— [ZH](python/CVE-2026-162158.zh-TW.md) / [EN](python/CVE-2026-162158.en.md)
 - CVE-2026-162076（high (scores 9.2, but niche and the attacker must control or intercept the model server; moves to P0 if the team uses Rasa)，CVSS 9.2）— [ZH](python/CVE-2026-162076.zh-TW.md) / [EN](python/CVE-2026-162076.en.md)
+- CVE-2026-149385（high (CISA ADP rates it 9.1, but Apache rates it low and the attacker must be able to create objects in the source bucket; moves to P0 if the team uses Airflow)，CVSS 9.1）— [ZH](python/CVE-2026-149385.zh-TW.md) / [EN](python/CVE-2026-149385.en.md)
+- CVE-2026-146869（high (CISA ADP rates it 9.1, but Apache rates it low and the attacker must run a task on a Celery worker; moves to P0 if the team uses Airflow)，CVSS 9.1）— [ZH](python/CVE-2026-146869.zh-TW.md) / [EN](python/CVE-2026-146869.en.md)
+- CVE-2026-146890（high (CISA ADP rates it 9.8, but Apache rates it moderate and the attacker must be allowed to edit a Kafka connection; moves to P0 if the team uses Airflow)，CVSS 9.8）— [ZH](python/CVE-2026-146890.zh-TW.md) / [EN](python/CVE-2026-146890.en.md)
+- CVE-2026-114136（high，CVSS 7.5）— [ZH](python/CVE-2026-114136.zh-TW.md) / [EN](python/CVE-2026-114136.en.md)
+- CVE-2026-114138（high，CVSS 7.5）— [ZH](python/CVE-2026-114138.zh-TW.md) / [EN](python/CVE-2026-114138.en.md)
+- CVE-2026-114137（high，CVSS 7.4）— [ZH](python/CVE-2026-114137.zh-TW.md) / [EN](python/CVE-2026-114137.en.md)
+- CVE-2026-114134（high，CVSS 8.7）— [ZH](python/CVE-2026-114134.zh-TW.md) / [EN](python/CVE-2026-114134.en.md)
+- CVE-2026-85394（P0 (CVSS ≥ 9.0, unauthenticated authentication bypass, popular PyPI package, no fix; relevant only when algorithms are not restricted and a DER public key is the verification key)，CVSS 9.3）— [ZH](python/CVE-2026-85394.zh-TW.md) / [EN](python/CVE-2026-85394.en.md)
+- CVE-2026-120459（P0 (CVSS ≥ 9.0, unauthenticated authentication bypass, popular PyPI package, no fix; relevant only when the HMAC verification key ends up empty)，CVSS 9.1）— [ZH](python/CVE-2026-120459.zh-TW.md) / [EN](python/CVE-2026-120459.en.md)
 
 ### cloudflare
 
@@ -607,3 +624,9 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-77505（P0 (unauthenticated RCE; covered by the September 2026 and later cumulative updates, same handling as CVE-2026-69730)，CVSS 8.1）— [ZH](windows-iis/CVE-2026-77505.zh-TW.md) / [EN](windows-iis/CVE-2026-77505.en.md)
 - CVE-2026-69827（P0 (unauthenticated RCE; covered by the September 2026 and later cumulative updates, same handling as CVE-2026-69730)，CVSS 8.1）— [ZH](windows-iis/CVE-2026-69827.zh-TW.md) / [EN](windows-iis/CVE-2026-69827.en.md)
 - CVE-2026-72987（P0 (unauthenticated RCE; covered by the September 2026 and later cumulative updates, same handling as CVE-2026-69730)，CVSS 8.1）— [ZH](windows-iis/CVE-2026-72987.zh-TW.md) / [EN](windows-iis/CVE-2026-72987.en.md)
+- CVE-2026-73010（P0 (CVSS ≥ 9.0, unauthenticated RCE; relevant only on servers with this role; covered by later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-73010.zh-TW.md) / [EN](windows-iis/CVE-2026-73010.en.md)
+- CVE-2026-56159（P0 (CVSS ≥ 9.0, unauthenticated RCE; relevant only on servers with this role; covered by later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-56159.zh-TW.md) / [EN](windows-iis/CVE-2026-56159.en.md)
+- CVE-2026-50518（P0 (CVSS ≥ 9.0, unauthenticated RCE; relevant only on servers with this role; covered by later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-50518.zh-TW.md) / [EN](windows-iis/CVE-2026-50518.en.md)
+- CVE-2026-62893（P0 (CVSS ≥ 9.0, unauthenticated RCE; relevant only on servers with this role; covered by later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62893.zh-TW.md) / [EN](windows-iis/CVE-2026-62893.en.md)
+- CVE-2026-69676（high (needs an authorized attacker; covered by the September 2026 and later cumulative updates)，CVSS 8.8）— [ZH](windows-iis/CVE-2026-69676.zh-TW.md) / [EN](windows-iis/CVE-2026-69676.en.md)
+- CVE-2026-47288（high (needs an authorized attacker on an adjacent network; covered by the June 2026 and later cumulative updates)，CVSS 7.1）— [ZH](windows-iis/CVE-2026-47288.zh-TW.md) / [EN](windows-iis/CVE-2026-47288.en.md)
