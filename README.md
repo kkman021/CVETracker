@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity starting with P0; 177 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity starting with P0; 180 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -204,8 +204,11 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 | CVE-2026-56159 (DHCP Server remote code execution) | windows-iis | 9.8 | 2026-07-15 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-56159.zh-TW.md) / [EN](windows-iis/CVE-2026-56159.en.md) |
 | CVE-2026-50518 (DHCP Server remote code execution) | windows-iis | 9.8 | 2026-07-15 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-50518.zh-TW.md) / [EN](windows-iis/CVE-2026-50518.en.md) |
 | CVE-2026-62893 (Windows Deployment Services TFTP Server remote code execution) | windows-iis | 9.8 | 2026-08-12 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-62893.zh-TW.md) / [EN](windows-iis/CVE-2026-62893.en.md) |
+| CVE-2026-44815 (Windows DHCP Client elevation of privilege over the network) | windows-iis | 9.8 | 2026-06-10 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-44815.zh-TW.md) / [EN](windows-iis/CVE-2026-44815.en.md) |
+| CVE-2026-42904 (Windows TCP/IP elevation of privilege from an adjacent network) | windows-iis | 9.6 | 2026-06-10 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-42904.zh-TW.md) / [EN](windows-iis/CVE-2026-42904.en.md) |
+| CVE-2026-57092 (Windows VMSwitch elevation of privilege) | windows-iis | 9.9 | 2026-07-15 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-57092.zh-TW.md) / [EN](windows-iis/CVE-2026-57092.en.md) |
 
-## Full index (405 items)
+## Full index (408 items)
 
 ### dotnet
 
@@ -630,3 +633,6 @@ No items yet; see [cloudflare/README.md](cloudflare/README.md).
 - CVE-2026-62893（P0 (CVSS ≥ 9.0, unauthenticated RCE; relevant only on servers with this role; covered by later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-62893.zh-TW.md) / [EN](windows-iis/CVE-2026-62893.en.md)
 - CVE-2026-69676（high (needs an authorized attacker; covered by the September 2026 and later cumulative updates)，CVSS 8.8）— [ZH](windows-iis/CVE-2026-69676.zh-TW.md) / [EN](windows-iis/CVE-2026-69676.en.md)
 - CVE-2026-47288（high (needs an authorized attacker on an adjacent network; covered by the June 2026 and later cumulative updates)，CVSS 7.1）— [ZH](windows-iis/CVE-2026-47288.zh-TW.md) / [EN](windows-iis/CVE-2026-47288.en.md)
+- CVE-2026-44815（P0 (CVSS ≥ 9.0; covered by later cumulative updates)，CVSS 9.8）— [ZH](windows-iis/CVE-2026-44815.zh-TW.md) / [EN](windows-iis/CVE-2026-44815.en.md)
+- CVE-2026-42904（P0 (CVSS ≥ 9.0; covered by later cumulative updates)，CVSS 9.6）— [ZH](windows-iis/CVE-2026-42904.zh-TW.md) / [EN](windows-iis/CVE-2026-42904.en.md)
+- CVE-2026-57092（P0 (CVSS ≥ 9.0; covered by later cumulative updates)，CVSS 9.9）— [ZH](windows-iis/CVE-2026-57092.zh-TW.md) / [EN](windows-iis/CVE-2026-57092.en.md)

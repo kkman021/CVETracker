@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-30（涵蓋 2026-11-30 至 2026-12-30 首次記錄、severity 以 P0 開頭者，共 177 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2026-12-30（涵蓋 2026-11-30 至 2026-12-30 首次記錄、severity 以 P0 開頭者，共 180 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -204,8 +204,11 @@
 | CVE-2026-56159（DHCP Server 遠端執行程式碼） | windows-iis | 9.8 | 2026-07-15 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-56159.zh-TW.md) / [EN](windows-iis/CVE-2026-56159.en.md) |
 | CVE-2026-50518（DHCP Server 遠端執行程式碼） | windows-iis | 9.8 | 2026-07-15 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-50518.zh-TW.md) / [EN](windows-iis/CVE-2026-50518.en.md) |
 | CVE-2026-62893（Windows 部署服務 TFTP 伺服器遠端執行程式碼） | windows-iis | 9.8 | 2026-08-12 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-62893.zh-TW.md) / [EN](windows-iis/CVE-2026-62893.en.md) |
+| CVE-2026-44815（Windows DHCP 用戶端經網路提權） | windows-iis | 9.8 | 2026-06-10 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-44815.zh-TW.md) / [EN](windows-iis/CVE-2026-44815.en.md) |
+| CVE-2026-42904（Windows TCP/IP 從相鄰網路提權） | windows-iis | 9.6 | 2026-06-10 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-42904.zh-TW.md) / [EN](windows-iis/CVE-2026-42904.en.md) |
+| CVE-2026-57092（Windows VMSwitch 提權） | windows-iis | 9.9 | 2026-07-15 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-57092.zh-TW.md) / [EN](windows-iis/CVE-2026-57092.en.md) |
 
-## 全部索引（共 405 項）
+## 全部索引（共 408 項）
 
 ### dotnet
 
@@ -630,3 +633,6 @@
 - CVE-2026-62893（P0 (CVSS ≥ 9.0, unauthenticated RCE; relevant only on servers with this role; covered by later cumulative updates)，CVSS 9.8）— [繁中](windows-iis/CVE-2026-62893.zh-TW.md) / [EN](windows-iis/CVE-2026-62893.en.md)
 - CVE-2026-69676（high (needs an authorized attacker; covered by the September 2026 and later cumulative updates)，CVSS 8.8）— [繁中](windows-iis/CVE-2026-69676.zh-TW.md) / [EN](windows-iis/CVE-2026-69676.en.md)
 - CVE-2026-47288（high (needs an authorized attacker on an adjacent network; covered by the June 2026 and later cumulative updates)，CVSS 7.1）— [繁中](windows-iis/CVE-2026-47288.zh-TW.md) / [EN](windows-iis/CVE-2026-47288.en.md)
+- CVE-2026-44815（P0 (CVSS ≥ 9.0; covered by later cumulative updates)，CVSS 9.8）— [繁中](windows-iis/CVE-2026-44815.zh-TW.md) / [EN](windows-iis/CVE-2026-44815.en.md)
+- CVE-2026-42904（P0 (CVSS ≥ 9.0; covered by later cumulative updates)，CVSS 9.6）— [繁中](windows-iis/CVE-2026-42904.zh-TW.md) / [EN](windows-iis/CVE-2026-42904.en.md)
+- CVE-2026-57092（P0 (CVSS ≥ 9.0; covered by later cumulative updates)，CVSS 9.9）— [繁中](windows-iis/CVE-2026-57092.zh-TW.md) / [EN](windows-iis/CVE-2026-57092.en.md)
