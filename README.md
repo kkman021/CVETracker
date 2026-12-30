@@ -199,7 +199,7 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 | CVE-2026-162148 (needle: shared agent keeps disabled certificate checks for later hosts) | frontend-vue | 9.1 | 2026-12-30 | — / not exploited | [ZH](frontend-vue/CVE-2026-162148.zh-TW.md) / [EN](frontend-vue/CVE-2026-162148.en.md) |
 | CVE-2026-162050 (dj-rest-auth: TOTP codes can be reused) | python | 9.1 | 2026-12-30 | — / not exploited (SSVC none) | [ZH](python/CVE-2026-162050.zh-TW.md) / [EN](python/CVE-2026-162050.en.md) |
 
-## Full index (384 items)
+## Full index (388 items)
 
 ### dotnet
 
@@ -462,6 +462,10 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-161288（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161288.zh-TW.md) / [EN](frontend-vue/CVE-2026-161288.en.md)
 - CVE-2026-161290（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161290.zh-TW.md) / [EN](frontend-vue/CVE-2026-161290.en.md)
 - CVE-2026-161318（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161318.zh-TW.md) / [EN](frontend-vue/CVE-2026-161318.en.md)
+- CVE-2026-161284（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161284.zh-TW.md) / [EN](frontend-vue/CVE-2026-161284.en.md)
+- CVE-2026-161286（high，CVSS 7.4）— [ZH](frontend-vue/CVE-2026-161286.zh-TW.md) / [EN](frontend-vue/CVE-2026-161286.en.md)
+- CVE-2026-161287（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-161287.zh-TW.md) / [EN](frontend-vue/CVE-2026-161287.en.md)
+- CVE-2026-162118（high，CVSS 7.0）— [ZH](frontend-vue/CVE-2026-162118.zh-TW.md) / [EN](frontend-vue/CVE-2026-162118.en.md)
 
 ### python
 

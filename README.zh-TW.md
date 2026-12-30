@@ -199,7 +199,7 @@
 | CVE-2026-162148（needle：共用 agent 保留已關閉的憑證檢查給之後的主機） | frontend-vue | 9.1 | 2026-12-30 | —／未見利用 | [繁中](frontend-vue/CVE-2026-162148.zh-TW.md) / [EN](frontend-vue/CVE-2026-162148.en.md) |
 | CVE-2026-162050（dj-rest-auth：TOTP 驗證碼可重複使用） | python | 9.1 | 2026-12-30 | —／未遭利用（SSVC none） | [繁中](python/CVE-2026-162050.zh-TW.md) / [EN](python/CVE-2026-162050.en.md) |
 
-## 全部索引（共 384 項）
+## 全部索引（共 388 項）
 
 ### dotnet
 
@@ -462,6 +462,10 @@
 - CVE-2026-161288（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161288.zh-TW.md) / [EN](frontend-vue/CVE-2026-161288.en.md)
 - CVE-2026-161290（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161290.zh-TW.md) / [EN](frontend-vue/CVE-2026-161290.en.md)
 - CVE-2026-161318（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161318.zh-TW.md) / [EN](frontend-vue/CVE-2026-161318.en.md)
+- CVE-2026-161284（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161284.zh-TW.md) / [EN](frontend-vue/CVE-2026-161284.en.md)
+- CVE-2026-161286（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161286.zh-TW.md) / [EN](frontend-vue/CVE-2026-161286.en.md)
+- CVE-2026-161287（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-161287.zh-TW.md) / [EN](frontend-vue/CVE-2026-161287.en.md)
+- CVE-2026-162118（high，CVSS 7.0）— [繁中](frontend-vue/CVE-2026-162118.zh-TW.md) / [EN](frontend-vue/CVE-2026-162118.en.md)
 
 ### python
 
