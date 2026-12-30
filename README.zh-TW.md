@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-29（涵蓋 2026-11-29 至 2026-12-29 首次記錄、severity 以 P0 開頭者，共 169 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2026-12-30（涵蓋 2026-11-30 至 2026-12-30 首次記錄、severity 以 P0 開頭者，共 171 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -51,7 +51,7 @@
 | CVE-2026-40217（LiteLLM Proxy guardrail 沙箱逃逸） | python | 8.8 | 2026-04-10 | KEV / 已利用 | [繁中](python/CVE-2026-40217.zh-TW.md) / [EN](python/CVE-2026-40217.en.md) |
 | GHSA-3qrm-jmpj-x547（pymilvus 3.0.6 PyPI 供應鏈攻擊，尚無 CVE） | python | — | 2026-12-22 | — / 惡意版本確實上架；竊取程式有錯誤，未確認外洩 | [繁中](python/GHSA-3qrm-jmpj-x547.zh-TW.md) / [EN](python/GHSA-3qrm-jmpj-x547.en.md) |
 | GHSA-764m-3ppc-5m73（Microsoft agent-framework 1.26.1／1.26.2 PyPI 供應鏈攻擊，無 CVE） | python | — | 2026-11-18 | — / 惡意版本確實上架；憑證外洩僅二手報導 | [繁中](python/GHSA-764m-3ppc-5m73.zh-TW.md) / [EN](python/GHSA-764m-3ppc-5m73.en.md) |
-| GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE） | frontend-vue | 9.8 | 2026-12-29 | — / 已利用（W3C 遭入侵） | [繁中](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md) |
+| CVE-2026-161211（Nu Html Checker／vnu-jar 遠端執行，GHSA-h42g-x9f9-rgvr） | frontend-vue | 9.8 | 2026-12-29 | KEV 2026-12-29／已利用（W3C 遭入侵） | [繁中](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md) |
 | CVE-2026-149818（grpcio AsyncIO server） | python | 9.2 | 2026-12-17 | —／未確認遭利用（有人回報未驗證的公開 PoC） | [繁中](python/CVE-2026-149818.zh-TW.md) / [EN](python/CVE-2026-149818.en.md) |
 | CVE-2026-112900（Pillow EPS/Ghostscript） | python | 9.2 | 2026-10-20 | —／未確認遭利用 | [繁中](python/CVE-2026-112900.zh-TW.md) / [EN](python/CVE-2026-112900.en.md) |
 | CVE-2026-112398（Pillow FlashPix） | python | 9.2 | 2026-10-20 | —／未確認遭利用 | [繁中](python/CVE-2026-112398.zh-TW.md) / [EN](python/CVE-2026-112398.en.md) |
@@ -196,8 +196,10 @@
 | CVE-2026-77505（Windows DNS Server 遠端執行程式碼） | windows-iis | 8.1 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-77505.zh-TW.md) / [EN](windows-iis/CVE-2026-77505.en.md) |
 | CVE-2026-69827（Windows DNS Server 遠端執行程式碼（競爭條件）） | windows-iis | 8.1 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-69827.zh-TW.md) / [EN](windows-iis/CVE-2026-69827.en.md) |
 | CVE-2026-72987（Windows DNS 遠端執行程式碼） | windows-iis | 8.1 | 2026-09-09 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-72987.zh-TW.md) / [EN](windows-iis/CVE-2026-72987.en.md) |
+| CVE-2026-162148（needle：共用 agent 保留已關閉的憑證檢查給之後的主機） | frontend-vue | 9.1 | 2026-12-30 | —／未見利用 | [繁中](frontend-vue/CVE-2026-162148.zh-TW.md) / [EN](frontend-vue/CVE-2026-162148.en.md) |
+| CVE-2026-162050（dj-rest-auth：TOTP 驗證碼可重複使用） | python | 9.1 | 2026-12-30 | —／未遭利用（SSVC none） | [繁中](python/CVE-2026-162050.zh-TW.md) / [EN](python/CVE-2026-162050.en.md) |
 
-## 全部索引（共 361 項）
+## 全部索引（共 384 項）
 
 ### dotnet
 
@@ -295,6 +297,9 @@
 - CVE-2026-137510（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-137510.zh-TW.md) / [EN](dotnet/CVE-2026-137510.en.md)
 - CVE-2026-137511（high，CVSS 7.6）— [繁中](dotnet/CVE-2026-137511.zh-TW.md) / [EN](dotnet/CVE-2026-137511.en.md)
 - CVE-2026-137512（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-137512.zh-TW.md) / [EN](dotnet/CVE-2026-137512.en.md)
+- CVE-2026-160792（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-160792.zh-TW.md) / [EN](dotnet/CVE-2026-160792.en.md)
+- CVE-2026-160793（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-160793.zh-TW.md) / [EN](dotnet/CVE-2026-160793.en.md)
+- CVE-2026-160794（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-160794.zh-TW.md) / [EN](dotnet/CVE-2026-160794.en.md)
 
 ### azure
 
@@ -323,7 +328,7 @@
 - CVE-2026-150443（P0-if-tedious-or-mssql-used-with-user-controlled-column-names，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-150443.zh-TW.md) / [EN](frontend-vue/CVE-2026-150443.en.md)
 - CVE-2026-150674（P0-if-better-auth-emailotp-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150674.zh-TW.md) / [EN](frontend-vue/CVE-2026-150674.en.md)
 - CVE-2026-150675（P0-if-better-auth-electron-used，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-150675.zh-TW.md) / [EN](frontend-vue/CVE-2026-150675.en.md)
-- GHSA-h42g-x9f9-rgvr（Nu Html Checker／vnu-jar 遠端執行，無 CVE；P0-if-nu-html-checker-run-as-service，CVSS 9.8） — [繁中](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md)
+- CVE-2026-161211（Nu Html Checker／vnu-jar 遠端執行，GHSA-h42g-x9f9-rgvr；P0-if-nu-html-checker-run-as-service，CVSS 9.8） — [繁中](frontend-vue/CVE-2026-161211.zh-TW.md) / [EN](frontend-vue/CVE-2026-161211.en.md)
 - CVE-2026-106102（P0-if-quasar-ssr-usemeta-with-user-content，CVSS 10.0）— [繁中](frontend-vue/CVE-2026-106102.zh-TW.md) / [EN](frontend-vue/CVE-2026-106102.en.md)
 - CVE-2026-106446（P0-if-handlebars-compiles-untrusted-ast，CVSS 9.8）— [繁中](frontend-vue/CVE-2026-106446.zh-TW.md) / [EN](frontend-vue/CVE-2026-106446.en.md)
 - CVE-2026-106445（P0-if-handlebars-renders-untrusted-templates，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-106445.zh-TW.md) / [EN](frontend-vue/CVE-2026-106445.en.md)
@@ -443,6 +448,20 @@
 - CVE-2026-161566（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-161566.zh-TW.md) / [EN](frontend-vue/CVE-2026-161566.en.md)
 - CVE-2026-161886（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-161886.zh-TW.md) / [EN](frontend-vue/CVE-2026-161886.en.md)
 - CVE-2026-82515（high (scores 9.3 / 9.8, but a niche tool with about 1,100 weekly downloads per the scan routine; moves to P0 if the team uses it)，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-82515.zh-TW.md) / [EN](frontend-vue/CVE-2026-82515.en.md)
+- CVE-2026-162148（P0 (CVSS ≥ 9.0, popular npm package; relevant only with a shared agent where some request sets rejectUnauthorized to false, and the attacker must be able to intercept traffic)，CVSS 9.1）— [繁中](frontend-vue/CVE-2026-162148.zh-TW.md) / [EN](frontend-vue/CVE-2026-162148.en.md)
+- CVE-2026-162146（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-162146.zh-TW.md) / [EN](frontend-vue/CVE-2026-162146.en.md)
+- CVE-2026-162147（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-162147.zh-TW.md) / [EN](frontend-vue/CVE-2026-162147.en.md)
+- CVE-2026-162149（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-162149.zh-TW.md) / [EN](frontend-vue/CVE-2026-162149.en.md)
+- CVE-2026-162048（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162048.zh-TW.md) / [EN](frontend-vue/CVE-2026-162048.en.md)
+- CVE-2026-162092（high，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-162092.zh-TW.md) / [EN](frontend-vue/CVE-2026-162092.en.md)
+- CVE-2026-162110（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162110.zh-TW.md) / [EN](frontend-vue/CVE-2026-162110.en.md)
+- CVE-2026-162119（high，CVSS 7.8）— [繁中](frontend-vue/CVE-2026-162119.zh-TW.md) / [EN](frontend-vue/CVE-2026-162119.en.md)
+- CVE-2026-162142（high，CVSS 7.8）— [繁中](frontend-vue/CVE-2026-162142.zh-TW.md) / [EN](frontend-vue/CVE-2026-162142.en.md)
+- CVE-2026-162169（high，CVSS 7.8）— [繁中](frontend-vue/CVE-2026-162169.zh-TW.md) / [EN](frontend-vue/CVE-2026-162169.en.md)
+- CVE-2026-162180（high，CVSS 7.8）— [繁中](frontend-vue/CVE-2026-162180.zh-TW.md) / [EN](frontend-vue/CVE-2026-162180.en.md)
+- CVE-2026-161288（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161288.zh-TW.md) / [EN](frontend-vue/CVE-2026-161288.en.md)
+- CVE-2026-161290（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161290.zh-TW.md) / [EN](frontend-vue/CVE-2026-161290.en.md)
+- CVE-2026-161318（high，CVSS 7.4）— [繁中](frontend-vue/CVE-2026-161318.zh-TW.md) / [EN](frontend-vue/CVE-2026-161318.en.md)
 
 ### python
 
@@ -523,6 +542,12 @@
 - CVE-2026-150441（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [繁中](python/CVE-2026-150441.zh-TW.md) / [EN](python/CVE-2026-150441.en.md)
 - CVE-2026-59719（high，CVSS 8.2）— [繁中](python/CVE-2026-59719.zh-TW.md) / [EN](python/CVE-2026-59719.en.md)
 - CVE-2026-158640（high，CVSS 8.8）— [繁中](python/CVE-2026-158640.zh-TW.md) / [EN](python/CVE-2026-158640.en.md)
+- CVE-2026-162050（P0 (CVSS ≥ 9.0; relevant only when dj_rest_auth.mfa is used, and the attacker must know the password and see a code)，CVSS 9.1）— [繁中](python/CVE-2026-162050.zh-TW.md) / [EN](python/CVE-2026-162050.en.md)
+- CVE-2026-161956（high (CVSS 4.0 8.9; CVSS 3.1 rates it 6.8 medium)，CVSS 8.9）— [繁中](python/CVE-2026-161956.zh-TW.md) / [EN](python/CVE-2026-161956.en.md)
+- CVE-2026-162155（high，CVSS 8.5）— [繁中](python/CVE-2026-162155.zh-TW.md) / [EN](python/CVE-2026-162155.en.md)
+- CVE-2026-162157（high，CVSS 8.5）— [繁中](python/CVE-2026-162157.zh-TW.md) / [EN](python/CVE-2026-162157.en.md)
+- CVE-2026-162158（high，CVSS 8.5）— [繁中](python/CVE-2026-162158.zh-TW.md) / [EN](python/CVE-2026-162158.en.md)
+- CVE-2026-162076（high (scores 9.2, but niche and the attacker must control or intercept the model server; moves to P0 if the team uses Rasa)，CVSS 9.2）— [繁中](python/CVE-2026-162076.zh-TW.md) / [EN](python/CVE-2026-162076.en.md)
 
 ### cloudflare
 
