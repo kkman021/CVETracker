@@ -217,7 +217,7 @@
 | CVE-2026-3060（SGLang：編碼器分散部署反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
 | CVE-2026-3059（SGLang：多模態 ZMQ broker 反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
 
-## 全部索引（共 433 項）
+## 全部索引（共 436 項）
 
 ### dotnet
 
@@ -495,6 +495,8 @@
 - CVE-2026-162253（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162253.zh-TW.md) / [EN](frontend-vue/CVE-2026-162253.en.md)
 - CVE-2026-162278（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162278.zh-TW.md) / [EN](frontend-vue/CVE-2026-162278.en.md)
 - CVE-2026-162573（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-162573.zh-TW.md) / [EN](frontend-vue/CVE-2026-162573.en.md)
+- CVE-2026-162250（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162250.zh-TW.md) / [EN](frontend-vue/CVE-2026-162250.en.md)
+- CVE-2026-162582（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium; needs a login)，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-162582.zh-TW.md) / [EN](frontend-vue/CVE-2026-162582.en.md)
 
 ### python
 
@@ -606,6 +608,7 @@
 - CVE-2026-3060（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md)
 - CVE-2026-3059（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md)
 - CVE-2026-162588（high，CVSS 8.5）— [繁中](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
+- CVE-2026-162591（high，CVSS 8.7）— [繁中](python/CVE-2026-162591.zh-TW.md) / [EN](python/CVE-2026-162591.en.md)
 
 ### cloudflare
 
