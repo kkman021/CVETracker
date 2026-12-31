@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity starting with P0; 180 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity starting with P0; 189 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -207,8 +207,17 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 | CVE-2026-44815 (Windows DHCP Client elevation of privilege over the network) | windows-iis | 9.8 | 2026-06-10 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-44815.zh-TW.md) / [EN](windows-iis/CVE-2026-44815.en.md) |
 | CVE-2026-42904 (Windows TCP/IP elevation of privilege from an adjacent network) | windows-iis | 9.6 | 2026-06-10 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-42904.zh-TW.md) / [EN](windows-iis/CVE-2026-42904.en.md) |
 | CVE-2026-57092 (Windows VMSwitch elevation of privilege) | windows-iis | 9.9 | 2026-07-15 | — / not exploited (SSVC none) | [ZH](windows-iis/CVE-2026-57092.zh-TW.md) / [EN](windows-iis/CVE-2026-57092.en.md) |
+| CVE-2026-15978 (SGLang: model weights can be exfiltrated or tampered with) | python | 9.1 | 2026-07-31 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-15978.zh-TW.md) / [EN](python/CVE-2026-15978.en.md) |
+| CVE-2026-15969 (SGLang: SafeUnpickler bypass in /load_lora_adapter_from_tensors runs code) | python | 9.8 | 2026-07-31 | — / not exploited | [ZH](python/CVE-2026-15969.zh-TW.md) / [EN](python/CVE-2026-15969.en.md) |
+| CVE-2026-86793 (SGLang: SafeUnpickler bypass in /update_weights_from_tensor runs code) | python | 9.8 | 2026-09-11 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-86793.zh-TW.md) / [EN](python/CVE-2026-86793.en.md) |
+| CVE-2026-93088 (SGLang: unauthenticated ZeroMQ socket in disaggregated diffusion runs code) | python | 9.8 | 2026-09-22 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-93088.zh-TW.md) / [EN](python/CVE-2026-93088.en.md) |
+| CVE-2026-126021 (SGLang: frame interpolation loads an unsafe checkpoint) | python | 9.8 | 2026-12-15 | — / not exploited | [ZH](python/CVE-2026-126021.zh-TW.md) / [EN](python/CVE-2026-126021.en.md) |
+| CVE-2026-7301 (SGLang: multimodal scheduler socket on all interfaces runs pickle) | python | 9.8 | 2026-05-18 | — / not exploited | [ZH](python/CVE-2026-7301.zh-TW.md) / [EN](python/CVE-2026-7301.en.md) |
+| CVE-2026-15976 (SGLang: loading weights falls back to unsafe torch.load) | python | 9.8 | 2026-07-31 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-15976.zh-TW.md) / [EN](python/CVE-2026-15976.en.md) |
+| CVE-2026-3060 (SGLang: encoder disaggregation deserializes untrusted pickle) | python | 9.8 | 2026-03-12 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
+| CVE-2026-3059 (SGLang: multimodal ZMQ broker deserializes untrusted pickle) | python | 9.8 | 2026-03-12 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
 
-## Full index (408 items)
+## Full index (433 items)
 
 ### dotnet
 
@@ -309,6 +318,8 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-160792（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-160792.zh-TW.md) / [EN](dotnet/CVE-2026-160792.en.md)
 - CVE-2026-160793（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-160793.zh-TW.md) / [EN](dotnet/CVE-2026-160793.en.md)
 - CVE-2026-160794（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-160794.zh-TW.md) / [EN](dotnet/CVE-2026-160794.en.md)
+- CVE-2026-162433（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-162433.zh-TW.md) / [EN](dotnet/CVE-2026-162433.en.md)
+- CVE-2026-162571（high，CVSS 8.7）— [ZH](dotnet/CVE-2026-162571.zh-TW.md) / [EN](dotnet/CVE-2026-162571.en.md)
 
 ### azure
 
@@ -320,6 +331,7 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-153060（high，CVSS 9.9）— [ZH](azure/CVE-2026-153060.zh-TW.md) / [EN](azure/CVE-2026-153060.en.md)
 - CVE-2026-153059（high，CVSS 9.6）— [ZH](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
 - CVE-2026-153061（high，CVSS 8.5）— [ZH](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
+- CVE-2026-157840（high (scores 9.8, but conditions are narrow and it concerns only self-managed Linux VMs and AKS nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 
 ### frontend-vue
 
@@ -477,6 +489,12 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-162118（high，CVSS 7.0）— [ZH](frontend-vue/CVE-2026-162118.zh-TW.md) / [EN](frontend-vue/CVE-2026-162118.en.md)
 - CVE-2026-162103（high，CVSS 8.1）— [ZH](frontend-vue/CVE-2026-162103.zh-TW.md) / [EN](frontend-vue/CVE-2026-162103.en.md)
 - CVE-2026-159083（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-159083.zh-TW.md) / [EN](frontend-vue/CVE-2026-159083.en.md)
+- CVE-2026-162429（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-162429.zh-TW.md) / [EN](frontend-vue/CVE-2026-162429.en.md)
+- CVE-2026-162251（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-162251.zh-TW.md) / [EN](frontend-vue/CVE-2026-162251.en.md)
+- CVE-2026-162252（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-162252.zh-TW.md) / [EN](frontend-vue/CVE-2026-162252.en.md)
+- CVE-2026-162253（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-162253.zh-TW.md) / [EN](frontend-vue/CVE-2026-162253.en.md)
+- CVE-2026-162278（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-162278.zh-TW.md) / [EN](frontend-vue/CVE-2026-162278.en.md)
+- CVE-2026-162573（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-162573.zh-TW.md) / [EN](frontend-vue/CVE-2026-162573.en.md)
 
 ### python
 
@@ -572,6 +590,22 @@ As of 2026-12-30 (first recorded from 2026-11-30 to 2026-12-30, severity startin
 - CVE-2026-114134（high，CVSS 8.7）— [ZH](python/CVE-2026-114134.zh-TW.md) / [EN](python/CVE-2026-114134.en.md)
 - CVE-2026-85394（P0 (CVSS ≥ 9.0, unauthenticated authentication bypass, popular PyPI package, no fix; relevant only when algorithms are not restricted and a DER public key is the verification key)，CVSS 9.3）— [ZH](python/CVE-2026-85394.zh-TW.md) / [EN](python/CVE-2026-85394.en.md)
 - CVE-2026-120459（P0 (CVSS ≥ 9.0, unauthenticated authentication bypass, popular PyPI package, no fix; relevant only when the HMAC verification key ends up empty)，CVSS 9.1）— [ZH](python/CVE-2026-120459.zh-TW.md) / [EN](python/CVE-2026-120459.en.md)
+- CVE-2026-6460（high (needs a logged-in role that can create objects; PostgreSQL is not in the stated stack; moves to P0 if the team runs its own PostgreSQL)，CVSS 8.8）— [ZH](python/CVE-2026-6460.zh-TW.md) / [EN](python/CVE-2026-6460.en.md)
+- CVE-2026-162369（high (niche PyPI package; needs a login)，CVSS 8.8）— [ZH](python/CVE-2026-162369.zh-TW.md) / [EN](python/CVE-2026-162369.en.md)
+- CVE-2026-162368（high (niche PyPI package; needs a login)，CVSS 8.1）— [ZH](python/CVE-2026-162368.zh-TW.md) / [EN](python/CVE-2026-162368.en.md)
+- CVE-2026-162437（high，CVSS 8.7）— [ZH](python/CVE-2026-162437.zh-TW.md) / [EN](python/CVE-2026-162437.en.md)
+- CVE-2026-162438（high，CVSS 8.8）— [ZH](python/CVE-2026-162438.zh-TW.md) / [EN](python/CVE-2026-162438.en.md)
+- CVE-2026-136270（high (local only, needs a low-privilege account; mainly self-managed Linux VMs, WSL and shared CI hosts)，CVSS 7.8）— [ZH](python/CVE-2026-136270.zh-TW.md) / [EN](python/CVE-2026-136270.en.md)
+- CVE-2026-15978（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.1）— [ZH](python/CVE-2026-15978.zh-TW.md) / [EN](python/CVE-2026-15978.en.md)
+- CVE-2026-15969（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-15969.zh-TW.md) / [EN](python/CVE-2026-15969.en.md)
+- CVE-2026-86793（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-86793.zh-TW.md) / [EN](python/CVE-2026-86793.en.md)
+- CVE-2026-93088（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-93088.zh-TW.md) / [EN](python/CVE-2026-93088.en.md)
+- CVE-2026-126021（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-126021.zh-TW.md) / [EN](python/CVE-2026-126021.en.md)
+- CVE-2026-7301（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-7301.zh-TW.md) / [EN](python/CVE-2026-7301.en.md)
+- CVE-2026-15976（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-15976.zh-TW.md) / [EN](python/CVE-2026-15976.en.md)
+- CVE-2026-3060（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md)
+- CVE-2026-3059（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md)
+- CVE-2026-162588（high，CVSS 8.5）— [ZH](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
 
 ### cloudflare
 

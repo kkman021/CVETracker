@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-30（涵蓋 2026-11-30 至 2026-12-30 首次記錄、severity 以 P0 開頭者，共 180 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2026-12-31（涵蓋 2026-12-01 至 2026-12-31 首次記錄、severity 以 P0 開頭者，共 189 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -207,8 +207,17 @@
 | CVE-2026-44815（Windows DHCP 用戶端經網路提權） | windows-iis | 9.8 | 2026-06-10 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-44815.zh-TW.md) / [EN](windows-iis/CVE-2026-44815.en.md) |
 | CVE-2026-42904（Windows TCP/IP 從相鄰網路提權） | windows-iis | 9.6 | 2026-06-10 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-42904.zh-TW.md) / [EN](windows-iis/CVE-2026-42904.en.md) |
 | CVE-2026-57092（Windows VMSwitch 提權） | windows-iis | 9.9 | 2026-07-15 | —／未遭利用（SSVC none） | [繁中](windows-iis/CVE-2026-57092.zh-TW.md) / [EN](windows-iis/CVE-2026-57092.en.md) |
+| CVE-2026-15978（SGLang：模型權重可被外洩或竄改） | python | 9.1 | 2026-07-31 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-15978.zh-TW.md) / [EN](python/CVE-2026-15978.en.md) |
+| CVE-2026-15969（SGLang：/load_lora_adapter_from_tensors 繞過 SafeUnpickler 執行程式碼） | python | 9.8 | 2026-07-31 | —／未見利用 | [繁中](python/CVE-2026-15969.zh-TW.md) / [EN](python/CVE-2026-15969.en.md) |
+| CVE-2026-86793（SGLang：/update_weights_from_tensor 繞過 SafeUnpickler 執行程式碼） | python | 9.8 | 2026-09-11 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-86793.zh-TW.md) / [EN](python/CVE-2026-86793.en.md) |
+| CVE-2026-93088（SGLang：分散式擴散的 ZeroMQ socket 免驗證即可執行程式碼） | python | 9.8 | 2026-09-22 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-93088.zh-TW.md) / [EN](python/CVE-2026-93088.en.md) |
+| CVE-2026-126021（SGLang：畫格內插載入不安全的檢查點） | python | 9.8 | 2026-12-15 | —／未見利用 | [繁中](python/CVE-2026-126021.zh-TW.md) / [EN](python/CVE-2026-126021.en.md) |
+| CVE-2026-7301（SGLang：多模態排程器 socket 預設聽所有介面並執行 pickle） | python | 9.8 | 2026-05-18 | —／未見利用 | [繁中](python/CVE-2026-7301.zh-TW.md) / [EN](python/CVE-2026-7301.en.md) |
+| CVE-2026-15976（SGLang：載入權重時退回不安全的 torch.load） | python | 9.8 | 2026-07-31 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-15976.zh-TW.md) / [EN](python/CVE-2026-15976.en.md) |
+| CVE-2026-3060（SGLang：編碼器分散部署反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
+| CVE-2026-3059（SGLang：多模態 ZMQ broker 反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
 
-## 全部索引（共 408 項）
+## 全部索引（共 433 項）
 
 ### dotnet
 
@@ -309,6 +318,8 @@
 - CVE-2026-160792（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-160792.zh-TW.md) / [EN](dotnet/CVE-2026-160792.en.md)
 - CVE-2026-160793（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-160793.zh-TW.md) / [EN](dotnet/CVE-2026-160793.en.md)
 - CVE-2026-160794（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-160794.zh-TW.md) / [EN](dotnet/CVE-2026-160794.en.md)
+- CVE-2026-162433（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-162433.zh-TW.md) / [EN](dotnet/CVE-2026-162433.en.md)
+- CVE-2026-162571（high，CVSS 8.7）— [繁中](dotnet/CVE-2026-162571.zh-TW.md) / [EN](dotnet/CVE-2026-162571.en.md)
 
 ### azure
 
@@ -320,6 +331,7 @@
 - CVE-2026-153060（high，CVSS 9.9）— [繁中](azure/CVE-2026-153060.zh-TW.md) / [EN](azure/CVE-2026-153060.en.md)
 - CVE-2026-153059（high，CVSS 9.6）— [繁中](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
 - CVE-2026-153061（high，CVSS 8.5）— [繁中](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
+- CVE-2026-157840（high (scores 9.8, but conditions are narrow and it concerns only self-managed Linux VMs and AKS nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 
 ### frontend-vue
 
@@ -477,6 +489,12 @@
 - CVE-2026-162118（high，CVSS 7.0）— [繁中](frontend-vue/CVE-2026-162118.zh-TW.md) / [EN](frontend-vue/CVE-2026-162118.en.md)
 - CVE-2026-162103（high，CVSS 8.1）— [繁中](frontend-vue/CVE-2026-162103.zh-TW.md) / [EN](frontend-vue/CVE-2026-162103.en.md)
 - CVE-2026-159083（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-159083.zh-TW.md) / [EN](frontend-vue/CVE-2026-159083.en.md)
+- CVE-2026-162429（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-162429.zh-TW.md) / [EN](frontend-vue/CVE-2026-162429.en.md)
+- CVE-2026-162251（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162251.zh-TW.md) / [EN](frontend-vue/CVE-2026-162251.en.md)
+- CVE-2026-162252（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162252.zh-TW.md) / [EN](frontend-vue/CVE-2026-162252.en.md)
+- CVE-2026-162253（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162253.zh-TW.md) / [EN](frontend-vue/CVE-2026-162253.en.md)
+- CVE-2026-162278（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162278.zh-TW.md) / [EN](frontend-vue/CVE-2026-162278.en.md)
+- CVE-2026-162573（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-162573.zh-TW.md) / [EN](frontend-vue/CVE-2026-162573.en.md)
 
 ### python
 
@@ -572,6 +590,22 @@
 - CVE-2026-114134（high，CVSS 8.7）— [繁中](python/CVE-2026-114134.zh-TW.md) / [EN](python/CVE-2026-114134.en.md)
 - CVE-2026-85394（P0 (CVSS ≥ 9.0, unauthenticated authentication bypass, popular PyPI package, no fix; relevant only when algorithms are not restricted and a DER public key is the verification key)，CVSS 9.3）— [繁中](python/CVE-2026-85394.zh-TW.md) / [EN](python/CVE-2026-85394.en.md)
 - CVE-2026-120459（P0 (CVSS ≥ 9.0, unauthenticated authentication bypass, popular PyPI package, no fix; relevant only when the HMAC verification key ends up empty)，CVSS 9.1）— [繁中](python/CVE-2026-120459.zh-TW.md) / [EN](python/CVE-2026-120459.en.md)
+- CVE-2026-6460（high (needs a logged-in role that can create objects; PostgreSQL is not in the stated stack; moves to P0 if the team runs its own PostgreSQL)，CVSS 8.8）— [繁中](python/CVE-2026-6460.zh-TW.md) / [EN](python/CVE-2026-6460.en.md)
+- CVE-2026-162369（high (niche PyPI package; needs a login)，CVSS 8.8）— [繁中](python/CVE-2026-162369.zh-TW.md) / [EN](python/CVE-2026-162369.en.md)
+- CVE-2026-162368（high (niche PyPI package; needs a login)，CVSS 8.1）— [繁中](python/CVE-2026-162368.zh-TW.md) / [EN](python/CVE-2026-162368.en.md)
+- CVE-2026-162437（high，CVSS 8.7）— [繁中](python/CVE-2026-162437.zh-TW.md) / [EN](python/CVE-2026-162437.en.md)
+- CVE-2026-162438（high，CVSS 8.8）— [繁中](python/CVE-2026-162438.zh-TW.md) / [EN](python/CVE-2026-162438.en.md)
+- CVE-2026-136270（high (local only, needs a low-privilege account; mainly self-managed Linux VMs, WSL and shared CI hosts)，CVSS 7.8）— [繁中](python/CVE-2026-136270.zh-TW.md) / [EN](python/CVE-2026-136270.en.md)
+- CVE-2026-15978（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.1）— [繁中](python/CVE-2026-15978.zh-TW.md) / [EN](python/CVE-2026-15978.en.md)
+- CVE-2026-15969（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-15969.zh-TW.md) / [EN](python/CVE-2026-15969.en.md)
+- CVE-2026-86793（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-86793.zh-TW.md) / [EN](python/CVE-2026-86793.en.md)
+- CVE-2026-93088（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-93088.zh-TW.md) / [EN](python/CVE-2026-93088.en.md)
+- CVE-2026-126021（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-126021.zh-TW.md) / [EN](python/CVE-2026-126021.en.md)
+- CVE-2026-7301（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-7301.zh-TW.md) / [EN](python/CVE-2026-7301.en.md)
+- CVE-2026-15976（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-15976.zh-TW.md) / [EN](python/CVE-2026-15976.en.md)
+- CVE-2026-3060（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md)
+- CVE-2026-3059（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md)
+- CVE-2026-162588（high，CVSS 8.5）— [繁中](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
 
 ### cloudflare
 
