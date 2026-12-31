@@ -217,7 +217,7 @@
 | CVE-2026-3060（SGLang：編碼器分散部署反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
 | CVE-2026-3059（SGLang：多模態 ZMQ broker 反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
 
-## 全部索引（共 436 項）
+## 全部索引（共 438 項）
 
 ### dotnet
 
@@ -332,6 +332,7 @@
 - CVE-2026-153059（high，CVSS 9.6）— [繁中](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
 - CVE-2026-153061（high，CVSS 8.5）— [繁中](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
 - CVE-2026-157840（high (scores 9.8, but conditions are narrow and it concerns only self-managed Linux VMs and AKS nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
+- CVE-2026-126522（high (local, needs user action)，CVSS 7.8）— [繁中](azure/CVE-2026-126522.zh-TW.md) / [EN](azure/CVE-2026-126522.en.md)
 
 ### frontend-vue
 
@@ -497,6 +498,7 @@
 - CVE-2026-162573（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-162573.zh-TW.md) / [EN](frontend-vue/CVE-2026-162573.en.md)
 - CVE-2026-162250（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162250.zh-TW.md) / [EN](frontend-vue/CVE-2026-162250.en.md)
 - CVE-2026-162582（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium; needs a login)，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-162582.zh-TW.md) / [EN](frontend-vue/CVE-2026-162582.en.md)
+- CVE-2026-61462（high (scores 9.2, but relevant only when the team runs this GitLab MCP server; moves to P0 if the team uses it)，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-61462.zh-TW.md) / [EN](frontend-vue/CVE-2026-61462.en.md)
 
 ### python
 

@@ -217,7 +217,7 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 | CVE-2026-3060 (SGLang: encoder disaggregation deserializes untrusted pickle) | python | 9.8 | 2026-03-12 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
 | CVE-2026-3059 (SGLang: multimodal ZMQ broker deserializes untrusted pickle) | python | 9.8 | 2026-03-12 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
 
-## Full index (436 items)
+## Full index (438 items)
 
 ### dotnet
 
@@ -332,6 +332,7 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 - CVE-2026-153059（high，CVSS 9.6）— [ZH](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
 - CVE-2026-153061（high，CVSS 8.5）— [ZH](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
 - CVE-2026-157840（high (scores 9.8, but conditions are narrow and it concerns only self-managed Linux VMs and AKS nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
+- CVE-2026-126522（high (local, needs user action)，CVSS 7.8）— [ZH](azure/CVE-2026-126522.zh-TW.md) / [EN](azure/CVE-2026-126522.en.md)
 
 ### frontend-vue
 
@@ -497,6 +498,7 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 - CVE-2026-162573（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-162573.zh-TW.md) / [EN](frontend-vue/CVE-2026-162573.en.md)
 - CVE-2026-162250（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-162250.zh-TW.md) / [EN](frontend-vue/CVE-2026-162250.en.md)
 - CVE-2026-162582（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium; needs a login)，CVSS 7.1）— [ZH](frontend-vue/CVE-2026-162582.zh-TW.md) / [EN](frontend-vue/CVE-2026-162582.en.md)
+- CVE-2026-61462（high (scores 9.2, but relevant only when the team runs this GitLab MCP server; moves to P0 if the team uses it)，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-61462.zh-TW.md) / [EN](frontend-vue/CVE-2026-61462.en.md)
 
 ### python
 
