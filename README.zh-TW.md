@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2027-01-01（涵蓋 2026-12-02 至 2027-01-01 首次記錄、severity 以 P0 開頭者，共 191 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2027-01-01（涵蓋 2026-12-02 至 2027-01-01 首次記錄、severity 以 P0 開頭者，共 192 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -218,8 +218,9 @@
 | CVE-2026-3059（SGLang：多模態 ZMQ broker 反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
 | CVE-2026-98432（Linux 核心：IPv4 TCP 釋放後使用，可遠端取得 root） | azure | 9.8 | 2026-10-15 | —／未見利用（研究人員示範） | [繁中](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md) |
 | CVE-2026-157840（Linux 核心（ConfusedTCP）：偽造的 ICMPv4 錯誤打到 IPv6 socket） | azure | 9.8 | 2026-12-29 | —／有未驗證 PoC 的回報；未見利用 | [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
+| NOCVE-2027-foxit-admin-console（Foxit Admin Console 遭入侵，客戶的 Entra ID 用戶端密碼外洩（無 CVE）） | azure | — | 2026-12-31 | —／已遭利用（廠商確認未授權登入） | [繁中](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md) |
 
-## 全部索引（共 446 項）
+## 全部索引（共 447 項）
 
 ### dotnet
 
@@ -336,6 +337,7 @@
 - CVE-2026-126522（high (local, needs user action)，CVSS 7.8）— [繁中](azure/CVE-2026-126522.zh-TW.md) / [EN](azure/CVE-2026-126522.en.md)
 - CVE-2026-98432（P0 (CVSS 9.8, unauthenticated remote code execution; relevant only to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md)
 - CVE-2026-157840（P0 (raised from high on 2027-01-01: CVSS 9.8, unauthenticated remote crash with default settings; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
+- NOCVE-2027-foxit-admin-console（Foxit Admin Console 遭入侵，客戶的 Entra ID 用戶端密碼外洩（無 CVE）; P0 (exploited; relevant only if Foxit Admin Console was connected to your Entra ID for directory sync or SAML SSO)）— [繁中](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md)
 
 ### frontend-vue
 
