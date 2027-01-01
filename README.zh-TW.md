@@ -219,7 +219,7 @@
 | CVE-2026-98432（Linux 核心：IPv4 TCP 釋放後使用，可遠端取得 root） | azure | 9.8 | 2026-10-15 | —／未見利用（研究人員示範） | [繁中](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md) |
 | CVE-2026-157840（Linux 核心（ConfusedTCP）：偽造的 ICMPv4 錯誤打到 IPv6 socket） | azure | 9.8 | 2026-12-29 | —／有未驗證 PoC 的回報；未見利用 | [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 
-## 全部索引（共 442 項）
+## 全部索引（共 446 項）
 
 ### dotnet
 
@@ -504,6 +504,8 @@
 - CVE-2026-61462（high (scores 9.2, but relevant only when the team runs this GitLab MCP server; moves to P0 if the team uses it)，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-61462.zh-TW.md) / [EN](frontend-vue/CVE-2026-61462.en.md)
 - CVE-2026-163645（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163645.zh-TW.md) / [EN](frontend-vue/CVE-2026-163645.en.md)
 - CVE-2026-163694（high (needs a developer to open a malicious page)，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163694.zh-TW.md) / [EN](frontend-vue/CVE-2026-163694.en.md)
+- CVE-2026-163744（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163744.zh-TW.md) / [EN](frontend-vue/CVE-2026-163744.en.md)
+- CVE-2026-163746（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-163746.zh-TW.md) / [EN](frontend-vue/CVE-2026-163746.en.md)
 
 ### python
 
@@ -617,6 +619,8 @@
 - CVE-2026-162588（high，CVSS 8.5）— [繁中](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
 - CVE-2026-162591（high，CVSS 8.7）— [繁中](python/CVE-2026-162591.zh-TW.md) / [EN](python/CVE-2026-162591.en.md)
 - CVE-2026-163658（high，CVSS 8.7）— [繁中](python/CVE-2026-163658.zh-TW.md) / [EN](python/CVE-2026-163658.en.md)
+- CVE-2026-163770（high，CVSS 8.7）— [繁中](python/CVE-2026-163770.zh-TW.md) / [EN](python/CVE-2026-163770.en.md)
+- CVE-2026-163769（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [繁中](python/CVE-2026-163769.zh-TW.md) / [EN](python/CVE-2026-163769.en.md)
 
 ### cloudflare
 

@@ -219,7 +219,7 @@ As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity startin
 | CVE-2026-98432 (Linux kernel: IPv4 TCP use-after-free allows remote root) | azure | 9.8 | 2026-10-15 | — / not exploited (demonstrated by researchers) | [ZH](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md) |
 | CVE-2026-157840 (Linux kernel (ConfusedTCP): spoofed ICMPv4 errors hit IPv6 sockets) | azure | 9.8 | 2026-12-29 | — / unverified PoCs reported; not exploited | [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 
-## Full index (442 items)
+## Full index (446 items)
 
 ### dotnet
 
@@ -504,6 +504,8 @@ As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity startin
 - CVE-2026-61462（high (scores 9.2, but relevant only when the team runs this GitLab MCP server; moves to P0 if the team uses it)，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-61462.zh-TW.md) / [EN](frontend-vue/CVE-2026-61462.en.md)
 - CVE-2026-163645（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163645.zh-TW.md) / [EN](frontend-vue/CVE-2026-163645.en.md)
 - CVE-2026-163694（high (needs a developer to open a malicious page)，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163694.zh-TW.md) / [EN](frontend-vue/CVE-2026-163694.en.md)
+- CVE-2026-163744（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163744.zh-TW.md) / [EN](frontend-vue/CVE-2026-163744.en.md)
+- CVE-2026-163746（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-163746.zh-TW.md) / [EN](frontend-vue/CVE-2026-163746.en.md)
 
 ### python
 
@@ -617,6 +619,8 @@ As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity startin
 - CVE-2026-162588（high，CVSS 8.5）— [ZH](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
 - CVE-2026-162591（high，CVSS 8.7）— [ZH](python/CVE-2026-162591.zh-TW.md) / [EN](python/CVE-2026-162591.en.md)
 - CVE-2026-163658（high，CVSS 8.7）— [ZH](python/CVE-2026-163658.zh-TW.md) / [EN](python/CVE-2026-163658.en.md)
+- CVE-2026-163770（high，CVSS 8.7）— [ZH](python/CVE-2026-163770.zh-TW.md) / [EN](python/CVE-2026-163770.en.md)
+- CVE-2026-163769（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [ZH](python/CVE-2026-163769.zh-TW.md) / [EN](python/CVE-2026-163769.en.md)
 
 ### cloudflare
 
