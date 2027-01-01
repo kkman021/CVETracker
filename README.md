@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity starting with P0; 189 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity starting with P0; 191 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -216,8 +216,10 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 | CVE-2026-15976 (SGLang: loading weights falls back to unsafe torch.load) | python | 9.8 | 2026-07-31 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-15976.zh-TW.md) / [EN](python/CVE-2026-15976.en.md) |
 | CVE-2026-3060 (SGLang: encoder disaggregation deserializes untrusted pickle) | python | 9.8 | 2026-03-12 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
 | CVE-2026-3059 (SGLang: multimodal ZMQ broker deserializes untrusted pickle) | python | 9.8 | 2026-03-12 | — / PoC (SSVC poc); not exploited | [ZH](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
+| CVE-2026-98432 (Linux kernel: IPv4 TCP use-after-free allows remote root) | azure | 9.8 | 2026-10-15 | — / not exploited (demonstrated by researchers) | [ZH](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md) |
+| CVE-2026-157840 (Linux kernel (ConfusedTCP): spoofed ICMPv4 errors hit IPv6 sockets) | azure | 9.8 | 2026-12-29 | — / unverified PoCs reported; not exploited | [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 
-## Full index (438 items)
+## Full index (442 items)
 
 ### dotnet
 
@@ -331,8 +333,9 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 - CVE-2026-153060（high，CVSS 9.9）— [ZH](azure/CVE-2026-153060.zh-TW.md) / [EN](azure/CVE-2026-153060.en.md)
 - CVE-2026-153059（high，CVSS 9.6）— [ZH](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
 - CVE-2026-153061（high，CVSS 8.5）— [ZH](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
-- CVE-2026-157840（high (scores 9.8, but conditions are narrow and it concerns only self-managed Linux VMs and AKS nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 - CVE-2026-126522（high (local, needs user action)，CVSS 7.8）— [ZH](azure/CVE-2026-126522.zh-TW.md) / [EN](azure/CVE-2026-126522.en.md)
+- CVE-2026-98432（P0 (CVSS 9.8, unauthenticated remote code execution; relevant only to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md)
+- CVE-2026-157840（P0 (raised from high on 2027-01-01: CVSS 9.8, unauthenticated remote crash with default settings; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 
 ### frontend-vue
 
@@ -499,6 +502,8 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 - CVE-2026-162250（high，CVSS 7.5）— [ZH](frontend-vue/CVE-2026-162250.zh-TW.md) / [EN](frontend-vue/CVE-2026-162250.en.md)
 - CVE-2026-162582（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium; needs a login)，CVSS 7.1）— [ZH](frontend-vue/CVE-2026-162582.zh-TW.md) / [EN](frontend-vue/CVE-2026-162582.en.md)
 - CVE-2026-61462（high (scores 9.2, but relevant only when the team runs this GitLab MCP server; moves to P0 if the team uses it)，CVSS 9.2）— [ZH](frontend-vue/CVE-2026-61462.zh-TW.md) / [EN](frontend-vue/CVE-2026-61462.en.md)
+- CVE-2026-163645（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163645.zh-TW.md) / [EN](frontend-vue/CVE-2026-163645.en.md)
+- CVE-2026-163694（high (needs a developer to open a malicious page)，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163694.zh-TW.md) / [EN](frontend-vue/CVE-2026-163694.en.md)
 
 ### python
 
@@ -611,6 +616,7 @@ As of 2026-12-31 (first recorded from 2026-12-01 to 2026-12-31, severity startin
 - CVE-2026-3059（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [ZH](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md)
 - CVE-2026-162588（high，CVSS 8.5）— [ZH](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
 - CVE-2026-162591（high，CVSS 8.7）— [ZH](python/CVE-2026-162591.zh-TW.md) / [EN](python/CVE-2026-162591.en.md)
+- CVE-2026-163658（high，CVSS 8.7）— [ZH](python/CVE-2026-163658.zh-TW.md) / [EN](python/CVE-2026-163658.en.md)
 
 ### cloudflare
 

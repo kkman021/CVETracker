@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2026-12-31（涵蓋 2026-12-01 至 2026-12-31 首次記錄、severity 以 P0 開頭者，共 189 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2027-01-01（涵蓋 2026-12-02 至 2027-01-01 首次記錄、severity 以 P0 開頭者，共 191 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -216,8 +216,10 @@
 | CVE-2026-15976（SGLang：載入權重時退回不安全的 torch.load） | python | 9.8 | 2026-07-31 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-15976.zh-TW.md) / [EN](python/CVE-2026-15976.en.md) |
 | CVE-2026-3060（SGLang：編碼器分散部署反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3060.zh-TW.md) / [EN](python/CVE-2026-3060.en.md) |
 | CVE-2026-3059（SGLang：多模態 ZMQ broker 反序列化不受信任的 pickle） | python | 9.8 | 2026-03-12 | —／有 PoC（SSVC poc）；未見利用 | [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md) |
+| CVE-2026-98432（Linux 核心：IPv4 TCP 釋放後使用，可遠端取得 root） | azure | 9.8 | 2026-10-15 | —／未見利用（研究人員示範） | [繁中](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md) |
+| CVE-2026-157840（Linux 核心（ConfusedTCP）：偽造的 ICMPv4 錯誤打到 IPv6 socket） | azure | 9.8 | 2026-12-29 | —／有未驗證 PoC 的回報；未見利用 | [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 
-## 全部索引（共 438 項）
+## 全部索引（共 442 項）
 
 ### dotnet
 
@@ -331,8 +333,9 @@
 - CVE-2026-153060（high，CVSS 9.9）— [繁中](azure/CVE-2026-153060.zh-TW.md) / [EN](azure/CVE-2026-153060.en.md)
 - CVE-2026-153059（high，CVSS 9.6）— [繁中](azure/CVE-2026-153059.zh-TW.md) / [EN](azure/CVE-2026-153059.en.md)
 - CVE-2026-153061（high，CVSS 8.5）— [繁中](azure/CVE-2026-153061.zh-TW.md) / [EN](azure/CVE-2026-153061.en.md)
-- CVE-2026-157840（high (scores 9.8, but conditions are narrow and it concerns only self-managed Linux VMs and AKS nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 - CVE-2026-126522（high (local, needs user action)，CVSS 7.8）— [繁中](azure/CVE-2026-126522.zh-TW.md) / [EN](azure/CVE-2026-126522.en.md)
+- CVE-2026-98432（P0 (CVSS 9.8, unauthenticated remote code execution; relevant only to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md)
+- CVE-2026-157840（P0 (raised from high on 2027-01-01: CVSS 9.8, unauthenticated remote crash with default settings; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 
 ### frontend-vue
 
@@ -499,6 +502,8 @@
 - CVE-2026-162250（high，CVSS 7.5）— [繁中](frontend-vue/CVE-2026-162250.zh-TW.md) / [EN](frontend-vue/CVE-2026-162250.en.md)
 - CVE-2026-162582（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium; needs a login)，CVSS 7.1）— [繁中](frontend-vue/CVE-2026-162582.zh-TW.md) / [EN](frontend-vue/CVE-2026-162582.en.md)
 - CVE-2026-61462（high (scores 9.2, but relevant only when the team runs this GitLab MCP server; moves to P0 if the team uses it)，CVSS 9.2）— [繁中](frontend-vue/CVE-2026-61462.zh-TW.md) / [EN](frontend-vue/CVE-2026-61462.en.md)
+- CVE-2026-163645（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163645.zh-TW.md) / [EN](frontend-vue/CVE-2026-163645.en.md)
+- CVE-2026-163694（high (needs a developer to open a malicious page)，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163694.zh-TW.md) / [EN](frontend-vue/CVE-2026-163694.en.md)
 
 ### python
 
@@ -611,6 +616,7 @@
 - CVE-2026-3059（P0 (CVSS ≥ 9.0, unauthenticated; about 850,000 monthly PyPI downloads per the scan routine; relevant only when SGLang is self-hosted)，CVSS 9.8）— [繁中](python/CVE-2026-3059.zh-TW.md) / [EN](python/CVE-2026-3059.en.md)
 - CVE-2026-162588（high，CVSS 8.5）— [繁中](python/CVE-2026-162588.zh-TW.md) / [EN](python/CVE-2026-162588.en.md)
 - CVE-2026-162591（high，CVSS 8.7）— [繁中](python/CVE-2026-162591.zh-TW.md) / [EN](python/CVE-2026-162591.en.md)
+- CVE-2026-163658（high，CVSS 8.7）— [繁中](python/CVE-2026-163658.zh-TW.md) / [EN](python/CVE-2026-163658.en.md)
 
 ### cloudflare
 
