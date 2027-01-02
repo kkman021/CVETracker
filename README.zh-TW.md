@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2027-01-02（涵蓋 2026-12-03 至 2027-01-02 首次記錄、severity 以 P0 開頭者，共 200 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2027-01-02（涵蓋 2026-12-03 至 2027-01-02 首次記錄、severity 以 P0 開頭者，共 203 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -227,8 +227,11 @@
 | CVE-2025-39682（Linux 核心：kTLS 接收處理零長度記錄錯誤） | azure | 9.8 | 2025-09-06 | KEV 2026-09-18／已遭利用 | [繁中](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md) |
 | CVE-2026-53362（Linux 核心：IPv6 分段間隙計算錯誤造成堆積溢位） | azure | 7.8 | 2026-07-04 | KEV 2026-08-27／已遭利用 | [繁中](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md) |
 | CVE-2026-31431（Linux 核心 Copy Fail：algif_aead 原地運算，本機取得 root） | azure | 7.8 | 2026-04-22 | KEV 2026-05-01／已遭利用 | [繁中](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md) |
+| CVE-2025-38352（Linux 核心：posix-cpu-timers 競爭條件，可本機提權） | azure | 7.8 | 2025-07-22 | KEV 2025-09-04／已遭利用 | [繁中](azure/CVE-2025-38352.zh-TW.md) / [EN](azure/CVE-2025-38352.en.md) |
+| NOCVE-2026-click-entra-secrets（Click（原 ClickDimensions）的 Entra ID 用戶端密碼遭濫用（無 CVE）） | azure | — | 2026-12-21 | —／已遭利用（18 個租用戶遭濫用） | [繁中](azure/NOCVE-2026-click-entra-secrets.zh-TW.md) / [EN](azure/NOCVE-2026-click-entra-secrets.en.md) |
+| NOCVE-2026-connectwise-cloud-backup（ConnectWise Cloud Backup（原 SkyKick）的 Microsoft 365 應用程式憑證遭濫用（無 CVE）） | azure | — | 2026-10-16 | —／已遭利用（Huntress：162 個租用戶） | [繁中](azure/NOCVE-2026-connectwise-cloud-backup.zh-TW.md) / [EN](azure/NOCVE-2026-connectwise-cloud-backup.en.md) |
 
-## 全部索引（共 457 項）
+## 全部索引（共 462 項）
 
 ### dotnet
 
@@ -354,6 +357,10 @@
 - CVE-2025-39682（P0 (CISA KEV, CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md)
 - CVE-2026-53362（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md)
 - CVE-2026-31431（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md)
+- CVE-2025-38352（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2025-38352.zh-TW.md) / [EN](azure/CVE-2025-38352.en.md)
+- CVE-2026-46242（high (local privilege escalation with a public PoC; not in KEV)，CVSS 7.8）— [繁中](azure/CVE-2026-46242.zh-TW.md) / [EN](azure/CVE-2026-46242.en.md)
+- NOCVE-2026-click-entra-secrets（Click（原 ClickDimensions）的 Entra ID 用戶端密碼遭濫用（無 CVE）; P0 (exploited; relevant only if Click is connected to your Dynamics 365 / Entra ID)）— [繁中](azure/NOCVE-2026-click-entra-secrets.zh-TW.md) / [EN](azure/NOCVE-2026-click-entra-secrets.en.md)
+- NOCVE-2026-connectwise-cloud-backup（ConnectWise Cloud Backup（原 SkyKick）的 Microsoft 365 應用程式憑證遭濫用（無 CVE）; P0 (exploited; relevant only if your company or its MSP uses ConnectWise Cloud Backup or Cloud Management / SkyKick)）— [繁中](azure/NOCVE-2026-connectwise-cloud-backup.zh-TW.md) / [EN](azure/NOCVE-2026-connectwise-cloud-backup.en.md)
 
 ### frontend-vue
 
@@ -641,6 +648,7 @@
 - CVE-2026-163770（high，CVSS 8.7）— [繁中](python/CVE-2026-163770.zh-TW.md) / [EN](python/CVE-2026-163770.en.md)
 - CVE-2026-163769（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [繁中](python/CVE-2026-163769.zh-TW.md) / [EN](python/CVE-2026-163769.en.md)
 - CVE-2026-163887（high，CVSS 8.7）— [繁中](python/CVE-2026-163887.zh-TW.md) / [EN](python/CVE-2026-163887.en.md)
+- CVE-2026-163997（high，CVSS 7.1）— [繁中](python/CVE-2026-163997.zh-TW.md) / [EN](python/CVE-2026-163997.en.md)
 
 ### cloudflare
 

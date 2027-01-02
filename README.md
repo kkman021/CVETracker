@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity starting with P0; 200 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity starting with P0; 203 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -227,8 +227,11 @@ As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity startin
 | CVE-2025-39682 (Linux kernel: kTLS receive mishandles zero-length records) | azure | 9.8 | 2025-09-06 | KEV 2026-09-18 / exploited | [ZH](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md) |
 | CVE-2026-53362 (Linux kernel: IPv6 fragment gap heap overflow) | azure | 7.8 | 2026-07-04 | KEV 2026-08-27 / exploited | [ZH](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md) |
 | CVE-2026-31431 (Linux kernel Copy Fail: algif_aead in-place operation gives local root) | azure | 7.8 | 2026-04-22 | KEV 2026-05-01 / exploited | [ZH](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md) |
+| CVE-2025-38352 (Linux kernel: posix-cpu-timers race gives local privilege escalation) | azure | 7.8 | 2025-07-22 | KEV 2025-09-04 / exploited | [ZH](azure/CVE-2025-38352.zh-TW.md) / [EN](azure/CVE-2025-38352.en.md) |
+| NOCVE-2026-click-entra-secrets (Click (formerly ClickDimensions) Entra ID client secrets abused (no CVE)) | azure | — | 2026-12-21 | — / exploited (abuse seen in 18 tenants) | [ZH](azure/NOCVE-2026-click-entra-secrets.zh-TW.md) / [EN](azure/NOCVE-2026-click-entra-secrets.en.md) |
+| NOCVE-2026-connectwise-cloud-backup (ConnectWise Cloud Backup (formerly SkyKick) Microsoft 365 app credential abused (no CVE)) | azure | — | 2026-10-16 | — / exploited (Huntress: 162 tenants) | [ZH](azure/NOCVE-2026-connectwise-cloud-backup.zh-TW.md) / [EN](azure/NOCVE-2026-connectwise-cloud-backup.en.md) |
 
-## Full index (457 items)
+## Full index (462 items)
 
 ### dotnet
 
@@ -354,6 +357,10 @@ As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity startin
 - CVE-2025-39682（P0 (CISA KEV, CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md)
 - CVE-2026-53362（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md)
 - CVE-2026-31431（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md)
+- CVE-2025-38352（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2025-38352.zh-TW.md) / [EN](azure/CVE-2025-38352.en.md)
+- CVE-2026-46242（high (local privilege escalation with a public PoC; not in KEV)，CVSS 7.8）— [ZH](azure/CVE-2026-46242.zh-TW.md) / [EN](azure/CVE-2026-46242.en.md)
+- NOCVE-2026-click-entra-secrets（Click (formerly ClickDimensions) Entra ID client secrets abused (no CVE); P0 (exploited; relevant only if Click is connected to your Dynamics 365 / Entra ID)）— [ZH](azure/NOCVE-2026-click-entra-secrets.zh-TW.md) / [EN](azure/NOCVE-2026-click-entra-secrets.en.md)
+- NOCVE-2026-connectwise-cloud-backup（ConnectWise Cloud Backup (formerly SkyKick) Microsoft 365 app credential abused (no CVE); P0 (exploited; relevant only if your company or its MSP uses ConnectWise Cloud Backup or Cloud Management / SkyKick)）— [ZH](azure/NOCVE-2026-connectwise-cloud-backup.zh-TW.md) / [EN](azure/NOCVE-2026-connectwise-cloud-backup.en.md)
 
 ### frontend-vue
 
@@ -641,6 +648,7 @@ As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity startin
 - CVE-2026-163770（high，CVSS 8.7）— [ZH](python/CVE-2026-163770.zh-TW.md) / [EN](python/CVE-2026-163770.en.md)
 - CVE-2026-163769（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [ZH](python/CVE-2026-163769.zh-TW.md) / [EN](python/CVE-2026-163769.en.md)
 - CVE-2026-163887（high，CVSS 8.7）— [ZH](python/CVE-2026-163887.zh-TW.md) / [EN](python/CVE-2026-163887.en.md)
+- CVE-2026-163997（high，CVSS 7.1）— [ZH](python/CVE-2026-163997.zh-TW.md) / [EN](python/CVE-2026-163997.en.md)
 
 ### cloudflare
 
