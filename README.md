@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity starting with P0; 192 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity starting with P0; 193 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -219,8 +219,9 @@ As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity startin
 | CVE-2026-98432 (Linux kernel: IPv4 TCP use-after-free allows remote root) | azure | 9.8 | 2026-10-15 | — / not exploited (demonstrated by researchers) | [ZH](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md) |
 | CVE-2026-157840 (Linux kernel (ConfusedTCP): spoofed ICMPv4 errors hit IPv6 sockets) | azure | 9.8 | 2026-12-29 | — / unverified PoCs reported; not exploited | [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 | NOCVE-2027-foxit-admin-console (Foxit Admin Console breach exposes customers' Entra ID client secrets (no CVE)) | azure | — | 2026-12-31 | — / exploited (vendor-confirmed unauthorized sign-ins) | [ZH](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md) |
+| CVE-2026-143152 (Linux kernel: coalesced TCP FIN segments lead to use-after-free) | azure | 9.8 | 2026-12-03 | — / not confirmed exploited; unverified public PoCs (local root) | [ZH](azure/CVE-2026-143152.zh-TW.md) / [EN](azure/CVE-2026-143152.en.md) |
 
-## Full index (447 items)
+## Full index (449 items)
 
 ### dotnet
 
@@ -338,6 +339,7 @@ As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity startin
 - CVE-2026-98432（P0 (CVSS 9.8, unauthenticated remote code execution; relevant only to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-98432.zh-TW.md) / [EN](azure/CVE-2026-98432.en.md)
 - CVE-2026-157840（P0 (raised from high on 2027-01-01: CVSS 9.8, unauthenticated remote crash with default settings; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 - NOCVE-2027-foxit-admin-console（Foxit Admin Console breach exposes customers' Entra ID client secrets (no CVE); P0 (exploited; relevant only if Foxit Admin Console was connected to your Entra ID for directory sync or SAML SSO)）— [ZH](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md)
+- CVE-2026-143152（P0 (CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes that use software kTLS receive or TCP_ZEROCOPY_RECEIVE)，CVSS 9.8）— [ZH](azure/CVE-2026-143152.zh-TW.md) / [EN](azure/CVE-2026-143152.en.md)
 
 ### frontend-vue
 
@@ -623,6 +625,7 @@ As of 2027-01-01 (first recorded from 2026-12-02 to 2027-01-01, severity startin
 - CVE-2026-163658（high，CVSS 8.7）— [ZH](python/CVE-2026-163658.zh-TW.md) / [EN](python/CVE-2026-163658.en.md)
 - CVE-2026-163770（high，CVSS 8.7）— [ZH](python/CVE-2026-163770.zh-TW.md) / [EN](python/CVE-2026-163770.en.md)
 - CVE-2026-163769（high (CVSS 4.0 7.1; CVSS 3.1 rates it 6.5 medium)，CVSS 7.1）— [ZH](python/CVE-2026-163769.zh-TW.md) / [EN](python/CVE-2026-163769.en.md)
+- CVE-2026-163887（high，CVSS 8.7）— [ZH](python/CVE-2026-163887.zh-TW.md) / [EN](python/CVE-2026-163887.en.md)
 
 ### cloudflare
 
