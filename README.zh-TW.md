@@ -23,7 +23,7 @@
 
 ## 最近 30 天 P0 清單
 
-基準日：2027-01-02（涵蓋 2026-12-03 至 2027-01-02 首次記錄、severity 以 P0 開頭者，共 193 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
+基準日：2027-01-02（涵蓋 2026-12-03 至 2027-01-02 首次記錄、severity 以 P0 開頭者，共 200 項）。「首次發布」是 CVE 首次公開的日期（CVE 記錄，台北日期），沒有 CVE 者為原始公告日期，不是寫進本 repo 的日期。
 
 | CVE | 面向 | CVSS | 首次發布 | KEV／利用 | 連結 |
 |---|---|---|---|---|---|
@@ -220,8 +220,15 @@
 | CVE-2026-157840（Linux 核心（ConfusedTCP）：偽造的 ICMPv4 錯誤打到 IPv6 socket） | azure | 9.8 | 2026-12-29 | —／有未驗證 PoC 的回報；未見利用 | [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 | NOCVE-2027-foxit-admin-console（Foxit Admin Console 遭入侵，客戶的 Entra ID 用戶端密碼外洩（無 CVE）） | azure | — | 2026-12-31 | —／已遭利用（廠商確認未授權登入） | [繁中](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md) |
 | CVE-2026-143152（Linux 核心：合併多個 TCP FIN 區段造成釋放後使用） | azure | 9.8 | 2026-12-03 | —／未確認遭利用；有未驗證的公開 PoC（本機提權） | [繁中](azure/CVE-2026-143152.zh-TW.md) / [EN](azure/CVE-2026-143152.en.md) |
+| CVE-2026-52910（Linux 核心：BPF reuseport cBPF 程式釋放後使用，本機取得 root） | azure | 7.8 | 2026-06-19 | KEV 2026-12-09／已遭利用 | [繁中](azure/CVE-2026-52910.zh-TW.md) / [EN](azure/CVE-2026-52910.en.md) |
+| CVE-2026-46300（Linux 核心 Fragnesia：共享分段標記遺失，本機取得 root） | azure | 7.8 | 2026-05-23 | KEV 2026-10-28／已遭利用 | [繁中](azure/CVE-2026-46300.zh-TW.md) / [EN](azure/CVE-2026-46300.en.md) |
+| CVE-2026-53266（Linux 核心：ebtables SNAT 改寫 ARP 前未確認可寫） | azure | 8.8 | 2026-06-25 | KEV 2026-09-18／已遭利用 | [繁中](azure/CVE-2026-53266.zh-TW.md) / [EN](azure/CVE-2026-53266.en.md) |
+| CVE-2025-39964（Linux 核心：AF_ALG 同時寫入的競爭條件） | azure | 7.8 | 2025-10-13 | KEV 2026-09-18／已遭利用 | [繁中](azure/CVE-2025-39964.zh-TW.md) / [EN](azure/CVE-2025-39964.en.md) |
+| CVE-2025-39682（Linux 核心：kTLS 接收處理零長度記錄錯誤） | azure | 9.8 | 2025-09-06 | KEV 2026-09-18／已遭利用 | [繁中](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md) |
+| CVE-2026-53362（Linux 核心：IPv6 分段間隙計算錯誤造成堆積溢位） | azure | 7.8 | 2026-07-04 | KEV 2026-08-27／已遭利用 | [繁中](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md) |
+| CVE-2026-31431（Linux 核心 Copy Fail：algif_aead 原地運算，本機取得 root） | azure | 7.8 | 2026-04-22 | KEV 2026-05-01／已遭利用 | [繁中](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md) |
 
-## 全部索引（共 449 項）
+## 全部索引（共 457 項）
 
 ### dotnet
 
@@ -340,6 +347,13 @@
 - CVE-2026-157840（P0 (raised from high on 2027-01-01: CVSS 9.8, unauthenticated remote crash with default settings; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 - NOCVE-2027-foxit-admin-console（Foxit Admin Console 遭入侵，客戶的 Entra ID 用戶端密碼外洩（無 CVE）; P0 (exploited; relevant only if Foxit Admin Console was connected to your Entra ID for directory sync or SAML SSO)）— [繁中](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md)
 - CVE-2026-143152（P0 (CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes that use software kTLS receive or TCP_ZEROCOPY_RECEIVE)，CVSS 9.8）— [繁中](azure/CVE-2026-143152.zh-TW.md) / [EN](azure/CVE-2026-143152.en.md)
+- CVE-2026-52910（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2026-52910.zh-TW.md) / [EN](azure/CVE-2026-52910.en.md)
+- CVE-2026-46300（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2026-46300.zh-TW.md) / [EN](azure/CVE-2026-46300.en.md)
+- CVE-2026-53266（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 8.8）— [繁中](azure/CVE-2026-53266.zh-TW.md) / [EN](azure/CVE-2026-53266.en.md)
+- CVE-2025-39964（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2025-39964.zh-TW.md) / [EN](azure/CVE-2025-39964.en.md)
+- CVE-2025-39682（P0 (CISA KEV, CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [繁中](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md)
+- CVE-2026-53362（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md)
+- CVE-2026-31431（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [繁中](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md)
 
 ### frontend-vue
 
@@ -510,6 +524,7 @@
 - CVE-2026-163694（high (needs a developer to open a malicious page)，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163694.zh-TW.md) / [EN](frontend-vue/CVE-2026-163694.en.md)
 - CVE-2026-163744（high，CVSS 8.7）— [繁中](frontend-vue/CVE-2026-163744.zh-TW.md) / [EN](frontend-vue/CVE-2026-163744.en.md)
 - CVE-2026-163746（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [繁中](frontend-vue/CVE-2026-163746.zh-TW.md) / [EN](frontend-vue/CVE-2026-163746.en.md)
+- CVE-2026-163905（high (CVSS 9.3, but niche, about 10,000 weekly downloads per the scan routine; P0 if the team uses NocoBase)，CVSS 9.3）— [繁中](frontend-vue/CVE-2026-163905.zh-TW.md) / [EN](frontend-vue/CVE-2026-163905.en.md)
 
 ### python
 

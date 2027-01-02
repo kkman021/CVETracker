@@ -23,7 +23,7 @@ A repository for tracking and sharing CVEs relevant to our technology stack (.NE
 
 ## P0 list for the last 30 days
 
-As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity starting with P0; 193 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
+As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity starting with P0; 200 items). "First published" is when the CVE was first published (CVE record, Taipei date), or the original advisory date for items without a CVE; it is not the date the item was added here.
 
 | CVE | Category | CVSS | First published | KEV / Exploitation | Links |
 |---|---|---|---|---|---|
@@ -220,8 +220,15 @@ As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity startin
 | CVE-2026-157840 (Linux kernel (ConfusedTCP): spoofed ICMPv4 errors hit IPv6 sockets) | azure | 9.8 | 2026-12-29 | — / unverified PoCs reported; not exploited | [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md) |
 | NOCVE-2027-foxit-admin-console (Foxit Admin Console breach exposes customers' Entra ID client secrets (no CVE)) | azure | — | 2026-12-31 | — / exploited (vendor-confirmed unauthorized sign-ins) | [ZH](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md) |
 | CVE-2026-143152 (Linux kernel: coalesced TCP FIN segments lead to use-after-free) | azure | 9.8 | 2026-12-03 | — / not confirmed exploited; unverified public PoCs (local root) | [ZH](azure/CVE-2026-143152.zh-TW.md) / [EN](azure/CVE-2026-143152.en.md) |
+| CVE-2026-52910 (Linux kernel: BPF reuseport cBPF program use-after-free gives local root) | azure | 7.8 | 2026-06-19 | KEV 2026-12-09 / exploited | [ZH](azure/CVE-2026-52910.zh-TW.md) / [EN](azure/CVE-2026-52910.en.md) |
+| CVE-2026-46300 (Linux kernel Fragnesia: lost shared-frag marker gives local root) | azure | 7.8 | 2026-05-23 | KEV 2026-10-28 / exploited | [ZH](azure/CVE-2026-46300.zh-TW.md) / [EN](azure/CVE-2026-46300.en.md) |
+| CVE-2026-53266 (Linux kernel: ebtables SNAT ARP rewrite without writable check) | azure | 8.8 | 2026-06-25 | KEV 2026-09-18 / exploited | [ZH](azure/CVE-2026-53266.zh-TW.md) / [EN](azure/CVE-2026-53266.en.md) |
+| CVE-2025-39964 (Linux kernel: AF_ALG concurrent writes race) | azure | 7.8 | 2025-10-13 | KEV 2026-09-18 / exploited | [ZH](azure/CVE-2025-39964.zh-TW.md) / [EN](azure/CVE-2025-39964.en.md) |
+| CVE-2025-39682 (Linux kernel: kTLS receive mishandles zero-length records) | azure | 9.8 | 2025-09-06 | KEV 2026-09-18 / exploited | [ZH](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md) |
+| CVE-2026-53362 (Linux kernel: IPv6 fragment gap heap overflow) | azure | 7.8 | 2026-07-04 | KEV 2026-08-27 / exploited | [ZH](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md) |
+| CVE-2026-31431 (Linux kernel Copy Fail: algif_aead in-place operation gives local root) | azure | 7.8 | 2026-04-22 | KEV 2026-05-01 / exploited | [ZH](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md) |
 
-## Full index (449 items)
+## Full index (457 items)
 
 ### dotnet
 
@@ -340,6 +347,13 @@ As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity startin
 - CVE-2026-157840（P0 (raised from high on 2027-01-01: CVSS 9.8, unauthenticated remote crash with default settings; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2026-157840.zh-TW.md) / [EN](azure/CVE-2026-157840.en.md)
 - NOCVE-2027-foxit-admin-console（Foxit Admin Console breach exposes customers' Entra ID client secrets (no CVE); P0 (exploited; relevant only if Foxit Admin Console was connected to your Entra ID for directory sync or SAML SSO)）— [ZH](azure/NOCVE-2027-foxit-admin-console.zh-TW.md) / [EN](azure/NOCVE-2027-foxit-admin-console.en.md)
 - CVE-2026-143152（P0 (CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes that use software kTLS receive or TCP_ZEROCOPY_RECEIVE)，CVSS 9.8）— [ZH](azure/CVE-2026-143152.zh-TW.md) / [EN](azure/CVE-2026-143152.en.md)
+- CVE-2026-52910（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2026-52910.zh-TW.md) / [EN](azure/CVE-2026-52910.en.md)
+- CVE-2026-46300（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2026-46300.zh-TW.md) / [EN](azure/CVE-2026-46300.en.md)
+- CVE-2026-53266（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 8.8）— [ZH](azure/CVE-2026-53266.zh-TW.md) / [EN](azure/CVE-2026-53266.en.md)
+- CVE-2025-39964（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2025-39964.zh-TW.md) / [EN](azure/CVE-2025-39964.en.md)
+- CVE-2025-39682（P0 (CISA KEV, CVSS 9.8; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 9.8）— [ZH](azure/CVE-2025-39682.zh-TW.md) / [EN](azure/CVE-2025-39682.en.md)
+- CVE-2026-53362（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2026-53362.zh-TW.md) / [EN](azure/CVE-2026-53362.en.md)
+- CVE-2026-31431（P0 (CISA KEV; relevant to self-managed Linux VMs and AKS Linux nodes)，CVSS 7.8）— [ZH](azure/CVE-2026-31431.zh-TW.md) / [EN](azure/CVE-2026-31431.en.md)
 
 ### frontend-vue
 
@@ -510,6 +524,7 @@ As of 2027-01-02 (first recorded from 2026-12-03 to 2027-01-02, severity startin
 - CVE-2026-163694（high (needs a developer to open a malicious page)，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163694.zh-TW.md) / [EN](frontend-vue/CVE-2026-163694.en.md)
 - CVE-2026-163744（high，CVSS 8.7）— [ZH](frontend-vue/CVE-2026-163744.zh-TW.md) / [EN](frontend-vue/CVE-2026-163744.en.md)
 - CVE-2026-163746（high (CVSS 4.0 8.2; CVSS 3.1 rates it 5.9 medium)，CVSS 8.2）— [ZH](frontend-vue/CVE-2026-163746.zh-TW.md) / [EN](frontend-vue/CVE-2026-163746.en.md)
+- CVE-2026-163905（high (CVSS 9.3, but niche, about 10,000 weekly downloads per the scan routine; P0 if the team uses NocoBase)，CVSS 9.3）— [ZH](frontend-vue/CVE-2026-163905.zh-TW.md) / [EN](frontend-vue/CVE-2026-163905.en.md)
 
 ### python
 
